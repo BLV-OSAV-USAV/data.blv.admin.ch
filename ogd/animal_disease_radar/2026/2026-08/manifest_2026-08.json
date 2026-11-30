@@ -1,7 +1,7 @@
 {
   "month": "2026-08",
-  "generated_at": "2026-11-17 16:17:50",
-  "pipeline_version": "0.9.0",
+  "generated_at": "2026-11-30 18:04:12",
+  "pipeline_version": "1.0.0",
   "debug": false,
   "languages": [
     "de",
@@ -15,6 +15,7 @@
   "pairs": [
     "ASP_SCHWEIN",
     "ASP_WILDSCHWEIN",
+    "BSE_RIND",
     "BT_RIND",
     "BT_SCHAF",
     "EBL_RIND",
@@ -50,6 +51,9 @@
     "ASP": [
       "SCHWEIN",
       "WILDSCHWEIN"
+    ],
+    "BSE": [
+      "RIND"
     ],
     "BT": [
       "RIND",
@@ -118,8 +122,8 @@
       "variant": "reiter",
       "name": "disease_map_ASP_SCHWEIN_reiter_de.png",
       "path": "out/2026-08/ASP/SCHWEIN/maps/disease_map_ASP_SCHWEIN_reiter_de.png",
-      "bytes": 284400,
-      "sha256": "9db5f2be7468217e819988d8f93b8cea80d8b9fc4d60911e9cee1f807ed2ab8e",
+      "bytes": 285371,
+      "sha256": "aa4d20b8262056cea3cb5fd37daba251774334c1cf43bc1fdefb3afa991836ca",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/ASP/SCHWEIN/maps/disease_map_ASP_SCHWEIN_reiter_de.png"
       }
@@ -133,8 +137,8 @@
       "variant": "reiter",
       "name": "disease_map_ASP_SCHWEIN_reiter_fr.png",
       "path": "out/2026-08/ASP/SCHWEIN/maps/disease_map_ASP_SCHWEIN_reiter_fr.png",
-      "bytes": 284685,
-      "sha256": "8f3dc526abb1931c7ba8894dffa7f5b70b165524df52a7786ee54cb8c83bf0d6",
+      "bytes": 284771,
+      "sha256": "be45cdd6fc2ce959e093d8c2f5d3e47a67fd98fa7062e156cecb6f4c45639b42",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/ASP/SCHWEIN/maps/disease_map_ASP_SCHWEIN_reiter_fr.png"
       }
@@ -148,8 +152,8 @@
       "variant": "reiter",
       "name": "disease_map_ASP_SCHWEIN_reiter_it.png",
       "path": "out/2026-08/ASP/SCHWEIN/maps/disease_map_ASP_SCHWEIN_reiter_it.png",
-      "bytes": 283775,
-      "sha256": "85a60cf2dea913e5c59464fb1ffbdbf7df89ef002f6bea2afc93600cb8da071a",
+      "bytes": 283782,
+      "sha256": "a33c875b9017e8c982a588ccf2ea140bc8d222994faf49d56ef00259489d01ac",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/ASP/SCHWEIN/maps/disease_map_ASP_SCHWEIN_reiter_it.png"
       }
@@ -163,8 +167,8 @@
       "variant": "reiter",
       "name": "disease_map_ASP_SCHWEIN_reiter_en.png",
       "path": "out/2026-08/ASP/SCHWEIN/maps/disease_map_ASP_SCHWEIN_reiter_en.png",
-      "bytes": 283381,
-      "sha256": "82409c532f30aa7fa6047883cfa923a0821a9cd29bc30cec5ff594a0028aacc0",
+      "bytes": 283573,
+      "sha256": "da4f30803fabfeb3d5bbbc300780063fe065019f092484d77bb4d98588e75f8d",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/ASP/SCHWEIN/maps/disease_map_ASP_SCHWEIN_reiter_en.png"
       }
@@ -178,8 +182,8 @@
       "variant": "reiter",
       "name": "disease_map_ASP_WILDSCHWEIN_reiter_de.png",
       "path": "out/2026-08/ASP/WILDSCHWEIN/maps/disease_map_ASP_WILDSCHWEIN_reiter_de.png",
-      "bytes": 314903,
-      "sha256": "abeea172797ebd3ad9602be7f00d35914aabfa9cd90f2df8d28ac681f3c6fc59",
+      "bytes": 315867,
+      "sha256": "789d672d164173b50269f3e92a0f14c160855382c3c3e9239028aba69ef19e0b",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/ASP/WILDSCHWEIN/maps/disease_map_ASP_WILDSCHWEIN_reiter_de.png"
       }
@@ -193,8 +197,8 @@
       "variant": "reiter",
       "name": "disease_map_ASP_WILDSCHWEIN_reiter_fr.png",
       "path": "out/2026-08/ASP/WILDSCHWEIN/maps/disease_map_ASP_WILDSCHWEIN_reiter_fr.png",
-      "bytes": 315180,
-      "sha256": "9cd7684a314cf7fa74f3700dc9ff7fbd17963f24715ae626058dca446f132154",
+      "bytes": 315266,
+      "sha256": "5e1ebd8396aea357695eda81af79fdd763739b1b2c51167b2f4f50bc3d95efcc",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/ASP/WILDSCHWEIN/maps/disease_map_ASP_WILDSCHWEIN_reiter_fr.png"
       }
@@ -208,8 +212,8 @@
       "variant": "reiter",
       "name": "disease_map_ASP_WILDSCHWEIN_reiter_it.png",
       "path": "out/2026-08/ASP/WILDSCHWEIN/maps/disease_map_ASP_WILDSCHWEIN_reiter_it.png",
-      "bytes": 314271,
-      "sha256": "8a4b5ed77d61afee48857cf54f4b9f6d06bfc6d14ba3633f0b0aa11662297c80",
+      "bytes": 314274,
+      "sha256": "f29e2c35514a8706b541f801701f5b8f972bb1583f01bc4f0d84373e12dd0f77",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/ASP/WILDSCHWEIN/maps/disease_map_ASP_WILDSCHWEIN_reiter_it.png"
       }
@@ -223,8 +227,8 @@
       "variant": "reiter",
       "name": "disease_map_ASP_WILDSCHWEIN_reiter_en.png",
       "path": "out/2026-08/ASP/WILDSCHWEIN/maps/disease_map_ASP_WILDSCHWEIN_reiter_en.png",
-      "bytes": 313878,
-      "sha256": "0f688f676251cc10a7733d522533e1c66180b6ceb37f4606f52af4763a7e8953",
+      "bytes": 314071,
+      "sha256": "ee8285fcb9389438ba96aeef781abb924e4fceb8ea4a62dec110c8ea336f9eca",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/ASP/WILDSCHWEIN/maps/disease_map_ASP_WILDSCHWEIN_reiter_en.png"
       }
@@ -238,8 +242,8 @@
       "variant": "reiter",
       "name": "disease_map_BT_RIND_reiter_de.png",
       "path": "out/2026-08/BT/RIND/maps/disease_map_BT_RIND_reiter_de.png",
-      "bytes": 270871,
-      "sha256": "fa98664931d6eef55f34037cde9f14612c0919ed5dfe19f4018e30ec46dbe194",
+      "bytes": 271795,
+      "sha256": "efa8942961d21c6039673997290c69ed812a40367ecfe4afe0de067e4c6e71e1",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/BT/RIND/maps/disease_map_BT_RIND_reiter_de.png"
       }
@@ -253,8 +257,8 @@
       "variant": "reiter",
       "name": "disease_map_BT_RIND_reiter_fr.png",
       "path": "out/2026-08/BT/RIND/maps/disease_map_BT_RIND_reiter_fr.png",
-      "bytes": 271109,
-      "sha256": "5eba589007a708c9360139093165669088a4d2f333308812d0bdd97b51068f6f",
+      "bytes": 271200,
+      "sha256": "70769b5aa1f4919e0a7e7fb083790feb2776c28f7bb4272f51306bd5fadbe317",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/BT/RIND/maps/disease_map_BT_RIND_reiter_fr.png"
       }
@@ -268,8 +272,8 @@
       "variant": "reiter",
       "name": "disease_map_BT_RIND_reiter_it.png",
       "path": "out/2026-08/BT/RIND/maps/disease_map_BT_RIND_reiter_it.png",
-      "bytes": 270246,
-      "sha256": "8e1c2fb3651f5cf9db8b997339655f9fa6c1e96f5cf4062fb72f467f171506b7",
+      "bytes": 270256,
+      "sha256": "c096de9b3ba804d89acb5cf1176652f11440c4385d69e67ef11916a95e6fe559",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/BT/RIND/maps/disease_map_BT_RIND_reiter_it.png"
       }
@@ -283,8 +287,8 @@
       "variant": "reiter",
       "name": "disease_map_BT_RIND_reiter_en.png",
       "path": "out/2026-08/BT/RIND/maps/disease_map_BT_RIND_reiter_en.png",
-      "bytes": 269850,
-      "sha256": "1dd5afbec09d01481351c7d507470a13c5b801aa9a8e68dc03442df3e96654bc",
+      "bytes": 270044,
+      "sha256": "87bb65cc6888c937cc79a4d09bf9412d2b75d009e7c2c6c483b02ba210ea9867",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/BT/RIND/maps/disease_map_BT_RIND_reiter_en.png"
       }
@@ -298,8 +302,8 @@
       "variant": "reiter",
       "name": "disease_map_BT_SCHAF_reiter_de.png",
       "path": "out/2026-08/BT/SCHAF/maps/disease_map_BT_SCHAF_reiter_de.png",
-      "bytes": 268141,
-      "sha256": "4a95f79376826f4b025764ef4cd74d6bfa6fc6b250a898388cd01cfbed1bafeb",
+      "bytes": 269110,
+      "sha256": "ade61827a15778845efda3b26eb1282117ea83d53c9bc6433a6dbd86f1bf4984",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/BT/SCHAF/maps/disease_map_BT_SCHAF_reiter_de.png"
       }
@@ -313,8 +317,8 @@
       "variant": "reiter",
       "name": "disease_map_BT_SCHAF_reiter_fr.png",
       "path": "out/2026-08/BT/SCHAF/maps/disease_map_BT_SCHAF_reiter_fr.png",
-      "bytes": 268410,
-      "sha256": "8788ca85d4a56e11e027dac33d0bb30c3b825c23600601bc6d68654de624131d",
+      "bytes": 268503,
+      "sha256": "e31e2fb5e88d6efb9f028b62c71c7bca1e6831735b2aeff18be626fcac5e3ec4",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/BT/SCHAF/maps/disease_map_BT_SCHAF_reiter_fr.png"
       }
@@ -328,8 +332,8 @@
       "variant": "reiter",
       "name": "disease_map_BT_SCHAF_reiter_it.png",
       "path": "out/2026-08/BT/SCHAF/maps/disease_map_BT_SCHAF_reiter_it.png",
-      "bytes": 267488,
-      "sha256": "abea13e1372d37291ba1060711f7852d4bf2c2edde65d1a6394fa0a61e0bb7e7",
+      "bytes": 267503,
+      "sha256": "9beb7584967bfb8bd48e1086defb18c1a47cb267a4047cd29375fc786e32e786",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/BT/SCHAF/maps/disease_map_BT_SCHAF_reiter_it.png"
       }
@@ -343,8 +347,8 @@
       "variant": "reiter",
       "name": "disease_map_BT_SCHAF_reiter_en.png",
       "path": "out/2026-08/BT/SCHAF/maps/disease_map_BT_SCHAF_reiter_en.png",
-      "bytes": 267091,
-      "sha256": "adb29fffc887d82a2d59777489655c2daed912dec206fda076df6f73131ee91e",
+      "bytes": 267288,
+      "sha256": "e875a02c1b4a61fd1320fe7498581fe4fa7a9a78293edad722da6a3a9040fab9",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/BT/SCHAF/maps/disease_map_BT_SCHAF_reiter_en.png"
       }
@@ -358,8 +362,8 @@
       "variant": "reiter",
       "name": "disease_map_EBL_RIND_reiter_de.png",
       "path": "out/2026-08/EBL/RIND/maps/disease_map_EBL_RIND_reiter_de.png",
-      "bytes": 260542,
-      "sha256": "5eb371003838cca00d8acced191418455b24dc7d736863c3dc9c4822ff6d4cf0",
+      "bytes": 261513,
+      "sha256": "77792bfca7b065a174ae58ac8eae9de5207102e5b5f4bf0e7e792cdb42cb98ec",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/EBL/RIND/maps/disease_map_EBL_RIND_reiter_de.png"
       }
@@ -373,8 +377,8 @@
       "variant": "reiter",
       "name": "disease_map_EBL_RIND_reiter_fr.png",
       "path": "out/2026-08/EBL/RIND/maps/disease_map_EBL_RIND_reiter_fr.png",
-      "bytes": 260810,
-      "sha256": "3ce9d673be77fbf93f26cac6f60c45dd3529a77ebc09eff3e52cd78fff2672cc",
+      "bytes": 260896,
+      "sha256": "fd39350a1382a34c6fea4ac88eea61b9226966f1b7ace71111897525fde840b6",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/EBL/RIND/maps/disease_map_EBL_RIND_reiter_fr.png"
       }
@@ -388,8 +392,8 @@
       "variant": "reiter",
       "name": "disease_map_EBL_RIND_reiter_it.png",
       "path": "out/2026-08/EBL/RIND/maps/disease_map_EBL_RIND_reiter_it.png",
-      "bytes": 259897,
-      "sha256": "7e372ada79ac72f36710c7e34a56a7100331d5776d4f36a42aaad97eed88f8e1",
+      "bytes": 259904,
+      "sha256": "fc64870d598930ae4544749c878bf10d745fea7eeee8266b61c9a984e0c229ff",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/EBL/RIND/maps/disease_map_EBL_RIND_reiter_it.png"
       }
@@ -403,8 +407,8 @@
       "variant": "reiter",
       "name": "disease_map_EBL_RIND_reiter_en.png",
       "path": "out/2026-08/EBL/RIND/maps/disease_map_EBL_RIND_reiter_en.png",
-      "bytes": 259499,
-      "sha256": "4aa8aa5064f467750457ca07ad30ed513543c3a0594e0653243fa52c49f3f1de",
+      "bytes": 259693,
+      "sha256": "ac1fb054767b20b827b87a6fd6b4149886b3b06532648c75760f2ecbc89438d7",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/EBL/RIND/maps/disease_map_EBL_RIND_reiter_en.png"
       }
@@ -418,8 +422,8 @@
       "variant": "reiter",
       "name": "disease_map_EIA_EQUIDAE_reiter_de.png",
       "path": "out/2026-08/EIA/EQUIDAE/maps/disease_map_EIA_EQUIDAE_reiter_de.png",
-      "bytes": 260557,
-      "sha256": "0cda66458d2ce14b3c52847fa8fb0e45604fbecc219f677fad3276ef136249f6",
+      "bytes": 261528,
+      "sha256": "f31308bf0454f1151b7f5ef905617820bab39230b6addb17bc3be4d972f095f2",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/EIA/EQUIDAE/maps/disease_map_EIA_EQUIDAE_reiter_de.png"
       }
@@ -433,8 +437,8 @@
       "variant": "reiter",
       "name": "disease_map_EIA_EQUIDAE_reiter_fr.png",
       "path": "out/2026-08/EIA/EQUIDAE/maps/disease_map_EIA_EQUIDAE_reiter_fr.png",
-      "bytes": 260825,
-      "sha256": "7304eea7e54e01bbdf60588f04a051b1eb6e906ba76ab1b754a23527007c6caf",
+      "bytes": 260911,
+      "sha256": "b9a7f6cb45504ca258697e48f37bcd768281feb0cf718d19af12e99990cebdf8",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/EIA/EQUIDAE/maps/disease_map_EIA_EQUIDAE_reiter_fr.png"
       }
@@ -448,8 +452,8 @@
       "variant": "reiter",
       "name": "disease_map_EIA_EQUIDAE_reiter_it.png",
       "path": "out/2026-08/EIA/EQUIDAE/maps/disease_map_EIA_EQUIDAE_reiter_it.png",
-      "bytes": 259910,
-      "sha256": "ddaee237e8068aadf997565d2d87c36f215c1f0121d11822b6e60204b4ff9da2",
+      "bytes": 259920,
+      "sha256": "c880a767ff3b62cbd6fd44f6c4421f7654c6305e47d5c73e91f7486fda4639e4",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/EIA/EQUIDAE/maps/disease_map_EIA_EQUIDAE_reiter_it.png"
       }
@@ -463,8 +467,8 @@
       "variant": "reiter",
       "name": "disease_map_EIA_EQUIDAE_reiter_en.png",
       "path": "out/2026-08/EIA/EQUIDAE/maps/disease_map_EIA_EQUIDAE_reiter_en.png",
-      "bytes": 259516,
-      "sha256": "c9ea06ba943511cf86a9828ccf0990ec2919dbe2fa2df45374edaded1ab0d418",
+      "bytes": 259712,
+      "sha256": "894ff15fcfb65d5829a9c19cfa68aa6bbb09611e5dd4290a4fc6827f650b05bc",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/EIA/EQUIDAE/maps/disease_map_EIA_EQUIDAE_reiter_en.png"
       }
@@ -478,8 +482,8 @@
       "variant": "reiter",
       "name": "disease_map_HPAI_GEFLUEGEL_reiter_de.png",
       "path": "out/2026-08/HPAI/GEFLUEGEL/maps/disease_map_HPAI_GEFLUEGEL_reiter_de.png",
-      "bytes": 260073,
-      "sha256": "cc6040c2d4eebfed0a0718e403ada79b8675f61214dd186af0ca3180e023d4af",
+      "bytes": 261046,
+      "sha256": "4352861b725c7f434b45b42f042ba56c493ed1165554fd412655878674f404fa",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/HPAI/GEFLUEGEL/maps/disease_map_HPAI_GEFLUEGEL_reiter_de.png"
       }
@@ -493,8 +497,8 @@
       "variant": "reiter",
       "name": "disease_map_HPAI_GEFLUEGEL_reiter_fr.png",
       "path": "out/2026-08/HPAI/GEFLUEGEL/maps/disease_map_HPAI_GEFLUEGEL_reiter_fr.png",
-      "bytes": 260341,
-      "sha256": "93ac966ddbef6e566ef1a3c72391ac3e882fec66d8be07f338afa0743a9ba79e",
+      "bytes": 260426,
+      "sha256": "f05963b8fbe7a024bf876e5d5b73d017e11380f847ac3ff3468ab4e7f37a9845",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/HPAI/GEFLUEGEL/maps/disease_map_HPAI_GEFLUEGEL_reiter_fr.png"
       }
@@ -508,8 +512,8 @@
       "variant": "reiter",
       "name": "disease_map_HPAI_GEFLUEGEL_reiter_it.png",
       "path": "out/2026-08/HPAI/GEFLUEGEL/maps/disease_map_HPAI_GEFLUEGEL_reiter_it.png",
-      "bytes": 259432,
-      "sha256": "785e30b783173894e0e81b0010c75cb745a973183b2d5f08a7f786442aef709a",
+      "bytes": 259439,
+      "sha256": "ff53e435cd376ae7f04fc33f9f70786be9f18402b7076a5da1c9fc2ba9059d4c",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/HPAI/GEFLUEGEL/maps/disease_map_HPAI_GEFLUEGEL_reiter_it.png"
       }
@@ -523,8 +527,8 @@
       "variant": "reiter",
       "name": "disease_map_HPAI_GEFLUEGEL_reiter_en.png",
       "path": "out/2026-08/HPAI/GEFLUEGEL/maps/disease_map_HPAI_GEFLUEGEL_reiter_en.png",
-      "bytes": 259039,
-      "sha256": "61853bc40229a11db94af5b0bbe9dd7a55aa52d22b6e7920a47936a83333216e",
+      "bytes": 259235,
+      "sha256": "4e47dd45aef155228e8b7f52f63e683284a26f3e29fd13f60b7e3a93444dff95",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/HPAI/GEFLUEGEL/maps/disease_map_HPAI_GEFLUEGEL_reiter_en.png"
       }
@@ -538,8 +542,8 @@
       "variant": "reiter",
       "name": "disease_map_HPAI_VOGEL_GEFANGEN_reiter_de.png",
       "path": "out/2026-08/HPAI/VOGEL_GEFANGEN/maps/disease_map_HPAI_VOGEL_GEFANGEN_reiter_de.png",
-      "bytes": 261545,
-      "sha256": "b2f7b02c3f52764dee6be3e7b70bbd60e540aa3a51fc42ce685a178e7d7b5fc0",
+      "bytes": 262526,
+      "sha256": "c4a19b55de68f9ebda95ca08b723d3567149e7b591a329fadd51fb934e5e270a",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/HPAI/VOGEL_GEFANGEN/maps/disease_map_HPAI_VOGEL_GEFANGEN_reiter_de.png"
       }
@@ -553,8 +557,8 @@
       "variant": "reiter",
       "name": "disease_map_HPAI_VOGEL_GEFANGEN_reiter_fr.png",
       "path": "out/2026-08/HPAI/VOGEL_GEFANGEN/maps/disease_map_HPAI_VOGEL_GEFANGEN_reiter_fr.png",
-      "bytes": 261816,
-      "sha256": "70bba967ee7c99fe8f63416f7a5493443c9c8473a43add39a4b2639560d15650",
+      "bytes": 261904,
+      "sha256": "476dc65317f0ab58d16939b7099e142e89467562d9888627bab52ab91a3da0de",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/HPAI/VOGEL_GEFANGEN/maps/disease_map_HPAI_VOGEL_GEFANGEN_reiter_fr.png"
       }
@@ -568,8 +572,8 @@
       "variant": "reiter",
       "name": "disease_map_HPAI_VOGEL_GEFANGEN_reiter_it.png",
       "path": "out/2026-08/HPAI/VOGEL_GEFANGEN/maps/disease_map_HPAI_VOGEL_GEFANGEN_reiter_it.png",
-      "bytes": 260902,
-      "sha256": "38fb250b1206bf733923ce71da07ad4f6b1f54a253475cbcfc1ae7a62015c47e",
+      "bytes": 260910,
+      "sha256": "8aa5a749a52223ef6b07747e7c3da017661fabf740959278d8f9faa34a160cd9",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/HPAI/VOGEL_GEFANGEN/maps/disease_map_HPAI_VOGEL_GEFANGEN_reiter_it.png"
       }
@@ -583,8 +587,8 @@
       "variant": "reiter",
       "name": "disease_map_HPAI_VOGEL_GEFANGEN_reiter_en.png",
       "path": "out/2026-08/HPAI/VOGEL_GEFANGEN/maps/disease_map_HPAI_VOGEL_GEFANGEN_reiter_en.png",
-      "bytes": 260503,
-      "sha256": "30b849406c6fa2ef6ace6393dd08e96a6fc061c5e7b11bc9bfb246e6a629c838",
+      "bytes": 260700,
+      "sha256": "2456177b9d24e9f902e20b1d24d880d990438a57240f1436bbb25b86109a2cd6",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/HPAI/VOGEL_GEFANGEN/maps/disease_map_HPAI_VOGEL_GEFANGEN_reiter_en.png"
       }
@@ -598,8 +602,8 @@
       "variant": "reiter",
       "name": "disease_map_HPAI_WILDVOGEL_reiter_de.png",
       "path": "out/2026-08/HPAI/WILDVOGEL/maps/disease_map_HPAI_WILDVOGEL_reiter_de.png",
-      "bytes": 274386,
-      "sha256": "7084a524d3558a916742607da3c47e79132d9a35035fcca5b3ff5dbbfbf7ba04",
+      "bytes": 275331,
+      "sha256": "2e1dcfb16313f9faa840a5e784b57481162ce50ec0397c73ca2743d288f2c202",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/HPAI/WILDVOGEL/maps/disease_map_HPAI_WILDVOGEL_reiter_de.png"
       }
@@ -613,8 +617,8 @@
       "variant": "reiter",
       "name": "disease_map_HPAI_WILDVOGEL_reiter_fr.png",
       "path": "out/2026-08/HPAI/WILDVOGEL/maps/disease_map_HPAI_WILDVOGEL_reiter_fr.png",
-      "bytes": 274624,
-      "sha256": "27215d2c729328f3fc5cc2540b2a3f70b8f3be1d4f18eb203a3428ed290012c2",
+      "bytes": 274712,
+      "sha256": "8ed37f3e3948a3b4bd6a3c9f42a2c1479920613b620fd5ecf64ff8d5fbab51e8",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/HPAI/WILDVOGEL/maps/disease_map_HPAI_WILDVOGEL_reiter_fr.png"
       }
@@ -628,8 +632,8 @@
       "variant": "reiter",
       "name": "disease_map_HPAI_WILDVOGEL_reiter_it.png",
       "path": "out/2026-08/HPAI/WILDVOGEL/maps/disease_map_HPAI_WILDVOGEL_reiter_it.png",
-      "bytes": 273759,
-      "sha256": "f83d69a0c7c1cff5bac19469d20fb981b34bb96901911404b6246d6f0ea80d9e",
+      "bytes": 273779,
+      "sha256": "28b9f2a0fd2c44d25780f48708164b9ea2fc2bfa29fa41d5eb74c76c6ffab9fc",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/HPAI/WILDVOGEL/maps/disease_map_HPAI_WILDVOGEL_reiter_it.png"
       }
@@ -643,8 +647,8 @@
       "variant": "reiter",
       "name": "disease_map_HPAI_WILDVOGEL_reiter_en.png",
       "path": "out/2026-08/HPAI/WILDVOGEL/maps/disease_map_HPAI_WILDVOGEL_reiter_en.png",
-      "bytes": 273349,
-      "sha256": "6fb5bead954961bc12dd002ed76e284134f9a933e136c19d7f64b06bfda97db6",
+      "bytes": 273529,
+      "sha256": "43faeb686743ea1b4625e69d0c053bdc2610a0a98d909e387711a3ec95535125",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/HPAI/WILDVOGEL/maps/disease_map_HPAI_WILDVOGEL_reiter_en.png"
       }
@@ -658,8 +662,8 @@
       "variant": "reiter",
       "name": "disease_map_LSD_RIND_reiter_de.png",
       "path": "out/2026-08/LSD/RIND/maps/disease_map_LSD_RIND_reiter_de.png",
-      "bytes": 259524,
-      "sha256": "6756cd1ab2f3ee05219552b9746c652b3a8a258d7131a8256ed9dab78933ae32",
+      "bytes": 260496,
+      "sha256": "94e41c5f9b5a2be3b676e42da7c620dd6dc9d5275f6ac975a188361a4b48c16d",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/LSD/RIND/maps/disease_map_LSD_RIND_reiter_de.png"
       }
@@ -673,8 +677,8 @@
       "variant": "reiter",
       "name": "disease_map_LSD_RIND_reiter_fr.png",
       "path": "out/2026-08/LSD/RIND/maps/disease_map_LSD_RIND_reiter_fr.png",
-      "bytes": 259794,
-      "sha256": "4b2cdfd40ded46197558e88629deaa9deed4d24c5e34784c980083981082a6e4",
+      "bytes": 259881,
+      "sha256": "51739e921562dc3405866380892a9bc28ae4346e8fe677034409e2cbf6817fa3",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/LSD/RIND/maps/disease_map_LSD_RIND_reiter_fr.png"
       }
@@ -688,8 +692,8 @@
       "variant": "reiter",
       "name": "disease_map_LSD_RIND_reiter_it.png",
       "path": "out/2026-08/LSD/RIND/maps/disease_map_LSD_RIND_reiter_it.png",
-      "bytes": 258886,
-      "sha256": "fee7bc94ac9525ef55136211fc9f4cb461c22172f07455996f371fc1e4d1d605",
+      "bytes": 258890,
+      "sha256": "fc2fe15af940be707f68ebf3533d828b9890a6ecb6f5378993bd5df024c75945",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/LSD/RIND/maps/disease_map_LSD_RIND_reiter_it.png"
       }
@@ -703,8 +707,8 @@
       "variant": "reiter",
       "name": "disease_map_LSD_RIND_reiter_en.png",
       "path": "out/2026-08/LSD/RIND/maps/disease_map_LSD_RIND_reiter_en.png",
-      "bytes": 258491,
-      "sha256": "5cf5b19193432debba9d9a08089c3c3d7e807364f000712f558a69d3988bf271",
+      "bytes": 258685,
+      "sha256": "cf5a1e5cf473dd03770431b5561bb45c654ad7981912f8a7eccbec40bb0f8ea6",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/LSD/RIND/maps/disease_map_LSD_RIND_reiter_en.png"
       }
@@ -718,8 +722,8 @@
       "variant": "reiter",
       "name": "disease_map_MKS_RIND_reiter_de.png",
       "path": "out/2026-08/MKS/RIND/maps/disease_map_MKS_RIND_reiter_de.png",
-      "bytes": 259074,
-      "sha256": "186a884ffebe94fe458facb61345e32ed282a5e52068c040604c89b3601069b2",
+      "bytes": 260046,
+      "sha256": "c82b3ca92651f0609201e3cb572f09d6a0a889fe6117d7977e4d68e338b3c38c",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/MKS/RIND/maps/disease_map_MKS_RIND_reiter_de.png"
       }
@@ -733,8 +737,8 @@
       "variant": "reiter",
       "name": "disease_map_MKS_RIND_reiter_fr.png",
       "path": "out/2026-08/MKS/RIND/maps/disease_map_MKS_RIND_reiter_fr.png",
-      "bytes": 259347,
-      "sha256": "cc979c8e82467e7695082f6b9db7abbeb9aaf7c4bc52002381dbc95a57480865",
+      "bytes": 259433,
+      "sha256": "df561e56c61e82dbf096a867a9a71a7584c3d5dd18204921cf78912de6983649",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/MKS/RIND/maps/disease_map_MKS_RIND_reiter_fr.png"
       }
@@ -748,8 +752,8 @@
       "variant": "reiter",
       "name": "disease_map_MKS_RIND_reiter_it.png",
       "path": "out/2026-08/MKS/RIND/maps/disease_map_MKS_RIND_reiter_it.png",
-      "bytes": 258439,
-      "sha256": "22c3b5690ead936c84511fcf3a5c6722344d662aac7d237ebaf78f72851d3c57",
+      "bytes": 258444,
+      "sha256": "efaf363355a5a8c44c58db4afc8ab8a91672b982e243c96b9c9839ca464fe87f",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/MKS/RIND/maps/disease_map_MKS_RIND_reiter_it.png"
       }
@@ -763,8 +767,8 @@
       "variant": "reiter",
       "name": "disease_map_MKS_RIND_reiter_en.png",
       "path": "out/2026-08/MKS/RIND/maps/disease_map_MKS_RIND_reiter_en.png",
-      "bytes": 258047,
-      "sha256": "ce95325fcda0873527ab262f21543036a72b067704768e991db52f0c97531826",
+      "bytes": 258240,
+      "sha256": "3732b2712e056d3cd38af7384d90d18d22c584656b64600841d304c2a5dd8d7f",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/MKS/RIND/maps/disease_map_MKS_RIND_reiter_en.png"
       }
@@ -778,8 +782,8 @@
       "variant": "reiter",
       "name": "disease_map_MKS_SCHAF_reiter_de.png",
       "path": "out/2026-08/MKS/SCHAF/maps/disease_map_MKS_SCHAF_reiter_de.png",
-      "bytes": 259771,
-      "sha256": "83f68088136410d22b116a57aee6b920a1a44536f58f622f83d93215bd243db5",
+      "bytes": 260744,
+      "sha256": "462edaccd1a19ceaef3c8da271e7a44a479abc22c41e6baef2e5985bb263aba0",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/MKS/SCHAF/maps/disease_map_MKS_SCHAF_reiter_de.png"
       }
@@ -793,8 +797,8 @@
       "variant": "reiter",
       "name": "disease_map_MKS_SCHAF_reiter_fr.png",
       "path": "out/2026-08/MKS/SCHAF/maps/disease_map_MKS_SCHAF_reiter_fr.png",
-      "bytes": 260044,
-      "sha256": "773162bb07eca9378ff4a58c17bc8a48b9c4e663d32430f5b87cf264ea6207cd",
+      "bytes": 260130,
+      "sha256": "da1a8fc111735661a518a44da5a7242d49369fedccfce9ced2f51a41279fb6cb",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/MKS/SCHAF/maps/disease_map_MKS_SCHAF_reiter_fr.png"
       }
@@ -808,8 +812,8 @@
       "variant": "reiter",
       "name": "disease_map_MKS_SCHAF_reiter_it.png",
       "path": "out/2026-08/MKS/SCHAF/maps/disease_map_MKS_SCHAF_reiter_it.png",
-      "bytes": 259136,
-      "sha256": "96f4c3da05b3a9b89b3b401fb542800689300d13a143e35bee2527ac551e567e",
+      "bytes": 259141,
+      "sha256": "784939c8dac8bceb9b2439bb7157238dcdae101b8688b37584320845a64c3061",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/MKS/SCHAF/maps/disease_map_MKS_SCHAF_reiter_it.png"
       }
@@ -823,8 +827,8 @@
       "variant": "reiter",
       "name": "disease_map_MKS_SCHAF_reiter_en.png",
       "path": "out/2026-08/MKS/SCHAF/maps/disease_map_MKS_SCHAF_reiter_en.png",
-      "bytes": 258742,
-      "sha256": "1ebfa60edcda39ab0ca73d3bd75caadea6855c37672ce92bbc3920f56fc0c738",
+      "bytes": 258937,
+      "sha256": "e37b7a7b99b2110c7b7e5187bff4e36695f3245e81b71492a92d771654ea8f86",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/MKS/SCHAF/maps/disease_map_MKS_SCHAF_reiter_en.png"
       }
@@ -838,8 +842,8 @@
       "variant": "reiter",
       "name": "disease_map_MKS_SCHAF_ZIEGE_reiter_de.png",
       "path": "out/2026-08/MKS/SCHAF_ZIEGE/maps/disease_map_MKS_SCHAF_ZIEGE_reiter_de.png",
-      "bytes": 259659,
-      "sha256": "8466f3368f0c66813894a2852c4511032d63c423a4cdeed688a6c35ef0b2e8fe",
+      "bytes": 260629,
+      "sha256": "b43f3175c981e33d23046c121769e8a8a5b464dc9e82fa918d94aa2e43fed4e8",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/MKS/SCHAF_ZIEGE/maps/disease_map_MKS_SCHAF_ZIEGE_reiter_de.png"
       }
@@ -853,8 +857,8 @@
       "variant": "reiter",
       "name": "disease_map_MKS_SCHAF_ZIEGE_reiter_fr.png",
       "path": "out/2026-08/MKS/SCHAF_ZIEGE/maps/disease_map_MKS_SCHAF_ZIEGE_reiter_fr.png",
-      "bytes": 259932,
-      "sha256": "09dbd018e95c782467e2a24c15927eaf357f667f9efbee14a337b17aa66622f3",
+      "bytes": 260018,
+      "sha256": "0327f9dc1d6f178d8942f59beebe5476896f66241b6e02bcae0f06bf30e6a6e3",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/MKS/SCHAF_ZIEGE/maps/disease_map_MKS_SCHAF_ZIEGE_reiter_fr.png"
       }
@@ -868,8 +872,8 @@
       "variant": "reiter",
       "name": "disease_map_MKS_SCHAF_ZIEGE_reiter_it.png",
       "path": "out/2026-08/MKS/SCHAF_ZIEGE/maps/disease_map_MKS_SCHAF_ZIEGE_reiter_it.png",
-      "bytes": 259025,
-      "sha256": "3e65d5ce40b2a6e78989cdd8703041acec385c18d9fb5609ea3013f91e1db208",
+      "bytes": 259028,
+      "sha256": "9e474d100c1044416d772e2f23b01f303e9642e1cfb37f99f7b3ec6f8003fda8",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/MKS/SCHAF_ZIEGE/maps/disease_map_MKS_SCHAF_ZIEGE_reiter_it.png"
       }
@@ -883,8 +887,8 @@
       "variant": "reiter",
       "name": "disease_map_MKS_SCHAF_ZIEGE_reiter_en.png",
       "path": "out/2026-08/MKS/SCHAF_ZIEGE/maps/disease_map_MKS_SCHAF_ZIEGE_reiter_en.png",
-      "bytes": 258630,
-      "sha256": "2b67057b991f77b047bffb27b7b76bfbb5a19cea41ab00da292e31859298d3d7",
+      "bytes": 258825,
+      "sha256": "63ad76e68715405c0518249514157228f44c0409a170d5b49bc47a8362fc713c",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/MKS/SCHAF_ZIEGE/maps/disease_map_MKS_SCHAF_ZIEGE_reiter_en.png"
       }
@@ -898,8 +902,8 @@
       "variant": "reiter",
       "name": "disease_map_MKS_SCHWEIN_reiter_de.png",
       "path": "out/2026-08/MKS/SCHWEIN/maps/disease_map_MKS_SCHWEIN_reiter_de.png",
-      "bytes": 258830,
-      "sha256": "566ba08ca8bf2ff261d6117f0306ca0d7f0492a22044a03a72e1503a361b876e",
+      "bytes": 259799,
+      "sha256": "567cddf37b9dc7625fa92ae174b085a97b6ca8ced42a7013fcef53620d303d9d",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/MKS/SCHWEIN/maps/disease_map_MKS_SCHWEIN_reiter_de.png"
       }
@@ -913,8 +917,8 @@
       "variant": "reiter",
       "name": "disease_map_MKS_SCHWEIN_reiter_fr.png",
       "path": "out/2026-08/MKS/SCHWEIN/maps/disease_map_MKS_SCHWEIN_reiter_fr.png",
-      "bytes": 259101,
-      "sha256": "93ab93b98a0f8e97211aa2063479b4d44374976095ec8c0343319f079a09c9c4",
+      "bytes": 259189,
+      "sha256": "7c7c8bf831d14ca344f6e6f43f4244ab482dbe4cb8c8d5457abf8ff1b847efdf",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/MKS/SCHWEIN/maps/disease_map_MKS_SCHWEIN_reiter_fr.png"
       }
@@ -928,8 +932,8 @@
       "variant": "reiter",
       "name": "disease_map_MKS_SCHWEIN_reiter_it.png",
       "path": "out/2026-08/MKS/SCHWEIN/maps/disease_map_MKS_SCHWEIN_reiter_it.png",
-      "bytes": 258192,
-      "sha256": "157f92118afcafe1ad5aa2a4e9f2a138e718cd4c50b299069da4f36f6d6faa21",
+      "bytes": 258198,
+      "sha256": "18946e81b13b19e0cc9eb57f4f43e72decfd8a54ab092adcb580b62eaf78ad33",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/MKS/SCHWEIN/maps/disease_map_MKS_SCHWEIN_reiter_it.png"
       }
@@ -943,8 +947,8 @@
       "variant": "reiter",
       "name": "disease_map_MKS_SCHWEIN_reiter_en.png",
       "path": "out/2026-08/MKS/SCHWEIN/maps/disease_map_MKS_SCHWEIN_reiter_en.png",
-      "bytes": 257805,
-      "sha256": "2232f40db2eed84b2142a35ed1c5a187c6f498495922f505369452754d9dd5bc",
+      "bytes": 257998,
+      "sha256": "87457c65c0a9ee11bf6e592ff913140f23eeadb544cc7f244ce59cf36788f799",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/MKS/SCHWEIN/maps/disease_map_MKS_SCHWEIN_reiter_en.png"
       }
@@ -958,8 +962,8 @@
       "variant": "reiter",
       "name": "disease_map_MKS_ZIEGE_reiter_de.png",
       "path": "out/2026-08/MKS/ZIEGE/maps/disease_map_MKS_ZIEGE_reiter_de.png",
-      "bytes": 258899,
-      "sha256": "9bf9684aa6dcd8f2513284b84d771c941228acc509c0ad28ec64ebbccb46a1bf",
+      "bytes": 259868,
+      "sha256": "5b4a57314a85bf804d8744cc4ef202f798ff822b113e0fc4fb426b85892aaa38",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/MKS/ZIEGE/maps/disease_map_MKS_ZIEGE_reiter_de.png"
       }
@@ -973,8 +977,8 @@
       "variant": "reiter",
       "name": "disease_map_MKS_ZIEGE_reiter_fr.png",
       "path": "out/2026-08/MKS/ZIEGE/maps/disease_map_MKS_ZIEGE_reiter_fr.png",
-      "bytes": 259172,
-      "sha256": "fc72190c4510ce416f19da934b9fc2dcb2c02e4168a8c666d7e10efa552731bb",
+      "bytes": 259258,
+      "sha256": "a55a8d5aff18eeec907ba4071f815c6bf90f32bd4cda3ea65b720b49693debe2",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/MKS/ZIEGE/maps/disease_map_MKS_ZIEGE_reiter_fr.png"
       }
@@ -988,8 +992,8 @@
       "variant": "reiter",
       "name": "disease_map_MKS_ZIEGE_reiter_it.png",
       "path": "out/2026-08/MKS/ZIEGE/maps/disease_map_MKS_ZIEGE_reiter_it.png",
-      "bytes": 258261,
-      "sha256": "c7919b1a7ac4140dd5ad5818faabb0794c33269f2d546b79dfbfbda4a280d2a6",
+      "bytes": 258267,
+      "sha256": "fcee64eeb5745c36d57160d22a2334a459d8b708a2a9c182289cd29be83d58c8",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/MKS/ZIEGE/maps/disease_map_MKS_ZIEGE_reiter_it.png"
       }
@@ -1003,8 +1007,8 @@
       "variant": "reiter",
       "name": "disease_map_MKS_ZIEGE_reiter_en.png",
       "path": "out/2026-08/MKS/ZIEGE/maps/disease_map_MKS_ZIEGE_reiter_en.png",
-      "bytes": 257874,
-      "sha256": "26a926c93551b77d48cadc71fb756cec43a1bafdfbc6dc0f236c70d856b0403c",
+      "bytes": 258068,
+      "sha256": "64d1a1216a6669b0d85113a598353598381e90474315dca873e4b5ed17850a9e",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/MKS/ZIEGE/maps/disease_map_MKS_ZIEGE_reiter_en.png"
       }
@@ -1018,8 +1022,8 @@
       "variant": "reiter",
       "name": "disease_map_ND_GEFLUEGEL_reiter_de.png",
       "path": "out/2026-08/ND/GEFLUEGEL/maps/disease_map_ND_GEFLUEGEL_reiter_de.png",
-      "bytes": 262213,
-      "sha256": "38757c8b79e6e2ad8de988feda9866e52ebb438ce54874297695e7256f0d139c",
+      "bytes": 263198,
+      "sha256": "826a478297d68da907d2fc2d7b4083676be3d9bc6361ab52ede4a07b6c6c7944",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/ND/GEFLUEGEL/maps/disease_map_ND_GEFLUEGEL_reiter_de.png"
       }
@@ -1033,8 +1037,8 @@
       "variant": "reiter",
       "name": "disease_map_ND_GEFLUEGEL_reiter_fr.png",
       "path": "out/2026-08/ND/GEFLUEGEL/maps/disease_map_ND_GEFLUEGEL_reiter_fr.png",
-      "bytes": 262501,
-      "sha256": "9c634c09f56aa143e667d87a469ee4d0a7df86fe7c19b1cac7bed2fbbda5a4ba",
+      "bytes": 262588,
+      "sha256": "b62e6a5ffd2f521b4d332e8f6f42219bfce97723471c20c1d566960485e78c72",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/ND/GEFLUEGEL/maps/disease_map_ND_GEFLUEGEL_reiter_fr.png"
       }
@@ -1048,8 +1052,8 @@
       "variant": "reiter",
       "name": "disease_map_ND_GEFLUEGEL_reiter_it.png",
       "path": "out/2026-08/ND/GEFLUEGEL/maps/disease_map_ND_GEFLUEGEL_reiter_it.png",
-      "bytes": 261569,
-      "sha256": "c63e7238ec00af056cf90a6d81e0145048e96d11eccd751a362f070dc6d5cbbc",
+      "bytes": 261577,
+      "sha256": "0d03f5161df95228302a45da20853f3347e776f690ac01bf92dcb09da7e7a444",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/ND/GEFLUEGEL/maps/disease_map_ND_GEFLUEGEL_reiter_it.png"
       }
@@ -1063,8 +1067,8 @@
       "variant": "reiter",
       "name": "disease_map_ND_GEFLUEGEL_reiter_en.png",
       "path": "out/2026-08/ND/GEFLUEGEL/maps/disease_map_ND_GEFLUEGEL_reiter_en.png",
-      "bytes": 261165,
-      "sha256": "fd70b3afbca3dc983fb7c12693010c3e5712b555f1e5751a76ab519c4b3ccc08",
+      "bytes": 261362,
+      "sha256": "0e718c0cf48885cde76cc446599396d8301af6c26aac3cbd4c06350e46ab2193",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/ND/GEFLUEGEL/maps/disease_map_ND_GEFLUEGEL_reiter_en.png"
       }
@@ -1078,8 +1082,8 @@
       "variant": "reiter",
       "name": "disease_map_ND_VOGEL_GEFANGEN_reiter_de.png",
       "path": "out/2026-08/ND/VOGEL_GEFANGEN/maps/disease_map_ND_VOGEL_GEFANGEN_reiter_de.png",
-      "bytes": 266323,
-      "sha256": "77a3f3f6f2a42f2ab6ad05fdf159c7f097a4eca87a4e5f232a08d55eb253d321",
+      "bytes": 267283,
+      "sha256": "2d49c88ed1a5bbbf69c30504eb8f9ed44735bed9e52dac8dae2f07c57fe0c502",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/ND/VOGEL_GEFANGEN/maps/disease_map_ND_VOGEL_GEFANGEN_reiter_de.png"
       }
@@ -1093,8 +1097,8 @@
       "variant": "reiter",
       "name": "disease_map_ND_VOGEL_GEFANGEN_reiter_fr.png",
       "path": "out/2026-08/ND/VOGEL_GEFANGEN/maps/disease_map_ND_VOGEL_GEFANGEN_reiter_fr.png",
-      "bytes": 266591,
-      "sha256": "4e3ff3fc5ca3a69a66ed0d8fc2c5fa39398c37c102dffe2e94f912262e914bf5",
+      "bytes": 266684,
+      "sha256": "0bd4ed814ef6324acfaadcb1a10c74e69bec6f54a98c9f8845aeaba345c572ad",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/ND/VOGEL_GEFANGEN/maps/disease_map_ND_VOGEL_GEFANGEN_reiter_fr.png"
       }
@@ -1108,8 +1112,8 @@
       "variant": "reiter",
       "name": "disease_map_ND_VOGEL_GEFANGEN_reiter_it.png",
       "path": "out/2026-08/ND/VOGEL_GEFANGEN/maps/disease_map_ND_VOGEL_GEFANGEN_reiter_it.png",
-      "bytes": 265671,
-      "sha256": "b2f79b8cc38c1c12bf521dfba69c8eb0170e6a52d580e915c4314563db3678ab",
+      "bytes": 265688,
+      "sha256": "60cc168df779ca63759730ce60d1c062f8aa0e1d5340535a1182272344b585f8",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/ND/VOGEL_GEFANGEN/maps/disease_map_ND_VOGEL_GEFANGEN_reiter_it.png"
       }
@@ -1123,8 +1127,8 @@
       "variant": "reiter",
       "name": "disease_map_ND_VOGEL_GEFANGEN_reiter_en.png",
       "path": "out/2026-08/ND/VOGEL_GEFANGEN/maps/disease_map_ND_VOGEL_GEFANGEN_reiter_en.png",
-      "bytes": 265242,
-      "sha256": "21220fc3add61b4932b569372ed6ad2264eaa38cfc06c39a3ffd348cc93e0094",
+      "bytes": 265447,
+      "sha256": "dab0d0c500897e103177e8fda7393de0cf36e9fd22ffefd277dac8d779efae12",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/ND/VOGEL_GEFANGEN/maps/disease_map_ND_VOGEL_GEFANGEN_reiter_en.png"
       }
@@ -1138,8 +1142,8 @@
       "variant": "reiter",
       "name": "disease_map_PPR_SCHAF_reiter_de.png",
       "path": "out/2026-08/PPR/SCHAF/maps/disease_map_PPR_SCHAF_reiter_de.png",
-      "bytes": 261627,
-      "sha256": "2bb25c1a0c06092a0b7bfe8427539905f31fdc1799b8dd08037723b4da561d5a",
+      "bytes": 262610,
+      "sha256": "4b9f0c14b3620ef6d1cc1d07727c7176d3c482ae6907cc7115a4a2b45456801f",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/PPR/SCHAF/maps/disease_map_PPR_SCHAF_reiter_de.png"
       }
@@ -1153,8 +1157,8 @@
       "variant": "reiter",
       "name": "disease_map_PPR_SCHAF_reiter_fr.png",
       "path": "out/2026-08/PPR/SCHAF/maps/disease_map_PPR_SCHAF_reiter_fr.png",
-      "bytes": 261902,
-      "sha256": "56505a30ab5f16aab9dd2d3b7f8536f5f0f569a83fc5c3ec0a51b02c3254c433",
+      "bytes": 261990,
+      "sha256": "2ae356bd2cec1b4740a542374109c0473b1c93979349419ce770ff761d4f88f4",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/PPR/SCHAF/maps/disease_map_PPR_SCHAF_reiter_fr.png"
       }
@@ -1168,8 +1172,8 @@
       "variant": "reiter",
       "name": "disease_map_PPR_SCHAF_reiter_it.png",
       "path": "out/2026-08/PPR/SCHAF/maps/disease_map_PPR_SCHAF_reiter_it.png",
-      "bytes": 260984,
-      "sha256": "8f48ea6f605a37d6c4f20343c7ec468e9f90c529f848f516301b969b9ec6bbd9",
+      "bytes": 260993,
+      "sha256": "b1a8ede38fe101440b3d3f4992ae45ad0a385949180efaeb132b81c6ef03ea6b",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/PPR/SCHAF/maps/disease_map_PPR_SCHAF_reiter_it.png"
       }
@@ -1183,8 +1187,8 @@
       "variant": "reiter",
       "name": "disease_map_PPR_SCHAF_reiter_en.png",
       "path": "out/2026-08/PPR/SCHAF/maps/disease_map_PPR_SCHAF_reiter_en.png",
-      "bytes": 260585,
-      "sha256": "1bbc1d15d6f6cd909fcbfab65eb5c425729e68b959e9c8226edd4819c9b1d043",
+      "bytes": 260783,
+      "sha256": "105411ca3ab066433585f19da586e6759f8e0aadb46e5a8c306c871eb61f67f4",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/PPR/SCHAF/maps/disease_map_PPR_SCHAF_reiter_en.png"
       }
@@ -1198,8 +1202,8 @@
       "variant": "reiter",
       "name": "disease_map_PPR_ZIEGE_reiter_de.png",
       "path": "out/2026-08/PPR/ZIEGE/maps/disease_map_PPR_ZIEGE_reiter_de.png",
-      "bytes": 259361,
-      "sha256": "2bff84ca749d62c0156bee5cf615410b1b96ccd8a54eb36cffccf67995b9ce16",
+      "bytes": 260333,
+      "sha256": "1c39f69b393bd6b61f188f39b760536d9b3db8ccf8bd5dfa45a6535d22839c14",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/PPR/ZIEGE/maps/disease_map_PPR_ZIEGE_reiter_de.png"
       }
@@ -1213,8 +1217,8 @@
       "variant": "reiter",
       "name": "disease_map_PPR_ZIEGE_reiter_fr.png",
       "path": "out/2026-08/PPR/ZIEGE/maps/disease_map_PPR_ZIEGE_reiter_fr.png",
-      "bytes": 259635,
-      "sha256": "c8dc9b6d2b3790832ba598624ec628638e642064020bbe1ceb49b1d50595c04d",
+      "bytes": 259722,
+      "sha256": "877ad2d1d80d55ed2ed5f08ea10d38f496fc5dc46f21ad9c3b473c0985fc9678",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/PPR/ZIEGE/maps/disease_map_PPR_ZIEGE_reiter_fr.png"
       }
@@ -1228,8 +1232,8 @@
       "variant": "reiter",
       "name": "disease_map_PPR_ZIEGE_reiter_it.png",
       "path": "out/2026-08/PPR/ZIEGE/maps/disease_map_PPR_ZIEGE_reiter_it.png",
-      "bytes": 258725,
-      "sha256": "b4300f148b48aead8556cce4d4b517aae986957ec0860f7846a6f3b1df78df2d",
+      "bytes": 258730,
+      "sha256": "74d9195f0b41619efaf749256ff086042588026f8f3362a56d3369ad6bb09725",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/PPR/ZIEGE/maps/disease_map_PPR_ZIEGE_reiter_it.png"
       }
@@ -1243,8 +1247,8 @@
       "variant": "reiter",
       "name": "disease_map_PPR_ZIEGE_reiter_en.png",
       "path": "out/2026-08/PPR/ZIEGE/maps/disease_map_PPR_ZIEGE_reiter_en.png",
-      "bytes": 258333,
-      "sha256": "ae69704d2c1bdf71ff4c83be17407c874a2bbddd485cd6a44807e39249ee79cd",
+      "bytes": 258525,
+      "sha256": "b75917215700fd803b159ed36fc8154582d28e3e51fe1b6f0efd8b2a4c8c56b5",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/PPR/ZIEGE/maps/disease_map_PPR_ZIEGE_reiter_en.png"
       }
@@ -1258,8 +1262,8 @@
       "variant": "reiter",
       "name": "disease_map_SHB_BIENE_reiter_de.png",
       "path": "out/2026-08/SHB/BIENE/maps/disease_map_SHB_BIENE_reiter_de.png",
-      "bytes": 259408,
-      "sha256": "47ed7ca9a14a0a1e4089a00fa3198eaede738ea2ca8baeba92870dad441f7292",
+      "bytes": 260379,
+      "sha256": "bea01458d30a08f881e6dbeb809654877fc96e854d7ffa2e05912856877aa60c",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/SHB/BIENE/maps/disease_map_SHB_BIENE_reiter_de.png"
       }
@@ -1273,8 +1277,8 @@
       "variant": "reiter",
       "name": "disease_map_SHB_BIENE_reiter_fr.png",
       "path": "out/2026-08/SHB/BIENE/maps/disease_map_SHB_BIENE_reiter_fr.png",
-      "bytes": 259679,
-      "sha256": "ddf3b3a35afe6090949b46ad3914b9ce2a5e0afbc1e811f2f9b686cb42f61f15",
+      "bytes": 259765,
+      "sha256": "8608bf09fa3ca59af5572118347d890345e6dc665684318d030d34434d3b556b",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/SHB/BIENE/maps/disease_map_SHB_BIENE_reiter_fr.png"
       }
@@ -1288,8 +1292,8 @@
       "variant": "reiter",
       "name": "disease_map_SHB_BIENE_reiter_it.png",
       "path": "out/2026-08/SHB/BIENE/maps/disease_map_SHB_BIENE_reiter_it.png",
-      "bytes": 258767,
-      "sha256": "357eb8a0f6147d6866c22e2ea569acf80255462346d547c3606a91f6d5fcb082",
+      "bytes": 258773,
+      "sha256": "b5cc1ad15208a0c928831a0e14e230008fa5066486ba4bb127c4f5ba0da75007",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/SHB/BIENE/maps/disease_map_SHB_BIENE_reiter_it.png"
       }
@@ -1303,8 +1307,8 @@
       "variant": "reiter",
       "name": "disease_map_SHB_BIENE_reiter_en.png",
       "path": "out/2026-08/SHB/BIENE/maps/disease_map_SHB_BIENE_reiter_en.png",
-      "bytes": 258376,
-      "sha256": "85f11cf6b16da5884dfe01cc0c1c98256517272034f288d6da9fa5f7cfd76a2f",
+      "bytes": 258570,
+      "sha256": "c11cd96908be758ebbb4061c1cc18e9e05756aeefc3093c08ad7c6733b09e290",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/SHB/BIENE/maps/disease_map_SHB_BIENE_reiter_en.png"
       }
@@ -1318,8 +1322,8 @@
       "variant": "reiter",
       "name": "disease_map_SZP_SCHAF_reiter_de.png",
       "path": "out/2026-08/SZP/SCHAF/maps/disease_map_SZP_SCHAF_reiter_de.png",
-      "bytes": 274896,
-      "sha256": "6b8b13b5666ecb7ffa37b6bca3e6cf5410a3be8253e0599aa7d79270af838b6f",
+      "bytes": 275833,
+      "sha256": "af36d7a7fb26881dd0d0243c19942fed4829ad6c8b807e63b9ca47506b69f12b",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/SZP/SCHAF/maps/disease_map_SZP_SCHAF_reiter_de.png"
       }
@@ -1333,8 +1337,8 @@
       "variant": "reiter",
       "name": "disease_map_SZP_SCHAF_reiter_fr.png",
       "path": "out/2026-08/SZP/SCHAF/maps/disease_map_SZP_SCHAF_reiter_fr.png",
-      "bytes": 275176,
-      "sha256": "08e15245842899ae9dc3405a07cf0665c49d1a3f4451bb12e8189aff425b7e9f",
+      "bytes": 275265,
+      "sha256": "14e0b8a2f18a4ab97224822330e732ca24976d63a70b25336a748ece528bc94e",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/SZP/SCHAF/maps/disease_map_SZP_SCHAF_reiter_fr.png"
       }
@@ -1348,8 +1352,8 @@
       "variant": "reiter",
       "name": "disease_map_SZP_SCHAF_reiter_it.png",
       "path": "out/2026-08/SZP/SCHAF/maps/disease_map_SZP_SCHAF_reiter_it.png",
-      "bytes": 274311,
-      "sha256": "4f75d34a1f3692f91d93f1ce7a6fb5ce10fe67bf880691b4d651d3d45e0ac956",
+      "bytes": 274328,
+      "sha256": "b28ca8845e97aff29bd9f37612a04bca00f21dbfc315bd6fa87935cc3bf958b0",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/SZP/SCHAF/maps/disease_map_SZP_SCHAF_reiter_it.png"
       }
@@ -1363,8 +1367,8 @@
       "variant": "reiter",
       "name": "disease_map_SZP_SCHAF_reiter_en.png",
       "path": "out/2026-08/SZP/SCHAF/maps/disease_map_SZP_SCHAF_reiter_en.png",
-      "bytes": 273909,
-      "sha256": "cdf88b1169e8227164314396a254cf87e683d8f34187841566cf339c6d3a8687",
+      "bytes": 274090,
+      "sha256": "9d19ce5449613cc945ddae2aa49d9e379503271ef8043c339fba1fde1b91b1b2",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/SZP/SCHAF/maps/disease_map_SZP_SCHAF_reiter_en.png"
       }
@@ -1378,8 +1382,8 @@
       "variant": "reiter",
       "name": "disease_map_SZP_SCHAF_ZIEGE_reiter_de.png",
       "path": "out/2026-08/SZP/SCHAF_ZIEGE/maps/disease_map_SZP_SCHAF_ZIEGE_reiter_de.png",
-      "bytes": 266228,
-      "sha256": "dd77ae746efa3a5f08e7767c8c76ac5c79f1ed8747a7875ed5e97998f763dd67",
+      "bytes": 267200,
+      "sha256": "1651b445fd5e47d6391e65f756d20cc2d81eca43e2003d326a333bff828d3105",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/SZP/SCHAF_ZIEGE/maps/disease_map_SZP_SCHAF_ZIEGE_reiter_de.png"
       }
@@ -1393,8 +1397,8 @@
       "variant": "reiter",
       "name": "disease_map_SZP_SCHAF_ZIEGE_reiter_fr.png",
       "path": "out/2026-08/SZP/SCHAF_ZIEGE/maps/disease_map_SZP_SCHAF_ZIEGE_reiter_fr.png",
-      "bytes": 266505,
-      "sha256": "c6db9545c2148d052e3fa9d39e35d7e95aaa2a49d6a3e3627e086529234f57dc",
+      "bytes": 266595,
+      "sha256": "bc73e93d6ddeac63919d03745c5e78f51b5d7e006fb078c7332acf20f1de1983",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/SZP/SCHAF_ZIEGE/maps/disease_map_SZP_SCHAF_ZIEGE_reiter_fr.png"
       }
@@ -1408,8 +1412,8 @@
       "variant": "reiter",
       "name": "disease_map_SZP_SCHAF_ZIEGE_reiter_it.png",
       "path": "out/2026-08/SZP/SCHAF_ZIEGE/maps/disease_map_SZP_SCHAF_ZIEGE_reiter_it.png",
-      "bytes": 265586,
-      "sha256": "ef9a56198555171f4a1864868ed7df2e2014ce63f8b29a1cb2a2d3119623522c",
+      "bytes": 265600,
+      "sha256": "cd2f56c7c7dd32dcc27bced6c78e525ff44e72a90ef2b7c69177242345613e52",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/SZP/SCHAF_ZIEGE/maps/disease_map_SZP_SCHAF_ZIEGE_reiter_it.png"
       }
@@ -1423,8 +1427,8 @@
       "variant": "reiter",
       "name": "disease_map_SZP_SCHAF_ZIEGE_reiter_en.png",
       "path": "out/2026-08/SZP/SCHAF_ZIEGE/maps/disease_map_SZP_SCHAF_ZIEGE_reiter_en.png",
-      "bytes": 265161,
-      "sha256": "ffee97bae5aa1c06fdad9c46b25127cbac0c9690abaa585a0bf9375b7678161f",
+      "bytes": 265362,
+      "sha256": "7f4ee14c22cb3aa1a9abe2d6d0b459ba60290ab06332da91f0ce5b58aeb211c0",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/SZP/SCHAF_ZIEGE/maps/disease_map_SZP_SCHAF_ZIEGE_reiter_en.png"
       }
@@ -1438,8 +1442,8 @@
       "variant": "reiter",
       "name": "disease_map_SZP_ZIEGE_reiter_de.png",
       "path": "out/2026-08/SZP/ZIEGE/maps/disease_map_SZP_ZIEGE_reiter_de.png",
-      "bytes": 260264,
-      "sha256": "bb9820feabacf64481d99599e56369785a19f5d1f2bdee473fc85f12903d162a",
+      "bytes": 261237,
+      "sha256": "08a3f7ac8f7c1029f99948216f4b40460f259dce281f696b71615c3a09280b5f",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/SZP/ZIEGE/maps/disease_map_SZP_ZIEGE_reiter_de.png"
       }
@@ -1453,8 +1457,8 @@
       "variant": "reiter",
       "name": "disease_map_SZP_ZIEGE_reiter_fr.png",
       "path": "out/2026-08/SZP/ZIEGE/maps/disease_map_SZP_ZIEGE_reiter_fr.png",
-      "bytes": 260533,
-      "sha256": "459dc1b6f916fd53ad1232117c63b6e20cd177a93e594d212d534327190676f2",
+      "bytes": 260618,
+      "sha256": "ad0c98670f6d206e4daf00730c48b2898c0b82f91573c589ed7b406c8a297df0",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/SZP/ZIEGE/maps/disease_map_SZP_ZIEGE_reiter_fr.png"
       }
@@ -1468,8 +1472,8 @@
       "variant": "reiter",
       "name": "disease_map_SZP_ZIEGE_reiter_it.png",
       "path": "out/2026-08/SZP/ZIEGE/maps/disease_map_SZP_ZIEGE_reiter_it.png",
-      "bytes": 259620,
-      "sha256": "33fcce263148c59315165aa515a23fa9ef6a9905f732332b270e55223af4a65c",
+      "bytes": 259630,
+      "sha256": "21ee76c792571f2bee606fb1c4c18da3f05f2b194f6c89468342f03e3129e0c5",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/SZP/ZIEGE/maps/disease_map_SZP_ZIEGE_reiter_it.png"
       }
@@ -1483,8 +1487,8 @@
       "variant": "reiter",
       "name": "disease_map_SZP_ZIEGE_reiter_en.png",
       "path": "out/2026-08/SZP/ZIEGE/maps/disease_map_SZP_ZIEGE_reiter_en.png",
-      "bytes": 259230,
-      "sha256": "b67d43c5c990d222b57a0b4ae18cb3a97b237d0dc5cb83a0c770b29b6741e59f",
+      "bytes": 259427,
+      "sha256": "767b805b31336b6bc983d99d0aa7222035df6ae84104be8ad35f74ff372319b5",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/SZP/ZIEGE/maps/disease_map_SZP_ZIEGE_reiter_en.png"
       }
@@ -1498,8 +1502,8 @@
       "variant": "reiter",
       "name": "disease_map_TB_RIND_reiter_de.png",
       "path": "out/2026-08/TB/RIND/maps/disease_map_TB_RIND_reiter_de.png",
-      "bytes": 267524,
-      "sha256": "7825f158659bb21308ea35c83d69db877ddf465ab43f9a6cc9288a1f9507a246",
+      "bytes": 268486,
+      "sha256": "7b78e052fe129b1b08dbba13ddecede22bfb44cdb5e88568a6f6326877d83bcb",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TB/RIND/maps/disease_map_TB_RIND_reiter_de.png"
       }
@@ -1513,8 +1517,8 @@
       "variant": "reiter",
       "name": "disease_map_TB_RIND_reiter_fr.png",
       "path": "out/2026-08/TB/RIND/maps/disease_map_TB_RIND_reiter_fr.png",
-      "bytes": 267788,
-      "sha256": "ca96acec4f06baed649f5702c6a6f73971bd21454ce158790ac43db9ac226985",
+      "bytes": 267879,
+      "sha256": "a0b3afd30c1fa6e2c183274f11d577659243a8890dfca0c73a10729bb54b898f",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TB/RIND/maps/disease_map_TB_RIND_reiter_fr.png"
       }
@@ -1528,8 +1532,8 @@
       "variant": "reiter",
       "name": "disease_map_TB_RIND_reiter_it.png",
       "path": "out/2026-08/TB/RIND/maps/disease_map_TB_RIND_reiter_it.png",
-      "bytes": 266891,
-      "sha256": "6e705be0cb57fd289a6eb5bc8fd82224ee649d56574ed70d1d6bfce7c57d2c1e",
+      "bytes": 266900,
+      "sha256": "d1de60a417830e7a2f6d7cbf42130233a3c91243530678a5778d2e98c6d69250",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TB/RIND/maps/disease_map_TB_RIND_reiter_it.png"
       }
@@ -1543,8 +1547,8 @@
       "variant": "reiter",
       "name": "disease_map_TB_RIND_reiter_en.png",
       "path": "out/2026-08/TB/RIND/maps/disease_map_TB_RIND_reiter_en.png",
-      "bytes": 266472,
-      "sha256": "523d6f469111f07a42c55e606b0e6dd37f2de4d0d6f60648fcea8e5b18722e9f",
+      "bytes": 266679,
+      "sha256": "f5576b613cc12798d1f9a4a0bbdf9ba418fbc455824fa5e7f9c714372d6520de",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TB/RIND/maps/disease_map_TB_RIND_reiter_en.png"
       }
@@ -1558,8 +1562,8 @@
       "variant": "reiter",
       "name": "disease_map_TW_HUND_reiter_de.png",
       "path": "out/2026-08/TW/HUND/maps/disease_map_TW_HUND_reiter_de.png",
-      "bytes": 265072,
-      "sha256": "97caa846548bde40de66cedf56c2761e0bc9d4c2f714ade8a6ce04e669741411",
+      "bytes": 266081,
+      "sha256": "5b0f3f02e94d422037056fe85b57f930e8a2c3d063e9afb6b250e7c90f9f306e",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TW/HUND/maps/disease_map_TW_HUND_reiter_de.png"
       }
@@ -1573,8 +1577,8 @@
       "variant": "reiter",
       "name": "disease_map_TW_HUND_reiter_fr.png",
       "path": "out/2026-08/TW/HUND/maps/disease_map_TW_HUND_reiter_fr.png",
-      "bytes": 265353,
-      "sha256": "21cb562ec3ae4c1fa4ac6a213acdc2f992df7cda16dfe1ced938c91f20a209a9",
+      "bytes": 265450,
+      "sha256": "fb8a359ac823a96acf494c733f4c37b4dcdb4167818397ef63b25460c5fc58cf",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TW/HUND/maps/disease_map_TW_HUND_reiter_fr.png"
       }
@@ -1588,8 +1592,8 @@
       "variant": "reiter",
       "name": "disease_map_TW_HUND_reiter_it.png",
       "path": "out/2026-08/TW/HUND/maps/disease_map_TW_HUND_reiter_it.png",
-      "bytes": 264429,
-      "sha256": "106fef2dce60d38c8447f52c3adbae024e809bec573ca649e9b19d8cc3ec6f66",
+      "bytes": 264444,
+      "sha256": "7b946d3816601e01ccd6a85a68f8e4127a3b85aa7979bd7a411907dee07f69da",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TW/HUND/maps/disease_map_TW_HUND_reiter_it.png"
       }
@@ -1603,8 +1607,8 @@
       "variant": "reiter",
       "name": "disease_map_TW_HUND_reiter_en.png",
       "path": "out/2026-08/TW/HUND/maps/disease_map_TW_HUND_reiter_en.png",
-      "bytes": 264023,
-      "sha256": "14098b7b609692dbce8348e4542d346222396a8225cd6c0282092975de284468",
+      "bytes": 264225,
+      "sha256": "a542fc4698f6121c93952fd2be290fb235a8c2c959246e9855002a62cf46ffee",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TW/HUND/maps/disease_map_TW_HUND_reiter_en.png"
       }
@@ -1618,8 +1622,8 @@
       "variant": "reiter",
       "name": "disease_map_TW_KATZE_reiter_de.png",
       "path": "out/2026-08/TW/KATZE/maps/disease_map_TW_KATZE_reiter_de.png",
-      "bytes": 263235,
-      "sha256": "d0486ab79f0b21a3c03adcbc251dda84949b95aa697d56fe4d43824079d01843",
+      "bytes": 264156,
+      "sha256": "0508574f85a1bae289f5c7802875ccabc62891262b789d479143fd5b7aa5dea6",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TW/KATZE/maps/disease_map_TW_KATZE_reiter_de.png"
       }
@@ -1633,8 +1637,8 @@
       "variant": "reiter",
       "name": "disease_map_TW_KATZE_reiter_fr.png",
       "path": "out/2026-08/TW/KATZE/maps/disease_map_TW_KATZE_reiter_fr.png",
-      "bytes": 263452,
-      "sha256": "47c1d8babbe9e3ee077f22ca6ace5d1bc8b914302ea1acdebde4bc63792c0ab7",
+      "bytes": 263516,
+      "sha256": "bbf0a2decd60075b2e214ff7a40b09658dd565fb56ab2158beeeafb95cd0c699",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TW/KATZE/maps/disease_map_TW_KATZE_reiter_fr.png"
       }
@@ -1648,8 +1652,8 @@
       "variant": "reiter",
       "name": "disease_map_TW_KATZE_reiter_it.png",
       "path": "out/2026-08/TW/KATZE/maps/disease_map_TW_KATZE_reiter_it.png",
-      "bytes": 262592,
-      "sha256": "38468c81e6f342e38ce02dfe93ebc496cbed71be6999832222072cf992963821",
+      "bytes": 262600,
+      "sha256": "dcabcd9f5d30ef086ab84d842e057a2146a6345a71f2058333e20e768212284c",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TW/KATZE/maps/disease_map_TW_KATZE_reiter_it.png"
       }
@@ -1663,8 +1667,8 @@
       "variant": "reiter",
       "name": "disease_map_TW_KATZE_reiter_en.png",
       "path": "out/2026-08/TW/KATZE/maps/disease_map_TW_KATZE_reiter_en.png",
-      "bytes": 262176,
-      "sha256": "d969c7549236ff25d0866dbea46bc8aa3adbab6eed9c512b372494abeac9362b",
+      "bytes": 262385,
+      "sha256": "c9581687a290c16ec492e5789d0a064f49282ed7986189c7b416fc77b66145e6",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TW/KATZE/maps/disease_map_TW_KATZE_reiter_en.png"
       }
@@ -1678,8 +1682,8 @@
       "variant": "reiter",
       "name": "disease_map_TW_RIND_reiter_de.png",
       "path": "out/2026-08/TW/RIND/maps/disease_map_TW_RIND_reiter_de.png",
-      "bytes": 262327,
-      "sha256": "2a6c64272458815a066760be67e300c35fc4934e85ccf941d538d6f7ae34e936",
+      "bytes": 263314,
+      "sha256": "ef629c39c4c55e937818dd7b36bce74ff571802f9e6e9a890e3d355067782167",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TW/RIND/maps/disease_map_TW_RIND_reiter_de.png"
       }
@@ -1693,8 +1697,8 @@
       "variant": "reiter",
       "name": "disease_map_TW_RIND_reiter_fr.png",
       "path": "out/2026-08/TW/RIND/maps/disease_map_TW_RIND_reiter_fr.png",
-      "bytes": 262609,
-      "sha256": "658937fa116394bc8435a8a8c34cd3973c2dbc945670b3f32a1d64167e9577ad",
+      "bytes": 262698,
+      "sha256": "552bbc84ac3148a387fa6c7b4c622f25cbec8a6bd2a519ce3859564689eddc39",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TW/RIND/maps/disease_map_TW_RIND_reiter_fr.png"
       }
@@ -1708,8 +1712,8 @@
       "variant": "reiter",
       "name": "disease_map_TW_RIND_reiter_it.png",
       "path": "out/2026-08/TW/RIND/maps/disease_map_TW_RIND_reiter_it.png",
-      "bytes": 261685,
-      "sha256": "3df8de7b155a12612d1008a8c7076fe35de25875304ad8cea16b004834a3a0e7",
+      "bytes": 261692,
+      "sha256": "ac657598945b4770687f46cc9175fc2c0f8c3ed8747b6ccbd4e89a98171e32ed",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TW/RIND/maps/disease_map_TW_RIND_reiter_it.png"
       }
@@ -1723,8 +1727,8 @@
       "variant": "reiter",
       "name": "disease_map_TW_RIND_reiter_en.png",
       "path": "out/2026-08/TW/RIND/maps/disease_map_TW_RIND_reiter_en.png",
-      "bytes": 261282,
-      "sha256": "dceb7a37f45914b1a554f66b2019e5eb6f26d244002a53e4f93eb1fd3239e93a",
+      "bytes": 261480,
+      "sha256": "e906d5a4fabb366e30f7648179814bc444e1c8e8f845f3e960ecf933994bbfa7",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TW/RIND/maps/disease_map_TW_RIND_reiter_en.png"
       }
@@ -1738,8 +1742,8 @@
       "variant": "reiter",
       "name": "disease_map_TW_WILDTIER_reiter_de.png",
       "path": "out/2026-08/TW/WILDTIER/maps/disease_map_TW_WILDTIER_reiter_de.png",
-      "bytes": 261977,
-      "sha256": "0081a59a3953a04586534d86a6f25b43df9ee1e8bfcb9ed9ee29e0445a04b099",
+      "bytes": 262958,
+      "sha256": "83669462298ec3be03f05156d68cf28f287f30a9be19f288fca54f640bce763c",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TW/WILDTIER/maps/disease_map_TW_WILDTIER_reiter_de.png"
       }
@@ -1753,8 +1757,8 @@
       "variant": "reiter",
       "name": "disease_map_TW_WILDTIER_reiter_fr.png",
       "path": "out/2026-08/TW/WILDTIER/maps/disease_map_TW_WILDTIER_reiter_fr.png",
-      "bytes": 262245,
-      "sha256": "79f39125ec940ea8ea5764a31f5425d418cfb181a8d6eebc15f7bff8c7f28d91",
+      "bytes": 262346,
+      "sha256": "094fae2dc7725cd0f930b62f7c6b82e8dcea82801abdb6998c6db33e1dac68ad",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TW/WILDTIER/maps/disease_map_TW_WILDTIER_reiter_fr.png"
       }
@@ -1768,8 +1772,8 @@
       "variant": "reiter",
       "name": "disease_map_TW_WILDTIER_reiter_it.png",
       "path": "out/2026-08/TW/WILDTIER/maps/disease_map_TW_WILDTIER_reiter_it.png",
-      "bytes": 261332,
-      "sha256": "e2d48b87da5bb6d4ad75380a7c16fb7ebaabb66f81bdc7e81ca8602433d927d5",
+      "bytes": 261341,
+      "sha256": "b707e170b4afa129fe6bbbbd474681a8a3f3319abc0c497daad522ab3811c8c8",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TW/WILDTIER/maps/disease_map_TW_WILDTIER_reiter_it.png"
       }
@@ -1783,8 +1787,8 @@
       "variant": "reiter",
       "name": "disease_map_TW_WILDTIER_reiter_en.png",
       "path": "out/2026-08/TW/WILDTIER/maps/disease_map_TW_WILDTIER_reiter_en.png",
-      "bytes": 260928,
-      "sha256": "81dbbf69e2f05e4c9447a69d7fcbd83f60ac453558aacb196ed906dca262f049",
+      "bytes": 261127,
+      "sha256": "7f910757566b99780c308ca168fd3d5f7a74d7b0530288ffc1f3f4ba6085914c",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TW/WILDTIER/maps/disease_map_TW_WILDTIER_reiter_en.png"
       }
@@ -1798,8 +1802,8 @@
       "variant": "reiter",
       "name": "disease_map_TW_ZIEGE_reiter_de.png",
       "path": "out/2026-08/TW/ZIEGE/maps/disease_map_TW_ZIEGE_reiter_de.png",
-      "bytes": 259582,
-      "sha256": "eeae468c681ae06f192cf099cdab67eb890d88860648fbe6388b727465f18ed6",
+      "bytes": 260551,
+      "sha256": "e2518c482ea26c976c142a0124f6f6260c5e949b90b5e996d419d72a96d874ad",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TW/ZIEGE/maps/disease_map_TW_ZIEGE_reiter_de.png"
       }
@@ -1813,8 +1817,8 @@
       "variant": "reiter",
       "name": "disease_map_TW_ZIEGE_reiter_fr.png",
       "path": "out/2026-08/TW/ZIEGE/maps/disease_map_TW_ZIEGE_reiter_fr.png",
-      "bytes": 259849,
-      "sha256": "ed2472d828eedffae1fbe5a0330b5fe40b676e4a5127c7c40c2280b94490e222",
+      "bytes": 259935,
+      "sha256": "631fe7d81d21a8bbaf023123a7ae88a8e6d94a6b623cbd7451d05b87873f66e7",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TW/ZIEGE/maps/disease_map_TW_ZIEGE_reiter_fr.png"
       }
@@ -1828,8 +1832,8 @@
       "variant": "reiter",
       "name": "disease_map_TW_ZIEGE_reiter_it.png",
       "path": "out/2026-08/TW/ZIEGE/maps/disease_map_TW_ZIEGE_reiter_it.png",
-      "bytes": 258945,
-      "sha256": "23335c529931b0baa15183244eb8534d3b3a47d6ba6321db7ddef1ab23d211b6",
+      "bytes": 258949,
+      "sha256": "5c65341b5b675a7cb049a6bb76d697a003304b51b77674ec3bf0d98d3167e478",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TW/ZIEGE/maps/disease_map_TW_ZIEGE_reiter_it.png"
       }
@@ -1843,8 +1847,8 @@
       "variant": "reiter",
       "name": "disease_map_TW_ZIEGE_reiter_en.png",
       "path": "out/2026-08/TW/ZIEGE/maps/disease_map_TW_ZIEGE_reiter_en.png",
-      "bytes": 258551,
-      "sha256": "03807afe623f93ee9328ba6dc89be89dfd5bfa4ec487f9282416e637f22bf80c",
+      "bytes": 258743,
+      "sha256": "15daf2513369e729ff876e9a66af5bb202739110d0b08578c82678675fff25e9",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/TW/ZIEGE/maps/disease_map_TW_ZIEGE_reiter_en.png"
       }
@@ -1858,8 +1862,8 @@
       "variant": "reiter",
       "name": "disease_map_WNF_EQUIDAE_reiter_de.png",
       "path": "out/2026-08/WNF/EQUIDAE/maps/disease_map_WNF_EQUIDAE_reiter_de.png",
-      "bytes": 286989,
-      "sha256": "b7123508b144266bc6c6aa670ac4e456613dbc2599019801241709e14628dce9",
+      "bytes": 287955,
+      "sha256": "7b851adc740b5ffe4c66e944a3047d13beeca0ab9506e8680442b3bcd62793a5",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/WNF/EQUIDAE/maps/disease_map_WNF_EQUIDAE_reiter_de.png"
       }
@@ -1873,8 +1877,8 @@
       "variant": "reiter",
       "name": "disease_map_WNF_EQUIDAE_reiter_fr.png",
       "path": "out/2026-08/WNF/EQUIDAE/maps/disease_map_WNF_EQUIDAE_reiter_fr.png",
-      "bytes": 287261,
-      "sha256": "011a67126dd35d29e4e1e1e84a5f552ddd55a4937abde88085a7c7def393764f",
+      "bytes": 287349,
+      "sha256": "79cb727af9c173b1312d49cc420cd590df12588bdb0bfa08b05ad6a0489d57af",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/WNF/EQUIDAE/maps/disease_map_WNF_EQUIDAE_reiter_fr.png"
       }
@@ -1888,8 +1892,8 @@
       "variant": "reiter",
       "name": "disease_map_WNF_EQUIDAE_reiter_it.png",
       "path": "out/2026-08/WNF/EQUIDAE/maps/disease_map_WNF_EQUIDAE_reiter_it.png",
-      "bytes": 286355,
-      "sha256": "22237fbb9ff080e31c44198be60d1942638747c10ddcb46a2f1ccd5c816aa71e",
+      "bytes": 286362,
+      "sha256": "58389e8f152e3fa9079aa41ebada214f764b933a9aab03249d06cdc6861a8fe3",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/WNF/EQUIDAE/maps/disease_map_WNF_EQUIDAE_reiter_it.png"
       }
@@ -1903,8 +1907,8 @@
       "variant": "reiter",
       "name": "disease_map_WNF_EQUIDAE_reiter_en.png",
       "path": "out/2026-08/WNF/EQUIDAE/maps/disease_map_WNF_EQUIDAE_reiter_en.png",
-      "bytes": 285966,
-      "sha256": "086b00a59871109abbc03277ca8e8c6075245645370a8279126f831aff5cfb44",
+      "bytes": 286159,
+      "sha256": "251bda8b5ff08138ba0ea0e24b26a7146cef2936825f0f29eaf20814853c7b63",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/WNF/EQUIDAE/maps/disease_map_WNF_EQUIDAE_reiter_en.png"
       }
@@ -1918,8 +1922,8 @@
       "variant": "reiter",
       "name": "disease_map_WNF_VOGEL_GEFANGEN_reiter_de.png",
       "path": "out/2026-08/WNF/VOGEL_GEFANGEN/maps/disease_map_WNF_VOGEL_GEFANGEN_reiter_de.png",
-      "bytes": 261302,
-      "sha256": "cb462d96a1986070321ce7a27ca4c24ab862c4a4ea247bef51057b303a0e01bc",
+      "bytes": 262276,
+      "sha256": "22e690387b29d81653bdb237dd9133b3d4342bed17d2cee141de05ef23bb25e0",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/WNF/VOGEL_GEFANGEN/maps/disease_map_WNF_VOGEL_GEFANGEN_reiter_de.png"
       }
@@ -1933,8 +1937,8 @@
       "variant": "reiter",
       "name": "disease_map_WNF_VOGEL_GEFANGEN_reiter_fr.png",
       "path": "out/2026-08/WNF/VOGEL_GEFANGEN/maps/disease_map_WNF_VOGEL_GEFANGEN_reiter_fr.png",
-      "bytes": 261576,
-      "sha256": "736656c5828ae75b610acbdaf447cc2654ffcb59978ed709a32a45f060c3a036",
+      "bytes": 261662,
+      "sha256": "a20ef8ae382de4d91623c96e755e3e5f0f2eaa3e5cb38fe60588da5d39723d42",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/WNF/VOGEL_GEFANGEN/maps/disease_map_WNF_VOGEL_GEFANGEN_reiter_fr.png"
       }
@@ -1948,8 +1952,8 @@
       "variant": "reiter",
       "name": "disease_map_WNF_VOGEL_GEFANGEN_reiter_it.png",
       "path": "out/2026-08/WNF/VOGEL_GEFANGEN/maps/disease_map_WNF_VOGEL_GEFANGEN_reiter_it.png",
-      "bytes": 260665,
-      "sha256": "5da58d4561a9a2227cffbdfc1dc55394af7dbd3db253373319a24e762079954c",
+      "bytes": 260671,
+      "sha256": "63556e3a6f939ae1b6ef07a63c1094c82c68034c05f399eaa5944e719b14ab8d",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/WNF/VOGEL_GEFANGEN/maps/disease_map_WNF_VOGEL_GEFANGEN_reiter_it.png"
       }
@@ -1963,8 +1967,8 @@
       "variant": "reiter",
       "name": "disease_map_WNF_VOGEL_GEFANGEN_reiter_en.png",
       "path": "out/2026-08/WNF/VOGEL_GEFANGEN/maps/disease_map_WNF_VOGEL_GEFANGEN_reiter_en.png",
-      "bytes": 260263,
-      "sha256": "18bec9a73e96c4a15d9b2fccfe0db387db705e28ca126b4679fd60dc479f51d9",
+      "bytes": 260460,
+      "sha256": "2ac03a4d810c34bfa07ca0e2c4bcba8ad5974a3f3ba2debd503373fbe6ff6ce0",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/WNF/VOGEL_GEFANGEN/maps/disease_map_WNF_VOGEL_GEFANGEN_reiter_en.png"
       }
@@ -1978,8 +1982,8 @@
       "variant": "reiter",
       "name": "disease_map_WNF_WILDVOGEL_reiter_de.png",
       "path": "out/2026-08/WNF/WILDVOGEL/maps/disease_map_WNF_WILDVOGEL_reiter_de.png",
-      "bytes": 281403,
-      "sha256": "5ef2fe184296e028876e124157a1e7f869b8ca6c0c4e030d1513e565bd0b846b",
+      "bytes": 282375,
+      "sha256": "d9a82a9025faa41525efca54dd4727b8d44f6df48a4f47e3d84df9fb5ca5a3d5",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/WNF/WILDVOGEL/maps/disease_map_WNF_WILDVOGEL_reiter_de.png"
       }
@@ -1993,8 +1997,8 @@
       "variant": "reiter",
       "name": "disease_map_WNF_WILDVOGEL_reiter_fr.png",
       "path": "out/2026-08/WNF/WILDVOGEL/maps/disease_map_WNF_WILDVOGEL_reiter_fr.png",
-      "bytes": 281686,
-      "sha256": "51eec129e6f526d21b1832d5b82bb6d49eefad9b65f012ab47d850c056bf7d4d",
+      "bytes": 281772,
+      "sha256": "056502547046874e9335717d05f4ded61198c4cc6c13c6262a7057a9190edc9b",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/WNF/WILDVOGEL/maps/disease_map_WNF_WILDVOGEL_reiter_fr.png"
       }
@@ -2008,8 +2012,8 @@
       "variant": "reiter",
       "name": "disease_map_WNF_WILDVOGEL_reiter_it.png",
       "path": "out/2026-08/WNF/WILDVOGEL/maps/disease_map_WNF_WILDVOGEL_reiter_it.png",
-      "bytes": 280783,
-      "sha256": "f33382e028a60ad5bf818c4a80fc2789e385474f6c4be9a9bc948ea7396b60a5",
+      "bytes": 280794,
+      "sha256": "d0f0db89d0b5bf259deb376897278465b0c2ef783e7744a3ef1636378732ddf3",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/WNF/WILDVOGEL/maps/disease_map_WNF_WILDVOGEL_reiter_it.png"
       }
@@ -2023,10 +2027,70 @@
       "variant": "reiter",
       "name": "disease_map_WNF_WILDVOGEL_reiter_en.png",
       "path": "out/2026-08/WNF/WILDVOGEL/maps/disease_map_WNF_WILDVOGEL_reiter_en.png",
-      "bytes": 280386,
-      "sha256": "5a2ac94d58d5ebff8d62fe970509a9c4099e7e91547454aa2bb6932daf4e635e",
+      "bytes": 280580,
+      "sha256": "8ad949a7c98d9ddb229a4592cf9a3a690d11928b0954e996510bf8f0b583585c",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/WNF/WILDVOGEL/maps/disease_map_WNF_WILDVOGEL_reiter_en.png"
+      }
+    },
+    {
+      "kind": "png_disease_empty",
+      "disease_key": "BSE",
+      "animal_group_key": "RIND",
+      "pair": "BSE_RIND",
+      "lang": "de",
+      "variant": "reiter",
+      "name": "disease_map_EMPTY_reiter_de.png",
+      "path": "out/2026-08/EMPTY/disease_map_EMPTY_reiter_de.png",
+      "bytes": 248253,
+      "sha256": "db19f6c12dc9c7c6a0e8b32ef1f86d9a9fe4c6815cb42f68e444f4d24c444bed",
+      "url_data_blv": {
+        "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/EMPTY/disease_map_EMPTY_reiter_de.png"
+      }
+    },
+    {
+      "kind": "png_disease_empty",
+      "disease_key": "BSE",
+      "animal_group_key": "RIND",
+      "pair": "BSE_RIND",
+      "lang": "fr",
+      "variant": "reiter",
+      "name": "disease_map_EMPTY_reiter_fr.png",
+      "path": "out/2026-08/EMPTY/disease_map_EMPTY_reiter_fr.png",
+      "bytes": 249283,
+      "sha256": "2713cee5320050b1c6f12a8ac04afad01f842eedd37c259d04f68d8fa2c22365",
+      "url_data_blv": {
+        "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/EMPTY/disease_map_EMPTY_reiter_fr.png"
+      }
+    },
+    {
+      "kind": "png_disease_empty",
+      "disease_key": "BSE",
+      "animal_group_key": "RIND",
+      "pair": "BSE_RIND",
+      "lang": "it",
+      "variant": "reiter",
+      "name": "disease_map_EMPTY_reiter_it.png",
+      "path": "out/2026-08/EMPTY/disease_map_EMPTY_reiter_it.png",
+      "bytes": 249256,
+      "sha256": "b2372fc79162779e83f81866c4155b107ed1836b463a580fbb4c2e573a3a9892",
+      "url_data_blv": {
+        "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/EMPTY/disease_map_EMPTY_reiter_it.png"
+      }
+    },
+    {
+      "kind": "png_disease_empty",
+      "disease_key": "BSE",
+      "animal_group_key": "RIND",
+      "pair": "BSE_RIND",
+      "lang": "en",
+      "variant": "reiter",
+      "name": "disease_map_EMPTY_reiter_en.png",
+      "path": "out/2026-08/EMPTY/disease_map_EMPTY_reiter_en.png",
+      "bytes": 248711,
+      "sha256": "92f724d1ffbc81fffad79c874cce81d6354c282bc6ef6f2bddf1c385b7fd0db5",
+      "url_data_blv": {
+        "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/EMPTY/disease_map_EMPTY_reiter_en.png"
       }
     },
     {
@@ -2038,8 +2102,8 @@
       "variant": "reiter",
       "name": "eu_hotspot_reiter_de.png",
       "path": "out/2026-08/eu_hotspot_reiter_de.png",
-      "bytes": 334423,
-      "sha256": "ca8e0bad1428933606be6997defbbf354d4cba9968baa0d9df877e35d332e26e",
+      "bytes": 335126,
+      "sha256": "489d255f2935e06aeb81af9c1220536f303739915fedc79ce9abd60867dee117",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/eu_hotspot_reiter_de.png"
       }
@@ -2053,8 +2117,8 @@
       "variant": "reiter",
       "name": "eu_hotspot_reiter_fr.png",
       "path": "out/2026-08/eu_hotspot_reiter_fr.png",
-      "bytes": 331547,
-      "sha256": "c86f6ed9a5c8225133600aca4b8c25c0c6a6451d4f1746848bfe940a7824203a",
+      "bytes": 331664,
+      "sha256": "2d01346965c9887d03fe3b815ac1cbd4149549a475eebf9f959922a420a62f23",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/eu_hotspot_reiter_fr.png"
       }
@@ -2068,8 +2132,8 @@
       "variant": "reiter",
       "name": "eu_hotspot_reiter_it.png",
       "path": "out/2026-08/eu_hotspot_reiter_it.png",
-      "bytes": 329962,
-      "sha256": "8e9b099e2351c7c26bd43ec29881822ef9d208e464963d132ba32795644338e1",
+      "bytes": 329944,
+      "sha256": "b7ef1d0dce63326ed32853c2cf1b2f45dca5133aa34a484fac8fa6fb988755b7",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/eu_hotspot_reiter_it.png"
       }
@@ -2083,8 +2147,8 @@
       "variant": "reiter",
       "name": "eu_hotspot_reiter_en.png",
       "path": "out/2026-08/eu_hotspot_reiter_en.png",
-      "bytes": 331585,
-      "sha256": "cca2a7c2ad03e774b2650732e3da0176918f574efaf4bbe9397861dc96c63738",
+      "bytes": 331676,
+      "sha256": "dc31308948232e6227872e2db20a6c8fa4b6dad840f6182ed672d5513847eda2",
       "url_data_blv": {
         "latest": "https://www.data.blv.admin.ch/ogd/animal_disease_radar/2026/2026-08/eu_hotspot_reiter_en.png"
       }
