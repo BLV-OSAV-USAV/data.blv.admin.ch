@@ -10,6 +10,7 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 165,3,Cadmium,Cadmium,Cadmio,Cadmium,1.67,"[1290, 1836, 989]"
 58,2,Melatonin,Mélatonine,Melatonina,Melatonin,1.0,"[467, 1993]"
 281,2,Ethylendioxid,dioxyde d'éthylène,Ossido di etilene,ethylene dioxide,1.5,"[663, 1192]"
+203,2,Ochratoxin A (OTA),Ochratoxine A (OTA),Ocratossina A (OTA),Ochratoxin A (OTA),1.0,"[1619, 3093]"
 1,2,Escherichia coli,Escherichia coli,Escherichia coli,Escherichia coli,2.0,"[1619, 31]"
 454,2,Farbstoffe,Colorant,Colorante,Dye,1.0,"[1619, 2106]"
 185,2,Mineralöl,Huile minérale,Olio minerale,Mineral oil,2.0,"[156, 989]"
@@ -18,7 +19,6 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 280,1,Ethylendichlord,dichlorure d'éthylène,cloruro di etilene,ethylene dichloride,1.0,[663]
 271,1,Weichmacher,Plastifiant,Plastificante,Plasticiser,1.0,[1290]
 111,1,Mykotoxine,Mycotoxine,Micotossine,Mycotoxin,1.0,[1619]
-203,1,Ochratoxin A (OTA),Ochratoxine A (OTA),Ocratossina A (OTA),Ochratoxin A (OTA),1.0,[1619]
 394,1,Pyrrolizidinalkaloide,Alcaloïde pyrrolizidinique,Alcaloide pirrolizidinico,Pyrrolizidine alkaloids,1.0,[1619]
 69,1,Tetrahydrocannabinol (THC),Tétrahydrocannabinol (THC),Tetraidrocannabinolo (THC),Tetrahydrocannabinol (THC),1.0,[3066]
 354,1,Tianeptin,Tianeptine,Tianeptina,Tianeptin,1.0,[1100]
@@ -48,3 +48,4 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 130,1,Bisphenol S,Bisphénol S,Bisfenolo S,Bisphenol S,1.0,[2384]
 56,1,Aluminium,Aluminium,Alluminio,Aluminium,2.0,[2268]
 561,1,Cascabela thevetia,Cascabela thevetia,Cascabela thevetia,Cascabela thevetia,1.0,[2520]
+143,1,Menschliche Arzneimittelrückstände,Résidus de produits pharmacieutiques humains,Residui di farmaci umani,Human drug residues,1.0,[3093]
