@@ -3,9 +3,9 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 126,27,Per- und polyfluorierte Alkylverbindungen (PFAS),Substances per- et polyfluoroalkylées (PFAS),Sostanze per- e polifluoroalchiliche (PFAS),Per- and polyfluoroalkyl substances (PFAS),1.11,"[2725, 2616, 2756, 2726, 2770, 2895, 2930, 2921, 2905, 2964, 2605, 2614, 2660, 2741, 2647, 2586, 2685, 2710, 2947, 2996, 2974, 3079, 2602, 2618, 2918, 2989, 3009]"
 244,26,Antibiotikaresistenzen,Antibiorésistance,Antibiotico-resistenza,Antibiotic resistance,1.15,"[2604, 2882, 2911, 3043, 2581, 2592, 2654, 3040, 3052, 3057, 3087, 3092, 3091, 2760, 2701, 2705, 2568, 2606, 2629, 2684, 3034, 3015, 3081, 3044, 2748, 2740]"
 125,25,Mikroplastik,microplastiques,microplastica,microplastics,1.16,"[2601, 2698, 2770, 2846, 2872, 2852, 2853, 2873, 3001, 3071, 2789, 3057, 2685, 2783, 2717, 2955, 2704, 2737, 2752, 2850, 2860, 2979, 3069, 2573, 2672]"
-93,21,Salmonella spp.,Salmonella spp.,Salmonella spp.,Salmonella spp.,1.38,"[2565, 2882, 2693, 2634, 2723, 2769, 2777, 2969, 3043, 3059, 2664, 3072, 3003, 3023, 2570, 2661, 2808, 2803, 3036, 2577, 2650]"
+93,20,Salmonella spp.,Salmonella spp.,Salmonella spp.,Salmonella spp.,1.4,"[2882, 2693, 2634, 2723, 2769, 2777, 2969, 3043, 3059, 2664, 3072, 3003, 3023, 2570, 2661, 2808, 2803, 3036, 2577, 2650]"
 111,18,Mykotoxine,Mycotoxine,Micotossine,Mycotoxin,1.28,"[2731, 2784, 2988, 2889, 3086, 3088, 3072, 2715, 2743, 2749, 3070, 2576, 2682, 2794, 2878, 2989, 2923, 2631]"
-19,14,STEC/VTEC,STEC/VTEC,STEC/VTEC,STEC/VTEC,1.36,"[2839, 2584, 2769, 2897, 2610, 2727, 2567, 2661, 2800, 2824, 2812, 2994, 3015, 2686]"
+19,13,STEC/VTEC,STEC/VTEC,STEC/VTEC,STEC/VTEC,1.38,"[2839, 2584, 2769, 2897, 2610, 2727, 2661, 2800, 2824, 2812, 2994, 3015, 2686]"
 86,12,Campylobacter spp.,Campylobacter spp.,Campylobacter spp.,Campylobacter spp.,1.33,"[2857, 2693, 2777, 2786, 2769, 3016, 3003, 2758, 2621, 2931, 2986, 3080]"
 1,12,Escherichia coli,Escherichia coli,Escherichia coli,Escherichia coli,1.33,"[2693, 3047, 2634, 2777, 3040, 2680, 2711, 2766, 2661, 2938, 3053, 2740]"
 9,11,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,1.36,"[2719, 2667, 2634, 2769, 2956, 3067, 2711, 2824, 2813, 3008, 3034]"
@@ -35,7 +35,6 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 90,4,Clostridium botulinum,Clostridium botulinum,Clostridium botulinum,Clostridium botulinum,1.75,"[2919, 3063, 2661, 2655]"
 605,4,Allergen,Allergène,Allergene,Allergen,1.75,"[2940, 2993, 2982, 2999]"
 256,4,Parasiten,Parasites,Parassiti,Parasites,1.0,"[2990, 2991, 2884, 2927]"
-181,4,hochpathogene Aviären Influenza (HPAI),virus de l'influenza aviaire hautement pathogène (IAHP),virus ad alta patogenicità (HPAI) di influenza aviaria,highly pathogenic avian influenza (HPAI) virus,1.25,"[2566, 2564, 2668, 2678]"
 548,3,Bisphenole,Bisphénols,Bisfenoli,Bisphenols,1.67,"[2608, 2617, 3069]"
 333,3,Bacillus spp.,Bacillus spp.,Bacillus spp.,Bacillus spp.,1.67,"[2719, 2643, 2711]"
 31,3,Acinetobacter spp.,Acinetobacter spp.,Acinetobacter spp.,Acinetobacter spp.,1.33,"[2719, 2844, 2771]"
@@ -83,6 +82,7 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 474,2,Enniatin,Ennitatine,Ennitatina,Enniatin,1.5,"[2928, 2821]"
 473,2,Beauvericin,Beauvéricine,Beauvericina,Beauvericin,1.5,"[2928, 2821]"
 401,2,Enterococcus spp.,Enterococcus spp.,Enterococcus spp.,Enterococcus spp.,1.5,"[2963, 2788]"
+181,2,hochpathogene Aviären Influenza (HPAI),virus de l'influenza aviaire hautement pathogène (IAHP),virus ad alta patogenicità (HPAI) di influenza aviaria,highly pathogenic avian influenza (HPAI) virus,1.0,"[2668, 2678]"
 78,1,Zeckenbedingte Fleischallergie,allergie à la viande transmise par les tiques,allergia alla carne causata da zecche,tick-borne meat allergy,2.0,[2706]
 109,1,Nanopartikeln,Nanoparticules,Nanoparticole,Nanoparticles,1.0,[2627]
 457,1,Adenoviren (HAdV),adénovirus,adenovirus,Adenovirus (HAdV),1.0,[2739]
