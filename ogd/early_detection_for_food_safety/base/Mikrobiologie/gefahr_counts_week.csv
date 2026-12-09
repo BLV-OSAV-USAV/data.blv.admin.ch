@@ -1,3 +1,11 @@
 id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne,meldung_ids
-244,2,Antibiotikaresistenzen,Antibiorésistance,Antibiotico-resistenza,Antibiotic resistance,1.0,"[3092, 3091]"
+244,3,Antibiotikaresistenzen,Antibiorésistance,Antibiotico-resistenza,Antibiotic resistance,1.33,"[3092, 3091, 3099]"
+9,1,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,3.0,[3101]
+1,1,Escherichia coli,Escherichia coli,Escherichia coli,Escherichia coli,3.0,[3101]
+106,1,Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),3.0,[3101]
+603,1,Staphylococcus Enterotoxine,entérotoxines de staphylocoques,Staphylococcal enterotoxins,Staphylococcal enterotoxins,3.0,[3101]
+131,1,Mikrobielle Toxine,Toxines microbiennes,Tossine microbiche,Bacterial toxins,3.0,[3101]
+26,1,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,2.0,[3097]
 621,1,Shamonda,Shamonda,Shamonda,Shamonda,0.0,[3096]
+93,1,Salmonella spp.,Salmonella spp.,Salmonella spp.,Salmonella spp.,2.0,[3102]
+19,1,STEC/VTEC,STEC/VTEC,STEC/VTEC,STEC/VTEC,2.0,[3102]

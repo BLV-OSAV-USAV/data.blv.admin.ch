@@ -13,15 +13,16 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 518,5,Nanoplastik,nanoplastique,nanoplastica,Nanoplastic,1.2,"[2872, 2873, 2942, 3001, 2679]"
 56,4,Aluminium,Aluminium,Alluminio,Aluminium,1.25,"[2639, 2691, 3077, 2977]"
 577,4,chemische Elemente,Éléments chimiques,Elementi chimici,chemical elements,1.25,"[2691, 2718, 2703, 2704]"
-166,4,Bisphenol A (BPA),Bisphénol A (BPA),Bisfenolo A (BPA),Bisphenol A (BPA),1.0,"[2770, 2738, 2569, 2617]"
 180,4,Phthalate,phtalates,ftalati,phthalates,1.25,"[2770, 2872, 3039, 2738]"
-244,4,Antibiotikaresistenzen,Antibiorésistance,Antibiotico-resistenza,Antibiotic resistance,1.0,"[3057, 2701, 2568, 2606]"
 548,3,Bisphenole,Bisphénols,Bisfenoli,Bisphenols,1.67,"[2608, 2617, 3069]"
 127,3,Perfluoroctansulfonsäure (PFOS),acide perfluorooctanesulfonique (PFOS),acido perfluoroottansolfonico,Perfluorooctanesulfonic acid (PFOS),1.0,"[2735, 2921, 3001]"
 246,3,Acrylamid,Acrylamide,Acrilammide,Acrylamide,1.67,"[2691, 2690, 2967]"
 46,3,Ciguatera,Ciguatera,Ciguatera,Ciguatera,2.0,"[2699, 3055, 2887]"
+166,3,Bisphenol A (BPA),Bisphénol A (BPA),Bisfenolo A (BPA),Bisphenol A (BPA),1.0,"[2770, 2738, 2617]"
 55,3,6-PPD-Chinon,6-PPD-Chinon,6-PPD-Chinon,6-PPD-Chinon,1.33,"[2998, 2683, 2611]"
+244,3,Antibiotikaresistenzen,Antibiorésistance,Antibiotico-resistenza,Antibiotic resistance,1.0,"[3057, 2701, 2606]"
 576,2,Cereulide,Céreulide,Cereulide,Cereulide,1.0,"[2669, 2712]"
+106,2,Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),2.0,"[2669, 3101]"
 344,2,Chrom,Chrome,Cromo,Chromium,1.0,"[2639, 2718]"
 93,2,Salmonella spp.,Salmonella spp.,Salmonella spp.,Salmonella spp.,2.0,"[2723, 3072]"
 293,2,Bromierte Flammschutzmittel (BFR),Agent ignifuge bromé (BFR),Ritardante di fiamma bromurato (BFR),Brominated flame retardants (BFRs),1.5,"[2872, 2952]"
@@ -41,7 +42,6 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 284,1,MOSH,MOSH,MOSH,MOSH,1.0,[2730]
 285,1,MOAH,MOAH,MOAH,MOAH,1.0,[2730]
 115,1,Antimon,Antimoine,Antimonio,Antimony,1.0,[2657]
-106,1,Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),1.0,[2669]
 249,1,Nickel,Nickel,Nichel,Nickel,1.0,[2639]
 288,1,T-2,T-2,T-2,T-2,1.0,[2731]
 289,1,HT-2,HT-2,HT-2,HT-2,1.0,[2731]
@@ -69,7 +69,11 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 120,1,Rotavirus,Rotavirus,Rotavirus,Rotavirus,2.0,[2891]
 402,1,Thallium,Thallium,Tallio,Thallium,2.0,[3068]
 608,1,Bacillus spp,Bacillus spp,Bacillus spp,Bacillus spp,1.0,[3088]
+9,1,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,3.0,[3101]
 620,1,Semicarbazid,Semicarbazide,Semicarbazide,Semicarbazide,3.0,[3094]
+1,1,Escherichia coli,Escherichia coli,Escherichia coli,Escherichia coli,3.0,[3101]
+603,1,Staphylococcus Enterotoxine,entérotoxines de staphylocoques,Staphylococcal enterotoxins,Staphylococcal enterotoxins,3.0,[3101]
+131,1,Mikrobielle Toxine,Toxines microbiennes,Tossine microbiche,Bacterial toxins,3.0,[3101]
 63,1,Antibiotika,antibiotiques,antibiotici,antibiotics,1.0,[2685]
 216,1,Bis(2-ethylhexyl) phthalate (DEHP),Phtalate de bis(2-éthylhexyle) (DEHP),Di-2-etilesilftalato (DEHP),Bis(2-ethylhexyl) phthalate (DEHP),1.0,[2738]
 214,1,Dibutylphthalate (DBP),Phtalate de dibutyle (DBP),Dibutilftalato (DBP),Dibutyl phthalate (DBP),1.0,[2738]

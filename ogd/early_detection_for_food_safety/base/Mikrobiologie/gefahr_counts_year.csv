@@ -1,12 +1,12 @@
 id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne,meldung_ids
-26,34,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,1.59,"[2732, 2719, 2867, 2688, 2634, 2722, 2777, 2810, 2769, 2811, 3058, 2906, 2981, 2969, 2971, 3016, 2572, 2886, 2762, 2880, 3024, 3003, 3083, 3027, 2711, 3051, 2661, 2854, 2879, 2957, 2973, 3081, 2652, 2836]"
-244,24,Antibiotikaresistenzen,Antibiorésistance,Antibiotico-resistenza,Antibiotic resistance,1.17,"[2604, 2882, 2911, 3043, 2581, 2592, 2654, 3040, 3052, 3057, 3087, 3092, 3091, 2760, 2701, 2705, 2629, 2684, 3034, 3015, 3081, 3044, 2748, 2740]"
-93,20,Salmonella spp.,Salmonella spp.,Salmonella spp.,Salmonella spp.,1.4,"[2882, 2693, 2634, 2723, 2769, 2777, 2969, 3043, 3059, 2664, 3072, 3003, 3023, 2570, 2661, 2808, 2803, 3036, 2577, 2650]"
-19,13,STEC/VTEC,STEC/VTEC,STEC/VTEC,STEC/VTEC,1.38,"[2839, 2584, 2769, 2897, 2610, 2727, 2661, 2800, 2824, 2812, 2994, 3015, 2686]"
+26,35,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,1.6,"[2732, 2719, 2867, 2688, 2634, 2722, 2777, 2810, 2769, 2811, 3058, 2906, 2981, 2969, 2971, 3016, 2572, 2886, 2762, 2880, 3024, 3003, 3083, 3027, 2711, 3097, 3051, 2661, 2854, 2879, 2957, 2973, 3081, 2652, 2836]"
+244,25,Antibiotikaresistenzen,Antibiorésistance,Antibiotico-resistenza,Antibiotic resistance,1.2,"[2604, 2882, 2911, 3043, 2581, 2592, 2654, 3040, 3052, 3057, 3087, 3092, 3091, 2760, 2701, 2705, 2629, 2684, 3034, 3015, 3081, 3099, 3044, 2748, 2740]"
+93,20,Salmonella spp.,Salmonella spp.,Salmonella spp.,Salmonella spp.,1.45,"[2882, 2693, 2634, 2723, 2769, 2777, 2969, 3043, 3059, 2664, 3072, 3003, 3023, 2661, 2808, 2803, 3036, 3102, 2577, 2650]"
+19,14,STEC/VTEC,STEC/VTEC,STEC/VTEC,STEC/VTEC,1.43,"[2839, 2584, 2769, 2897, 2610, 2727, 2661, 2800, 2824, 2812, 2994, 3015, 3102, 2686]"
+1,13,Escherichia coli,Escherichia coli,Escherichia coli,Escherichia coli,1.46,"[2693, 3047, 2634, 2777, 3040, 3101, 2680, 2711, 2766, 2661, 2938, 3053, 2740]"
+9,12,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,1.5,"[2719, 2667, 2634, 2769, 2956, 3067, 3101, 2711, 2824, 2813, 3008, 3034]"
 86,12,Campylobacter spp.,Campylobacter spp.,Campylobacter spp.,Campylobacter spp.,1.33,"[2857, 2693, 2777, 2786, 2769, 3016, 3003, 2758, 2621, 2931, 2986, 3080]"
-1,12,Escherichia coli,Escherichia coli,Escherichia coli,Escherichia coli,1.33,"[2693, 3047, 2634, 2777, 3040, 2680, 2711, 2766, 2661, 2938, 3053, 2740]"
-9,11,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,1.36,"[2719, 2667, 2634, 2769, 2956, 3067, 2711, 2824, 2813, 3008, 3034]"
-106,10,Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),1.3,"[2669, 2969, 2768, 2880, 3038, 3075, 2643, 2983, 2824, 2931]"
+106,11,Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),1.45,"[2669, 2969, 2768, 2880, 3038, 3075, 3101, 2643, 2983, 2824, 2931]"
 94,6,Salmonella Typhimurium,Salmonella Typhimurium,Salmonella Typhimurium,Salmonella Typhimurium,1.17,"[2914, 3043, 2664, 2824, 3036, 2650]"
 87,5,Campylobacter jejuni,Campylobacter jejuni,Campylobacter jejuni,Campylobacter jejuni,1.6,"[2857, 3002, 2951, 3084, 3044]"
 111,5,Mykotoxine,Mycotoxine,Micotossine,Mycotoxin,1.2,"[2731, 3088, 3072, 2743, 2631]"
@@ -70,6 +70,8 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 608,1,Bacillus spp,Bacillus spp,Bacillus spp,Bacillus spp,1.0,[3088]
 617,1,Salmonella Schwarzengrund,Salmonella Schwarzengrund,Salmonella Schwarzengrund,Salmonella Schwarzengrund,1.0,[3050]
 409,1,Cronobacter spp.,Cronobacter spp.,Cronobacter spp.,Cronobacter spp.,1.0,[3087]
+603,1,Staphylococcus Enterotoxine,entérotoxines de staphylocoques,Staphylococcal enterotoxins,Staphylococcal enterotoxins,3.0,[3101]
+131,1,Mikrobielle Toxine,Toxines microbiennes,Tossine microbiche,Bacterial toxins,3.0,[3101]
 239,1,enteroinvasive Escherichia coli (EIEC),Escherichia coli entéro-invasif (EIEC),Escherichia coli enteroinvasiva (EIEC),enteroinvasive Escherichia coli (EIEC),1.0,[2680]
 612,1,Salmonella Strathcona,Salmonella Strathcona,Salmonella Strathcona,Salmonella Strathcona,2.0,[3026]
 156,1,Listeria innocua,Listeria innocua,Listeria innocua,Listeria innocua,2.0,[2711]
