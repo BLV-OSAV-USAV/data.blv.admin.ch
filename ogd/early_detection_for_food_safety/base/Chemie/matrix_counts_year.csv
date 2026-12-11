@@ -1,7 +1,7 @@
 id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne,meldung_ids
 18,27,Diverse Lebensmittel,Aliments divers,Diverse derrate alimentari,Miscellaneous,1.3,"[2615, 2627, 2596, 2618, 2614, 2685, 2681, 2655, 2631, 2633, 2723, 2701, 2691, 2721, 2704, 2712, 2782, 2783, 2747, 2756, 2770, 2779, 2826, 2861, 2819, 2885, 2988]"
-1,15,Nicht spezifiziert,Non spécifié,Non specificato,Unclassified,1.33,"[2617, 2657, 2730, 2737, 2872, 2952, 2989, 3001, 3009, 3000, 3039, 3079, 3029, 3049, 3094]"
-7,9,"Getreide, Getreideprodukte und Körner",Céréales et produits céréaliers,Cereali e prodotti cereali,Cereals And Cereal Products,1.11,"[2679, 2682, 2731, 2778, 2749, 2821, 2878, 2942, 2944]"
+1,16,Nicht spezifiziert,Non spécifié,Non specificato,Unclassified,1.38,"[2617, 2657, 2730, 2737, 2872, 2952, 2989, 3001, 3009, 3000, 3039, 3079, 3029, 3049, 3094, 3104]"
+7,10,"Getreide, Getreideprodukte und Körner",Céréales et produits céréaliers,Cereali e prodotti cereali,Cereals And Cereal Products,1.1,"[2679, 2682, 2731, 2778, 2749, 2821, 2878, 2942, 2944, 2702]"
 3,8,Gemüse,Légumes,Ortaggi,Vegetables,1.12,"[2665, 2690, 2718, 2741, 2838, 2874, 2947, 3042]"
 82,7,Wasser,Eau,Acqua,Waters,1.29,"[2605, 2602, 2757, 2873, 2877, 2947, 3057]"
 6,7,"Milch, Milchprodukte und Milchersatzprodukte","Laits, produits laitiers et substituts de lait","Latte, latticini e succedanei del latte",Dairy Products And Substitutes,1.43,"[2593, 2639, 2998, 3022, 3018, 3088, 3094]"
@@ -18,6 +18,7 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 48,2,"Teigwaren, Reis, andere Getreide und Körner","Pâtes alimentaires, riz, autres céréales et graines","Pasta, riso, altri cereali e grani","Pasta, Rice, Other Grain",1.5,"[2743, 3018]"
 21,2,Kartoffeln,Pommes de terre,Patate,Potatoes,1.5,"[2967, 2960]"
 81,2,"Kaffee, Tee, Frucht- und Kräutertee","Café, thé, tisane aux fruits et aux herbes","Caffè, tè, tè di frutti e di erbe","Coffee, Tea And Herbal Teas",1.0,"[2996, 3077]"
+143,2,Kaffee und Kaffeezubereitungen (inkl. Pulver),Café et préparations à base de café (poudre incluse),Caffè e preparazioni a base di caffè (inclusa polvere),Coffee And Coffe-Based Preparations (Inlc Powdered),1.0,"[3093, 2958]"
 15,1,Alkoholische Getränke,Boissons avec alcool,Bevande alcoliche,Alcoholic Beverages,1.0,[2623]
 23,1,"Blattgemüse (ohne Kohlgemüse), Blattsalate und Algen","Légumes-feuilles (excl. chou), mescluns et algues","Verdure a foglie (esclusi cavoli), insalate a foglie e alghe",Leafy Vegetables (Except Cabbages),1.0,[2600]
 14,1,Alkoholfreie Getränke,Boissons sans alcool,Bevande analcoliche,Non Alcoholic Beverages,1.0,[2644]
@@ -42,4 +43,3 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 54,1,Geflügel,Volailles,Pollame,Poultry,1.0,[3041]
 19,1,Salzige Snacks,Snacks salés,Spuntini salati,Salty Snacks,2.0,[3068]
 120,1,Schwein,Porc,Maiale,Pork,1.0,[3086]
-143,1,Kaffee und Kaffeezubereitungen (inkl. Pulver),Café et préparations à base de café (poudre incluse),Caffè e preparazioni a base di caffè (inclusa polvere),Coffee And Coffe-Based Preparations (Inlc Powdered),1.0,[3093]

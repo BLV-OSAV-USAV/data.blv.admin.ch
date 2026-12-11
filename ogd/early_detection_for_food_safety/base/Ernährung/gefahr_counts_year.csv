@@ -1,5 +1,5 @@
 id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne,meldung_ids
-528,10,Hochverarbeitete Lebensmittel (Ultra-processed Food),Aliment ultratransformé (AUT),Cibi ultralavorati,Ultra-processed Food (UPF),1.0,"[2575, 2689, 2792, 2859, 2773, 2791, 3098, 2742, 2772, 2780]"
+528,11,Hochverarbeitete Lebensmittel (Ultra-processed Food),Aliment ultratransformé (AUT),Cibi ultralavorati,Ultra-processed Food (UPF),1.0,"[2575, 2689, 2792, 2859, 2773, 2791, 3098, 2742, 2772, 2780, 2805]"
 145,6,Mangelernährung,Malnutrition,Malnutrizione,Malnutrition,1.17,"[2677, 3073, 2607, 2588, 2984, 2622]"
 91,2,Pestizide,pesticides,pesticidi,pesticide,1.0,"[2838, 2660]"
 51,2,Vitamin D,Vitamine D,Vitamina D,Vitamine D,1.5,"[2603, 2966]"
@@ -34,7 +34,9 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 241,1,Alternariol,alternariol,alternariolo,alternariol,2.0,[2928]
 474,1,Enniatin,Ennitatine,Ennitatina,Enniatin,2.0,[2928]
 473,1,Beauvericin,Beauvéricine,Beauvericina,Beauvericin,2.0,[2928]
+273,1,Koffein,Caféine,Caffeina,caffein,1.0,[2958]
 307,1,Natriumphosphat,Phosphate de sodium,Fosfato di sodio,Trisodium phosphate,1.0,[3082]
+142,1,Isoflavone,Isoflavone,Isoflavone,Isoflavones,1.0,[3095]
 189,1,Helicobacter pylori,Helicobacter pylori,Helicobacter pylori,Helicobacter pylori,2.0,[2781]
 574,1,Coffein,Caféine,Caffeina,Caffeine,1.0,[2814]
 79,1,Zucker,sucre,zucchero,sugar,1.0,[2716]

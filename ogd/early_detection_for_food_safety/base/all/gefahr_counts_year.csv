@@ -1,30 +1,30 @@
 id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne,meldung_ids
-26,35,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,1.6,"[2732, 2719, 2867, 2688, 2634, 2722, 2777, 2810, 2769, 2811, 3058, 2906, 2981, 2969, 2971, 3016, 2572, 2886, 2762, 2880, 3024, 3003, 3083, 3027, 2711, 3097, 3051, 2661, 2854, 2879, 2957, 2973, 3081, 2652, 2836]"
+26,35,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,1.57,"[2732, 2719, 2867, 2688, 2634, 2722, 2777, 2810, 2769, 2811, 3058, 2906, 2981, 2969, 2971, 3016, 2886, 2762, 2880, 3024, 3003, 3083, 3027, 2711, 3097, 3051, 2661, 2854, 2879, 2957, 2973, 3081, 3103, 2652, 2836]"
+244,29,Antibiotikaresistenzen,Antibiorésistance,Antibiotico-resistenza,Antibiotic resistance,1.17,"[2604, 2882, 2911, 2987, 3043, 2581, 2592, 2654, 3040, 3052, 3057, 3087, 3092, 3091, 2760, 2701, 2705, 2606, 2629, 2671, 2684, 3034, 3015, 3076, 3081, 3099, 3044, 2748, 2740]"
 126,27,Per- und polyfluorierte Alkylverbindungen (PFAS),Substances per- et polyfluoroalkylées (PFAS),Sostanze per- e polifluoroalchiliche (PFAS),Per- and polyfluoroalkyl substances (PFAS),1.11,"[2725, 2616, 2756, 2726, 2770, 2895, 2930, 2921, 2905, 2964, 2605, 2614, 2660, 2741, 2647, 2586, 2685, 2710, 2947, 2996, 2974, 3079, 2602, 2618, 2918, 2989, 3009]"
-244,26,Antibiotikaresistenzen,Antibiorésistance,Antibiotico-resistenza,Antibiotic resistance,1.19,"[2604, 2882, 2911, 3043, 2581, 2592, 2654, 3040, 3052, 3057, 3087, 3092, 3091, 2760, 2701, 2705, 2606, 2629, 2684, 3034, 3015, 3081, 3099, 3044, 2748, 2740]"
 125,25,Mikroplastik,microplastiques,microplastica,microplastics,1.16,"[2601, 2698, 2770, 2846, 2872, 2852, 2853, 2873, 3001, 3071, 2789, 3057, 2685, 2783, 2717, 2955, 2704, 2737, 2752, 2850, 2860, 2979, 3069, 2573, 2672]"
-93,20,Salmonella spp.,Salmonella spp.,Salmonella spp.,Salmonella spp.,1.45,"[2882, 2693, 2634, 2723, 2769, 2777, 2969, 3043, 3059, 2664, 3072, 3003, 3023, 2661, 2808, 2803, 3036, 3102, 2577, 2650]"
-111,18,Mykotoxine,Mycotoxine,Micotossine,Mycotoxin,1.28,"[2731, 2784, 2988, 2889, 3086, 3088, 3072, 2715, 2743, 2749, 3070, 2576, 2682, 2794, 2878, 2989, 2923, 2631]"
-19,14,STEC/VTEC,STEC/VTEC,STEC/VTEC,STEC/VTEC,1.43,"[2839, 2584, 2769, 2897, 2610, 2727, 2661, 2800, 2824, 2812, 2994, 3015, 3102, 2686]"
-1,13,Escherichia coli,Escherichia coli,Escherichia coli,Escherichia coli,1.46,"[2693, 3047, 2634, 2777, 3040, 3101, 2680, 2711, 2766, 2661, 2938, 3053, 2740]"
+93,21,Salmonella spp.,Salmonella spp.,Salmonella spp.,Salmonella spp.,1.43,"[2882, 2693, 2634, 2723, 2769, 2777, 2969, 3043, 3059, 2664, 3072, 3003, 3023, 2661, 2808, 2803, 3036, 3102, 3103, 2577, 2650]"
+111,19,Mykotoxine,Mycotoxine,Micotossine,Mycotoxin,1.26,"[2731, 2784, 2988, 2889, 3086, 3088, 3072, 2715, 2743, 2749, 3070, 2576, 2682, 2794, 2878, 2989, 2923, 2702, 2631]"
+19,15,STEC/VTEC,STEC/VTEC,STEC/VTEC,STEC/VTEC,1.4,"[2839, 2584, 2769, 2897, 2610, 2727, 3074, 2661, 2800, 2824, 2812, 2994, 3015, 3102, 2686]"
+1,14,Escherichia coli,Escherichia coli,Escherichia coli,Escherichia coli,1.43,"[2693, 3047, 2634, 2777, 3040, 3101, 2680, 2711, 2766, 2661, 2938, 3037, 3053, 2740]"
 9,12,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,1.5,"[2719, 2667, 2634, 2769, 2956, 3067, 3101, 2711, 2824, 2813, 3008, 3034]"
 86,12,Campylobacter spp.,Campylobacter spp.,Campylobacter spp.,Campylobacter spp.,1.33,"[2857, 2693, 2777, 2786, 2769, 3016, 3003, 2758, 2621, 2931, 2986, 3080]"
+528,11,Hochverarbeitete Lebensmittel (Ultra-processed Food),Aliment ultratransformé (AUT),Cibi ultralavorati,Ultra-processed Food (UPF),1.0,"[2575, 2689, 2792, 2859, 2773, 2791, 3098, 2742, 2772, 2780, 2805]"
 106,11,Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),1.45,"[2669, 2969, 2768, 2880, 3038, 3075, 3101, 2643, 2983, 2824, 2931]"
-528,10,Hochverarbeitete Lebensmittel (Ultra-processed Food),Aliment ultratransformé (AUT),Cibi ultralavorati,Ultra-processed Food (UPF),1.0,"[2575, 2689, 2792, 2859, 2773, 2791, 3098, 2742, 2772, 2780]"
 91,10,Pestizide,pesticides,pesticidi,pesticide,1.1,"[2838, 2645, 2872, 2660, 2662, 2701, 2574, 2600, 2753, 2826]"
 187,10,Arsen,Arsenic,Arsenico,Arsenic,1.1,"[2639, 2673, 2718, 2648, 2659, 2944, 2757, 2970, 3049, 2663]"
 102,9,Blei,Plomb,Piombo,Lead,1.22,"[2691, 2639, 2718, 2877, 2779, 2891, 2659, 2944, 3049]"
 165,8,Cadmium,Cadmium,Cadmio,Cadmium,1.12,"[2639, 2691, 2718, 2659, 2944, 2778, 2819, 3049]"
+503,7,Aflatoxin,Aflatoxine,Aflatossina,Aflatoxin,1.29,"[2985, 3012, 2891, 2749, 2593, 2794, 2702]"
 167,6,Quecksilber,Mercure,Mercurio,Mercury,1.17,"[2691, 2718, 2659, 2944, 2695, 3049]"
 42,6,Trifluoracetat (TFA),Trifluoracétate (TFA),Trifluoracetato (TFA),Trifluoracetate (TFA),1.17,"[2874, 2899, 2947, 2996, 2598, 2681]"
 94,6,Salmonella Typhimurium,Salmonella Typhimurium,Salmonella Typhimurium,Salmonella Typhimurium,1.17,"[2914, 3043, 2664, 2824, 3036, 2650]"
-503,6,Aflatoxin,Aflatoxine,Aflatossina,Aflatoxin,1.33,"[2985, 3012, 2891, 2749, 2593, 2794]"
+119,6,Norovirus,Norovirus,Norovirus,Norovirus,1.5,"[3016, 2763, 2734, 2863, 3089, 3025]"
 145,6,Mangelernährung,Malnutrition,Malnutrizione,Malnutrition,1.17,"[2677, 3073, 2607, 2588, 2984, 2622]"
 87,5,Campylobacter jejuni,Campylobacter jejuni,Campylobacter jejuni,Campylobacter jejuni,1.6,"[2857, 3002, 2951, 3084, 3044]"
 209,5,Anorganische Arsen,Arsenic inorganique,Arsenico inorganica,Inorganic arsenic,1.6,"[2639, 2891, 3088, 2970, 3018]"
 348,5,Salmonella enterica,Salmonella enterica,Salmonella enterica,Salmonella enterica,1.0,"[2776, 2976, 3087, 3006, 2975]"
 518,5,Nanoplastik,nanoplastique,nanoplastica,Nanoplastic,1.2,"[2872, 2873, 2942, 3001, 2679]"
-119,5,Norovirus,Norovirus,Norovirus,Norovirus,1.6,"[3016, 2763, 2734, 2863, 3025]"
 2,5,Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),1.2,"[2734, 2871, 3025, 3078, 3017]"
 56,4,Aluminium,Aluminium,Alluminio,Aluminium,1.25,"[2639, 2691, 3077, 2977]"
 238,4,Vibrio parahaemolyticus,Vibrio parahaemolyticus,Vibrio parahaemolyticus,Vibrio parahaemolyticus,1.0,"[2634, 2581, 3013, 2798]"
@@ -44,6 +44,7 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 46,3,Ciguatera,Ciguatera,Ciguatera,Ciguatera,2.0,"[2699, 3055, 2887]"
 166,3,Bisphenol A (BPA),Bisphénol A (BPA),Bisfenolo A (BPA),Bisphenol A (BPA),1.0,"[2770, 2738, 2617]"
 230,3,Nitrate,Nitrate,Nitrato,Nitrate,1.67,"[2888, 2876, 2907]"
+107,3,Clostridium perfringens,Clostridium perfringens,Clostridium perfringens,Clostridium perfringens,1.0,"[2992, 3037, 2820]"
 55,3,6-PPD-Chinon,6-PPD-Chinon,6-PPD-Chinon,6-PPD-Chinon,1.33,"[2998, 2683, 2611]"
 45,3,Aspartam,Aspartam,Aspartam,Aspartam,1.0,"[2578, 2594, 2615]"
 7,3,Cyclospora spp.,Cyclospora spp.,Cyclospora spp.,Cyclospora spp.,1.67,"[2891, 2959, 2937]"
@@ -53,6 +54,7 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 241,3,Alternariol,alternariol,alternariolo,alternariol,1.67,"[3086, 3000, 2928]"
 123,3,Salmonella Infantis,Salmonella Infantis,Salmonella Infantis,Salmonella Infantis,1.0,"[2640, 2808, 2650]"
 363,3,Lebensmittelzusatzstoff,additif alimentaire,additivo alimentare,food additive,1.67,"[2620, 2876, 2625]"
+181,3,hochpathogene Aviären Influenza (HPAI),virus de l'influenza aviaire hautement pathogène (IAHP),virus ad alta patogenicità (HPAI) di influenza aviaria,highly pathogenic avian influenza (HPAI) virus,1.0,"[2649, 2668, 2678]"
 23,2,Anisakis spp.,Anisakis spp.,Anisakis spp.,Anisakis spp.,1.0,"[2597, 2990]"
 88,2,Campylobacter coli,Campylobacter coli,Campylobacter coli,Campylobacter coli,1.5,"[2857, 3005]"
 593,2,Tropomyosin,Tropomyosine,Tropomiosina,Tropomyosin,1.5,"[2870, 2980]"
@@ -65,7 +67,6 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 118,2,Aspergillus,Aspergillus,Aspergillus,Aspergillus,1.0,"[2894, 2931]"
 10,2,Toxoplasma gondii,Toxoplasma gondii,Toxoplasma gondii,Toxoplasma gondii,2.0,"[2916, 2926]"
 98,2,Organophosphatester,esters d'organophosphate,esteri di organofosfati,organophosphate ester,1.0,"[2942, 3042]"
-107,2,Clostridium perfringens,Clostridium perfringens,Clostridium perfringens,Clostridium perfringens,1.0,"[2992, 2820]"
 150,2,Glyphosat,Glyphosate,Glifosato,Glyphosate,1.5,"[2628, 2908]"
 51,2,Vitamin D,Vitamine D,Vitamina D,Vitamine D,1.5,"[2603, 2966]"
 574,2,Coffein,Caféine,Caffeina,Caffeine,1.0,"[2644, 2814]"
@@ -82,7 +83,6 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 474,2,Enniatin,Ennitatine,Ennitatina,Enniatin,1.5,"[2928, 2821]"
 473,2,Beauvericin,Beauvéricine,Beauvericina,Beauvericin,1.5,"[2928, 2821]"
 401,2,Enterococcus spp.,Enterococcus spp.,Enterococcus spp.,Enterococcus spp.,1.5,"[2963, 2788]"
-181,2,hochpathogene Aviären Influenza (HPAI),virus de l'influenza aviaire hautement pathogène (IAHP),virus ad alta patogenicità (HPAI) di influenza aviaria,highly pathogenic avian influenza (HPAI) virus,1.0,"[2668, 2678]"
 78,1,Zeckenbedingte Fleischallergie,allergie à la viande transmise par les tiques,allergia alla carne causata da zecche,tick-borne meat allergy,2.0,[2706]
 109,1,Nanopartikeln,Nanoparticules,Nanoparticole,Nanoparticles,1.0,[2627]
 457,1,Adenoviren (HAdV),adénovirus,adenovirus,Adenovirus (HAdV),1.0,[2739]
@@ -170,6 +170,7 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 513,1,Salmonella Stanley,Salmonella Stanley,Salmonella Stanley,Salmonella Stanley,1.0,[2901]
 559,1,bongrekic acid,acide bongrekique,bongrekic acid,bongrekic acid,3.0,[2941]
 470,1,Blastocystis sp.,Blastocystis sp.,Blastocystis sp.,Blastocystis sp.,2.0,[2929]
+273,1,Koffein,Caféine,Caffeina,caffein,1.0,[2958]
 607,1,Toluol,Toluène,Toluene,Toluene,1.0,[2968]
 310,1,Polyethylenterephthalat (PET),Polytéréphtalate d'éthylène (PET),Polietilene tereftalato (PET),Polyethylene terephthalate (PET),1.0,[2979]
 417,1,polypropylen (PP),polypropylène (PP),polipropilene (pp),polypropylene (PP),1.0,[2979]
@@ -180,8 +181,11 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 602,1,Salmonella Bovismorbificans ST377,Salmonella Bovismorbificans ST377,Salmonella Bovismorbificans ST377,Salmonella Bovismorbificans ST377,1.0,[2920]
 565,1,Tetrodotoxine,Tétrodotoxines,Tetrodotossine,Tetrodotoxins,2.0,[2962]
 307,1,Natriumphosphat,Phosphate de sodium,Fosfato di sodio,Trisodium phosphate,1.0,[3082]
+308,1,Fumonisine,Fumonisines,Fumonisine,Fumonisins,1.0,[2702]
 611,1,Brackenfarn-Toxine,Toxines de la fougère aigle,Tossine della felce aquilina,Bracken fern toxins,2.0,[3020]
 203,1,Ochratoxin A (OTA),Ochratoxine A (OTA),Ocratossina A (OTA),Ochratoxin A (OTA),1.0,[3093]
+142,1,Isoflavone,Isoflavone,Isoflavone,Isoflavones,1.0,[3095]
+591,1,Vibrio alginolyticus,Vibrio alginolyticus,Vibrio alginolyticus,Vibrio alginolyticus,1.0,[2862]
 74,1,3-Nitrooxypropanol (3-NOP),3-Nitrooxypropanol (3-NOP),3-Nitroossipropanolo (3-NOP),3-Nitrooxypropanol (3-NOP),1.0,[2646]
 592,1,Salmonella Stanley,Salmonella Stanley,Salmonella Stanley,Salmonella Stanley,1.0,[2866]
 504,1,Dientamoeba fragilis,Dientamoeba fragilis,Dientamoeba fragilis,Dientamoeba fragilis,2.0,[2582]

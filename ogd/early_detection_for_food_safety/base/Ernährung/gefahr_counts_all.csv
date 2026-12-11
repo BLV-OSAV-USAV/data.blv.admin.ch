@@ -1,5 +1,5 @@
 id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne,meldung_ids
-528,21,Hochverarbeitete Lebensmittel (Ultra-processed Food),Aliment ultratransformé (AUT),Cibi ultralavorati,Ultra-processed Food (UPF),1.05,"[2223, 2298, 2371, 2545, 2575, 2689, 2792, 2859, 2283, 2773, 2791, 3098, 2483, 2224, 2466, 2445, 2742, 2772, 2780, 2448, 2396]"
+528,22,Hochverarbeitete Lebensmittel (Ultra-processed Food),Aliment ultratransformé (AUT),Cibi ultralavorati,Ultra-processed Food (UPF),1.05,"[2223, 2298, 2371, 2545, 2575, 2689, 2792, 2859, 2283, 2773, 2791, 3098, 2483, 2224, 2466, 2445, 2742, 2772, 2780, 2805, 2448, 2396]"
 79,14,Zucker,sucre,zucchero,sugar,1.0,"[1648, 2088, 1907, 2191, 1123, 2015, 2439, 712, 846, 1744, 1892, 2056, 2340, 2716]"
 165,13,Cadmium,Cadmium,Cadmio,Cadmium,1.31,"[1095, 1917, 263, 1290, 2639, 750, 392, 532, 1836, 989, 1689, 1898, 1908]"
 102,12,Blei,Plomb,Piombo,Lead,1.25,"[1917, 2498, 2487, 263, 1290, 2639, 750, 701, 1836, 1689, 1908, 2478]"
@@ -14,11 +14,11 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 80,6,Salz,sel,sale,salt,1.33,"[1119, 1612, 1367, 1580, 1437, 2809]"
 363,6,Lebensmittelzusatzstoff,additif alimentaire,additivo alimentare,food additive,1.67,"[1321, 1163, 1315, 1408, 2620, 2876]"
 197,5,Nitrite,Nitrite,Nitrito,Nitrite,1.8,"[226, 316, 259, 750, 2876]"
+273,5,Koffein,Caféine,Caffeina,caffein,1.0,"[622, 747, 1374, 1742, 2958]"
 111,5,Mykotoxine,Mycotoxine,Micotossine,Mycotoxin,1.2,"[1653, 2282, 2450, 1886, 1923]"
 51,5,Vitamin D,Vitamine D,Vitamina D,Vitamine D,1.4,"[210, 54, 2603, 2136, 2966]"
 92,4,Fettleibigkeit,obésité,obesità,obesity,1.0,"[44, 4, 122, 2787]"
 246,4,Acrylamid,Acrylamide,Acrilammide,Acrylamide,1.25,"[458, 1920, 1639, 718]"
-273,4,Koffein,Caféine,Caffeina,caffein,1.0,"[622, 747, 1374, 1742]"
 234,4,Sucralose,Sucralose,Sucralosio,Sucralose,1.25,"[386, 2111, 2297, 2782]"
 49,4,künstlicher Süßstoff,édulcorant artificiel,dolcificante artificiale,artificial sweetener,1.0,"[1522, 1835, 1273, 2840]"
 122,4,Diabetes,diabète,diabete,diabetes,1.25,"[1578, 448, 94, 2619]"
@@ -28,6 +28,7 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 227,3,Erythrit,Érythritol,Eritritolo,Erythritol,1.33,"[1551, 323, 2295]"
 26,3,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,1.33,"[989, 2013, 2407]"
 63,2,Antibiotika,antibiotiques,antibiotici,antibiotics,1.5,"[438, 2118]"
+142,2,Isoflavone,Isoflavone,Isoflavone,Isoflavones,1.0,"[621, 3095]"
 106,2,Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),1.0,"[912, 2643]"
 341,2,Schimmelpilze,Moisissure,Muffa,Mold,1.5,"[1223, 989]"
 243,2,Carboxymethylcellulosen (CMC),Carboxyméthylcellulose (CMC),Carbossimetilcellulosa (CMC),Carboxymethylcellulose (CMC),2.0,"[825, 445]"
@@ -53,7 +54,6 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 236,1,Flüssigstickstoff,Azote liquide,Azoto liquido,Liquid nitrogen,1.0,[413]
 62,1,Tierarzneimittel,les médicaments pour animaux,farmaci per animali,animal drugs,2.0,[524]
 221,1,kurzkettige Chlorparaffine (SCCP),paraffines chlorées à chaîne courte (PCCC),paraffine clorurate a catena corta (PCCC),short-chain chlorinated paraffins (SCCP),1.0,[534]
-142,1,Isoflavone,Isoflavone,Isoflavone,Isoflavones,1.0,[621]
 335,1,Withania somnifera (ashwagandha),Withania somnifera (ashwagandha),Withania somnifera (ashwagandha),Withania somnifera (ashwagandha),1.0,[965]
 367,1,Mono- und Diglyceride von Speisefettsäuren (E471),Mono et diglycérides d'acides gras (E471),Mono- e digliceridi degli acidi grassi (E471),Mono- and diglycerides of fatty acids (E471),1.0,[1154]
 370,1,Polycyclische aromatische Kohlenwasserstoffe,Hydrocarbure aromatique polycyclique,Idrocarburi policiclici aromatici,Polycyclic aromatic hydrocarbon,3.0,[1159]
