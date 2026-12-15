@@ -1,5 +1,5 @@
 id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne,meldung_ids
-26,35,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,1.57,"[2732, 2719, 2867, 2688, 2634, 2722, 2777, 2810, 2769, 2811, 3058, 2906, 2981, 2969, 2971, 3016, 2886, 2762, 2880, 3024, 3003, 3083, 3027, 2711, 3097, 3051, 2661, 2854, 2879, 2957, 2973, 3081, 3103, 2652, 2836]"
+26,36,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,1.56,"[2732, 2719, 2867, 2688, 2634, 2722, 2777, 2810, 2769, 2811, 3058, 2906, 2981, 2969, 2971, 3016, 2886, 2762, 2880, 3024, 3003, 3027, 2711, 3097, 3051, 2661, 2854, 2879, 2957, 2973, 3081, 3103, 3083, 3107, 2652, 2836]"
 244,28,Antibiotikaresistenzen,Antibiorésistance,Antibiotico-resistenza,Antibiotic resistance,1.18,"[2604, 2882, 2911, 2987, 3043, 2581, 2592, 2654, 3040, 3052, 3057, 3087, 3092, 3091, 2760, 2701, 2705, 2629, 2671, 2684, 3034, 3015, 3076, 3081, 3099, 3044, 2748, 2740]"
 93,21,Salmonella spp.,Salmonella spp.,Salmonella spp.,Salmonella spp.,1.43,"[2882, 2693, 2634, 2723, 2769, 2777, 2969, 3043, 3059, 2664, 3072, 3003, 3023, 2661, 2808, 2803, 3036, 3102, 3103, 2577, 2650]"
 19,15,STEC/VTEC,STEC/VTEC,STEC/VTEC,STEC/VTEC,1.4,"[2839, 2584, 2769, 2897, 2610, 2727, 3074, 2661, 2800, 2824, 2812, 2994, 3015, 3102, 2686]"
@@ -13,7 +13,7 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 111,5,Mykotoxine,Mycotoxine,Micotossine,Mycotoxin,1.2,"[2731, 3088, 3072, 2743, 2631]"
 125,5,Mikroplastik,microplastiques,microplastica,microplastics,1.0,"[2698, 2770, 3057, 2955, 2704]"
 348,5,Salmonella enterica,Salmonella enterica,Salmonella enterica,Salmonella enterica,1.0,"[2776, 2976, 3087, 3006, 2975]"
-2,5,Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),1.2,"[2734, 2871, 3025, 3078, 3017]"
+2,5,Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),1.2,"[2734, 2871, 3025, 3017, 3078]"
 238,4,Vibrio parahaemolyticus,Vibrio parahaemolyticus,Vibrio parahaemolyticus,Vibrio parahaemolyticus,1.0,"[2634, 2581, 3013, 2798]"
 176,4,Yersinia enterocolitica,Yersinia enterocolitica,Yersinia enterocolitica,Yersinia enterocolitica,1.25,"[2769, 3064, 2936, 2661]"
 90,4,Clostridium botulinum,Clostridium botulinum,Clostridium botulinum,Clostridium botulinum,1.75,"[2919, 3063, 2661, 2655]"
