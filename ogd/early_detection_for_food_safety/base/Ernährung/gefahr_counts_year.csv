@@ -1,10 +1,11 @@
 id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne,meldung_ids
 528,10,Hochverarbeitete Lebensmittel (Ultra-processed Food),Aliment ultratransformé (AUT),Cibi ultralavorati,Ultra-processed Food (UPF),1.0,"[2689, 2792, 2859, 2773, 2791, 3098, 2742, 2772, 2780, 2805]"
 145,6,Mangelernährung,Malnutrition,Malnutrizione,Malnutrition,1.17,"[2677, 3073, 2607, 2588, 2984, 2622]"
-91,2,Pestizide,pesticides,pesticidi,pesticide,1.0,"[2838, 2660]"
 51,2,Vitamin D,Vitamine D,Vitamina D,Vitamine D,1.5,"[2603, 2966]"
+91,2,Pestizide,pesticides,pesticidi,pesticide,1.0,"[2660, 2838]"
+363,2,Lebensmittelzusatzstoff,additif alimentaire,additivo alimentare,food additive,2.0,"[2876, 2620]"
 45,2,Aspartam,Aspartam,Aspartam,Aspartam,1.0,"[2594, 2615]"
-363,2,Lebensmittelzusatzstoff,additif alimentaire,additivo alimentare,food additive,2.0,"[2620, 2876]"
+234,1,Sucralose,Sucralose,Sucralosio,Sucralose,2.0,[2782]
 165,1,Cadmium,Cadmium,Cadmio,Cadmium,1.0,[2639]
 56,1,Aluminium,Aluminium,Alluminio,Aluminium,1.0,[2639]
 187,1,Arsen,Arsenic,Arsenico,Arsenic,1.0,[2639]
@@ -17,7 +18,11 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 466,1,Polychlorierte Biphenyle (PCB),Polychlorobiphényle (PCB),Policlorobifenili (PCB),Polychlorinated biphenyl (PCB),1.0,[2900]
 126,1,Per- und polyfluorierte Alkylverbindungen (PFAS),Substances per- et polyfluoroalkylées (PFAS),Sostanze per- e polifluoroalchiliche (PFAS),Per- and polyfluoroalkyl substances (PFAS),1.0,[2660]
 185,1,Mineralöl,Huile minérale,Olio minerale,Mineral oil,1.0,[2660]
-307,1,Natriumphosphat,Phosphate de sodium,Fosfato di sodio,Trisodium phosphate,2.0,[3082]
+197,1,Nitrite,Nitrite,Nitrito,Nitrite,2.0,[2876]
+566,1,Kaliumsorbat,Sorbate de potassium,Sorbato di potassio,Potassium sorbate,2.0,[2876]
+230,1,Nitrate,Nitrate,Nitrato,Nitrate,2.0,[2876]
+595,1,Zitronensäure,Acide citrique,Acido citrico,Citrict Acid,2.0,[2876]
+597,1,Natriumerythorbat,Érythorbate de sodium,Eritorbato di sodio,Sodium Erythorbate,2.0,[2876]
 106,1,Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),1.0,[2643]
 333,1,Bacillus spp.,Bacillus spp.,Bacillus spp.,Bacillus spp.,1.0,[2643]
 122,1,Diabetes,diabète,diabete,diabetes,1.0,[2619]
@@ -26,19 +31,14 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 600,1,Ethanol,éthanol,Etanolo,Ethanol,2.0,[2903]
 52,1,Kochsalz (NaCl),Sel de table (NaCl),Sale da tavola (NaCl),Table salt  (NaCl),1.0,[2809]
 80,1,Salz,sel,sale,salt,1.0,[2809]
-197,1,Nitrite,Nitrite,Nitrito,Nitrite,2.0,[2876]
-566,1,Kaliumsorbat,Sorbate de potassium,Sorbato di potassio,Potassium sorbate,2.0,[2876]
 49,1,künstlicher Süßstoff,édulcorant artificiel,dolcificante artificiale,artificial sweetener,1.0,[2840]
-230,1,Nitrate,Nitrate,Nitrato,Nitrate,2.0,[2876]
-595,1,Zitronensäure,Acide citrique,Acido citrico,Citrict Acid,2.0,[2876]
-597,1,Natriumerythorbat,Érythorbate de sodium,Eritorbato di sodio,Sodium Erythorbate,2.0,[2876]
 241,1,Alternariol,alternariol,alternariolo,alternariol,2.0,[2928]
 474,1,Enniatin,Ennitatine,Ennitatina,Enniatin,2.0,[2928]
 473,1,Beauvericin,Beauvéricine,Beauvericina,Beauvericin,2.0,[2928]
 273,1,Koffein,Caféine,Caffeina,caffein,1.0,[2958]
+307,1,Natriumphosphat,Phosphate de sodium,Fosfato di sodio,Trisodium phosphate,2.0,[3082]
 142,1,Isoflavone,Isoflavone,Isoflavone,Isoflavones,1.0,[3095]
 189,1,Helicobacter pylori,Helicobacter pylori,Helicobacter pylori,Helicobacter pylori,2.0,[2781]
 574,1,Coffein,Caféine,Caffeina,Caffeine,1.0,[2814]
 79,1,Zucker,sucre,zucchero,sugar,1.0,[2716]
 583,1,Crataegus mexicana,Crataegus mexicana,Crataegus mexicana,Crataegus mexicana,1.0,[2747]
-234,1,Sucralose,Sucralose,Sucralosio,Sucralose,2.0,[2782]

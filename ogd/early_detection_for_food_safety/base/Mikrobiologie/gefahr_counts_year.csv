@@ -1,63 +1,56 @@
 id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne,meldung_ids
-26,36,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,1.56,"[2732, 2719, 2867, 2688, 2634, 2722, 2777, 2810, 2769, 2811, 3058, 2906, 2981, 2969, 2971, 3016, 2886, 2762, 2880, 3024, 3003, 3027, 2711, 3097, 3051, 2661, 2854, 2879, 2957, 2973, 3081, 3103, 3083, 3107, 2652, 2836]"
-244,28,Antibiotikaresistenzen,Antibiorésistance,Antibiotico-resistenza,Antibiotic resistance,1.18,"[2604, 2882, 2911, 2987, 3043, 2581, 2592, 2654, 3040, 3052, 3057, 3087, 3092, 3091, 2760, 2701, 2705, 2629, 2671, 2684, 3034, 3015, 3076, 3081, 3099, 3044, 2748, 2740]"
-93,21,Salmonella spp.,Salmonella spp.,Salmonella spp.,Salmonella spp.,1.43,"[2882, 2693, 2634, 2723, 2769, 2777, 2969, 3043, 3059, 2664, 3072, 3003, 3023, 2661, 2808, 2803, 3036, 3102, 3103, 2577, 2650]"
-19,15,STEC/VTEC,STEC/VTEC,STEC/VTEC,STEC/VTEC,1.4,"[2839, 2584, 2769, 2897, 2610, 2727, 3074, 2661, 2800, 2824, 2812, 2994, 3015, 3102, 2686]"
-1,14,Escherichia coli,Escherichia coli,Escherichia coli,Escherichia coli,1.43,"[2693, 3047, 2634, 2777, 3040, 3101, 2680, 2711, 2766, 2661, 2938, 3037, 3053, 2740]"
-9,12,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,1.5,"[2719, 2667, 2634, 2769, 2956, 3067, 3101, 2711, 2824, 2813, 3008, 3034]"
-86,12,Campylobacter spp.,Campylobacter spp.,Campylobacter spp.,Campylobacter spp.,1.33,"[2857, 2693, 2777, 2786, 2769, 3016, 3003, 2758, 2621, 2931, 2986, 3080]"
-106,11,Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),1.45,"[2669, 2969, 2768, 2880, 3038, 3075, 3101, 2643, 2983, 2824, 2931]"
+26,36,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,1.56,"[2971, 2879, 2652, 2719, 2634, 2722, 2777, 2810, 2769, 2811, 2906, 2981, 2969, 2886, 2762, 2880, 3024, 3003, 3027, 2711, 3083, 2867, 2732, 2854, 2957, 2973, 3097, 3081, 3103, 3107, 3058, 3051, 3016, 2836, 2661, 2688]"
+244,28,Antibiotikaresistenzen,Antibiorésistance,Antibiotico-resistenza,Antibiotic resistance,1.18,"[2701, 2604, 2882, 2911, 2987, 3043, 2581, 2592, 2654, 3087, 3040, 2760, 2705, 3099, 2629, 2671, 2684, 3015, 3081, 3076, 3057, 3044, 3052, 3034, 3092, 3091, 2748, 2740]"
+93,20,Salmonella spp.,Salmonella spp.,Salmonella spp.,Salmonella spp.,1.45,"[2882, 2693, 2634, 2769, 2777, 2969, 3043, 2664, 3072, 3003, 3023, 3102, 2808, 2803, 3103, 2723, 3059, 2661, 3036, 2650]"
+19,15,STEC/VTEC,STEC/VTEC,STEC/VTEC,STEC/VTEC,1.4,"[2839, 2584, 2769, 2897, 2610, 2727, 3102, 2800, 2824, 2812, 2994, 3015, 3074, 2661, 2686]"
+1,14,Escherichia coli,Escherichia coli,Escherichia coli,Escherichia coli,1.43,"[2693, 3047, 2634, 2777, 2680, 2711, 3101, 3040, 2766, 2938, 3037, 2661, 3053, 2740]"
+9,12,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,1.5,"[2719, 2667, 2634, 2769, 3067, 2711, 3101, 2824, 2813, 3008, 3034, 2956]"
+86,12,Campylobacter spp.,Campylobacter spp.,Campylobacter spp.,Campylobacter spp.,1.33,"[2693, 2777, 2786, 2769, 3003, 2758, 2621, 2931, 3016, 2986, 3080, 2857]"
+106,11,Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),1.45,"[2969, 2768, 2880, 2643, 2983, 3101, 3075, 3038, 2824, 2931, 2669]"
+119,6,Norovirus,Norovirus,Norovirus,Norovirus,1.5,"[3089, 2763, 2863, 3025, 2734, 3016]"
 94,6,Salmonella Typhimurium,Salmonella Typhimurium,Salmonella Typhimurium,Salmonella Typhimurium,1.17,"[2914, 3043, 2664, 2824, 3036, 2650]"
-119,6,Norovirus,Norovirus,Norovirus,Norovirus,1.5,"[3016, 2763, 2734, 2863, 3089, 3025]"
-87,5,Campylobacter jejuni,Campylobacter jejuni,Campylobacter jejuni,Campylobacter jejuni,1.6,"[2857, 3002, 2951, 3084, 3044]"
 111,5,Mykotoxine,Mycotoxine,Micotossine,Mycotoxin,1.2,"[2731, 3088, 3072, 2743, 2631]"
-125,5,Mikroplastik,microplastiques,microplastica,microplastics,1.0,"[2698, 2770, 3057, 2955, 2704]"
-348,5,Salmonella enterica,Salmonella enterica,Salmonella enterica,Salmonella enterica,1.0,"[2776, 2976, 3087, 3006, 2975]"
-2,5,Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),1.2,"[2734, 2871, 3025, 3017, 3078]"
+125,5,Mikroplastik,microplastiques,microplastica,microplastics,1.0,"[2698, 3057, 2770, 2955, 2704]"
+348,5,Salmonella enterica,Salmonella enterica,Salmonella enterica,Salmonella enterica,1.0,"[2776, 3087, 3006, 2975, 2976]"
+87,5,Campylobacter jejuni,Campylobacter jejuni,Campylobacter jejuni,Campylobacter jejuni,1.6,"[3002, 3084, 2951, 3044, 2857]"
+2,5,Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),1.2,"[2871, 3025, 3017, 3078, 2734]"
 238,4,Vibrio parahaemolyticus,Vibrio parahaemolyticus,Vibrio parahaemolyticus,Vibrio parahaemolyticus,1.0,"[2634, 2581, 3013, 2798]"
-176,4,Yersinia enterocolitica,Yersinia enterocolitica,Yersinia enterocolitica,Yersinia enterocolitica,1.25,"[2769, 3064, 2936, 2661]"
-90,4,Clostridium botulinum,Clostridium botulinum,Clostridium botulinum,Clostridium botulinum,1.75,"[2919, 3063, 2661, 2655]"
+176,4,Yersinia enterocolitica,Yersinia enterocolitica,Yersinia enterocolitica,Yersinia enterocolitica,1.25,"[2769, 2936, 3064, 2661]"
 256,4,Parasiten,Parasites,Parassiti,Parasites,1.0,"[2990, 2991, 2884, 2927]"
+90,4,Clostridium botulinum,Clostridium botulinum,Clostridium botulinum,Clostridium botulinum,1.75,"[3063, 2919, 2661, 2655]"
 333,3,Bacillus spp.,Bacillus spp.,Bacillus spp.,Bacillus spp.,1.67,"[2719, 2643, 2711]"
+120,3,Rotavirus,Rotavirus,Rotavirus,Rotavirus,1.67,"[2841, 2891, 3025]"
 31,3,Acinetobacter spp.,Acinetobacter spp.,Acinetobacter spp.,Acinetobacter spp.,1.33,"[2719, 2844, 2771]"
-576,3,Cereulide,Céreulide,Cereulide,Cereulide,1.0,"[2669, 2712, 2961]"
 121,3,Hepatitis A virus,Virus de l'hépatite A,Virus dell'epatite A,Hepatitis A virus,1.33,"[2775, 3003, 3025]"
+576,3,Cereulide,Céreulide,Cereulide,Cereulide,1.0,"[2712, 2961, 2669]"
 107,3,Clostridium perfringens,Clostridium perfringens,Clostridium perfringens,Clostridium perfringens,1.0,"[2992, 3037, 2820]"
 7,3,Cyclospora spp.,Cyclospora spp.,Cyclospora spp.,Cyclospora spp.,1.67,"[2891, 2959, 2937]"
-120,3,Rotavirus,Rotavirus,Rotavirus,Rotavirus,1.67,"[2891, 3025, 2841]"
 114,3,Klebsiella,Klebsiella,Klebsiella,Klebsiella,2.0,"[3031, 2629, 3030]"
-28,3,Clostridioides difficile,Clostridioides difficile,Clostridioides difficile,Clostridioides difficile,1.0,"[3045, 3056, 2820]"
 123,3,Salmonella Infantis,Salmonella Infantis,Salmonella Infantis,Salmonella Infantis,1.0,"[2640, 2808, 2650]"
 181,3,hochpathogene Aviären Influenza (HPAI),virus de l'influenza aviaire hautement pathogène (IAHP),virus ad alta patogenicità (HPAI) di influenza aviaria,highly pathogenic avian influenza (HPAI) virus,1.0,"[2649, 2668, 2678]"
-23,2,Anisakis spp.,Anisakis spp.,Anisakis spp.,Anisakis spp.,1.0,"[2597, 2990]"
-88,2,Campylobacter coli,Campylobacter coli,Campylobacter coli,Campylobacter coli,1.5,"[2857, 3005]"
+28,3,Clostridioides difficile,Clostridioides difficile,Clostridioides difficile,Clostridioides difficile,1.0,"[3056, 3045, 2820]"
+91,2,Pestizide,pesticides,pesticidi,pesticide,1.0,"[2701, 2660]"
 226,2,Shigella spp.,Shigella spp.,Shigella spp.,Shigella spp.,1.5,"[2707, 2845]"
-126,2,Per- und polyfluorierte Alkylverbindungen (PFAS),Substances per- et polyfluoroalkylées (PFAS),Sostanze per- e polifluoroalchiliche (PFAS),Per- and polyfluoroalkyl substances (PFAS),1.0,"[2770, 2660]"
 118,2,Aspergillus,Aspergillus,Aspergillus,Aspergillus,1.0,"[2894, 2931]"
 10,2,Toxoplasma gondii,Toxoplasma gondii,Toxoplasma gondii,Toxoplasma gondii,2.0,"[2916, 2926]"
-91,2,Pestizide,pesticides,pesticidi,pesticide,1.0,"[2660, 2701]"
-540,2,Astroviruses (HAstV),Astroviruses (HAstV),Astroviruses (HAstV),Astroviruses (HAstV),1.5,"[2734, 3025]"
+23,2,Anisakis spp.,Anisakis spp.,Anisakis spp.,Anisakis spp.,1.0,"[2990, 2597]"
+126,2,Per- und polyfluorierte Alkylverbindungen (PFAS),Substances per- et polyfluoroalkylées (PFAS),Sostanze per- e polifluoroalchiliche (PFAS),Per- and polyfluoroalkyl substances (PFAS),1.0,"[2660, 2770]"
 209,2,Anorganische Arsen,Arsenic inorganique,Arsenico inorganica,Inorganic arsenic,1.5,"[2891, 3088]"
 189,2,Helicobacter pylori,Helicobacter pylori,Helicobacter pylori,Helicobacter pylori,2.0,"[2945, 2781]"
+540,2,Astroviruses (HAstV),Astroviruses (HAstV),Astroviruses (HAstV),Astroviruses (HAstV),1.5,"[3025, 2734]"
 361,2,Extended-Spectrum-Betalaktamasen (ESBL),Bactéries productrices de béta-lactamases à spectre élargi (ESBL),Le beta-lattamasi a spettro esteso (ESBL),Extended Spectrum β-Lactamase (ESBL),1.0,"[2827, 3053]"
 29,2,Streptococcus agalactiae,Streptococcus agalactiae,Streptococcus agalactiae,Streptococcus agalactiae,2.0,"[2816, 2653]"
 401,2,Enterococcus spp.,Enterococcus spp.,Enterococcus spp.,Enterococcus spp.,1.5,"[2963, 2788]"
-457,1,Adenoviren (HAdV),adénovirus,adenovirus,Adenovirus (HAdV),1.0,[2739]
-580,1,Kudoa septempunctata,Kudoa septempunctata,Kudoa septempunctata,Kudoa septempunctata,1.0,[2736]
-343,1,Campylobacter concisus,Campylobacter concisus,Campylobacter concisus,Campylobacter concisus,1.0,[2857]
+88,2,Campylobacter coli,Campylobacter coli,Campylobacter coli,Campylobacter coli,1.5,"[3005, 2857]"
 261,1,Pseudomonas,Pseudomonas,Pseudomonas,Pseudomonas,2.0,[2719]
 288,1,T-2,T-2,T-2,T-2,1.0,[2731]
 289,1,HT-2,HT-2,HT-2,HT-2,1.0,[2731]
-166,1,Bisphenol A (BPA),Bisphénol A (BPA),Bisfenolo A (BPA),Bisphenol A (BPA),1.0,[2770]
-180,1,Phthalate,phtalates,ftalati,phthalates,1.0,[2770]
-615,1,Salmonella Telelkebir,Salmonella Telelkebir,Salmonella Telelkebir,Salmonella Telelkebir,2.0,[3048]
 18,1,Escherichia albertii,Escherichia albertii,Escherichia albertii,Escherichia albertii,1.0,[2591]
 20,1,EHEC,EHEC,EHEC,EHEC,1.0,[2599]
 99,1,Vibrio spp.,Vibrio spp.,Vibrio spp.,Vibrio spp.,2.0,[2609]
 185,1,Mineralöl,Huile minérale,Olio minerale,Mineral oil,1.0,[2660]
 144,1,Salmonella Newport,Salmonella Newport,Salmonella Newport,Salmonella Newport,1.0,[2664]
 533,1,Mikroalgen,Microalgue,microalghe,Microalgae,1.0,[2675]
-8,1,Sapovirus,Sapovirus,Sapovirus,Sapovirus,1.0,[2734]
 476,1,Trypanosoma cruzi,Trypanosoma cruzi,Trypanosoma cruzi,Trypanosoma cruzi,2.0,[2891]
 104,1,Enteroaggregative Escherichia coli (EAEC),Escherichia coli entéro-agrégatif,Escherichia coli enteroaggregativo,Enteroaggregative Escherichia coli (EAEC),2.0,[2891]
 503,1,Aflatoxin,Aflatoxine,Aflatossina,Aflatoxin,2.0,[2891]
@@ -66,19 +59,20 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 95,1,Arcobacter spp.,Arcobacter spp.,Arcobacter spp.,Arcobacter spp.,3.0,[3065]
 587,1,covert mortality nodavirus (CMNV),covert mortality nodavirus (CMNV),covert mortality nodavirus (CMNV),covert mortality nodavirus (CMNV),2.0,[2797]
 35,1,Cryptosporidium spp.,Cryptosporidium spp.,Cryptosporidium spp.,Cryptosporidium spp.,1.0,[3003]
-15,1,ESKAPE,ESKAPE,ESKAPE,ESKAPE,2.0,[3040]
 608,1,Bacillus spp,Bacillus spp,Bacillus spp,Bacillus spp,1.0,[3088]
-617,1,Salmonella Schwarzengrund,Salmonella Schwarzengrund,Salmonella Schwarzengrund,Salmonella Schwarzengrund,1.0,[3050]
 409,1,Cronobacter spp.,Cronobacter spp.,Cronobacter spp.,Cronobacter spp.,1.0,[3087]
-603,1,Staphylococcus Enterotoxine,entérotoxines de staphylocoques,Staphylococcal enterotoxins,Staphylococcal enterotoxins,3.0,[3101]
-131,1,Mikrobielle Toxine,Toxines microbiennes,Tossine microbiche,Bacterial toxins,3.0,[3101]
 239,1,enteroinvasive Escherichia coli (EIEC),Escherichia coli entéro-invasif (EIEC),Escherichia coli enteroinvasiva (EIEC),enteroinvasive Escherichia coli (EIEC),1.0,[2680]
 612,1,Salmonella Strathcona,Salmonella Strathcona,Salmonella Strathcona,Salmonella Strathcona,2.0,[3026]
 156,1,Listeria innocua,Listeria innocua,Listeria innocua,Listeria innocua,2.0,[2711]
+621,1,Shamonda,Shamonda,Shamonda,Shamonda,0.0,[3096]
+603,1,Staphylococcus Enterotoxine,entérotoxines de staphylocoques,Staphylococcal enterotoxins,Staphylococcal enterotoxins,3.0,[3101]
+131,1,Mikrobielle Toxine,Toxines microbiennes,Tossine microbiche,Bacterial toxins,3.0,[3101]
+617,1,Salmonella Schwarzengrund,Salmonella Schwarzengrund,Salmonella Schwarzengrund,Salmonella Schwarzengrund,1.0,[3050]
+615,1,Salmonella Telelkebir,Salmonella Telelkebir,Salmonella Telelkebir,Salmonella Telelkebir,2.0,[3048]
+15,1,ESKAPE,ESKAPE,ESKAPE,ESKAPE,2.0,[3040]
+470,1,Blastocystis sp.,Blastocystis sp.,Blastocystis sp.,Blastocystis sp.,2.0,[2929]
 581,1,Ustiloxin A,Ustiloxin A,Ustiloxin A,Ustiloxin A,1.0,[2743]
 202,1,Antibiotikaresistente Milchsäurebakterien,Bactéries lactiques résistantes aux antibiotiques,Batteri lattici resistenti agli antibiotici,Antibiotic-resistant lactic acid bacteria,1.0,[2950]
-621,1,Shamonda,Shamonda,Shamonda,Shamonda,0.0,[3096]
-577,1,chemische Elemente,Éléments chimiques,Elementi chimici,chemical elements,1.0,[2704]
 89,1,Cronobacter sakazakii,Cronobacter sakazakii,Cronobacter sakazakii,Cronobacter sakazakii,1.0,[2896]
 3,1,Yersinia pseudotuberculosis,Yersinia pseudotuberculosis,Yersinia pseudotuberculosis,Yersinia pseudotuberculosis,1.0,[2936]
 589,1,Amöben,amibes,amebe,amoebae,2.0,[2847]
@@ -88,12 +82,18 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 241,1,Alternariol,alternariol,alternariolo,alternariol,2.0,[2928]
 474,1,Enniatin,Ennitatine,Ennitatina,Enniatin,2.0,[2928]
 473,1,Beauvericin,Beauvéricine,Beauvericina,Beauvericin,2.0,[2928]
-470,1,Blastocystis sp.,Blastocystis sp.,Blastocystis sp.,Blastocystis sp.,2.0,[2929]
 602,1,Salmonella Bovismorbificans ST377,Salmonella Bovismorbificans ST377,Salmonella Bovismorbificans ST377,Salmonella Bovismorbificans ST377,1.0,[2920]
+457,1,Adenoviren (HAdV),adénovirus,adenovirus,Adenovirus (HAdV),1.0,[2739]
+8,1,Sapovirus,Sapovirus,Sapovirus,Sapovirus,1.0,[2734]
+166,1,Bisphenol A (BPA),Bisphénol A (BPA),Bisfenolo A (BPA),Bisphenol A (BPA),1.0,[2770]
 591,1,Vibrio alginolyticus,Vibrio alginolyticus,Vibrio alginolyticus,Vibrio alginolyticus,1.0,[2862]
+180,1,Phthalate,phtalates,ftalati,phthalates,1.0,[2770]
+577,1,chemische Elemente,Éléments chimiques,Elementi chimici,chemical elements,1.0,[2704]
+343,1,Campylobacter concisus,Campylobacter concisus,Campylobacter concisus,Campylobacter concisus,1.0,[2857]
 592,1,Salmonella Stanley,Salmonella Stanley,Salmonella Stanley,Salmonella Stanley,1.0,[2866]
 504,1,Dientamoeba fragilis,Dientamoeba fragilis,Dientamoeba fragilis,Dientamoeba fragilis,2.0,[2582]
 34,1,Enterocytozoon bieneusi,Enterocytozoon bieneusi,Enterocytozoon bieneusi,Enterocytozoon bieneusi,2.0,[2582]
 40,1,Coxiella burnetti,Coxiella burnetti,Coxiella burnetti,Coxiella burnetti,2.0,[2582]
 544,1,Salmonella Mbandaka,Salmonella Mbandaka,Salmonella Mbandaka,Salmonella Mbandaka,1.0,[2650]
 63,1,Antibiotika,antibiotiques,antibiotici,antibiotics,1.0,[2748]
+580,1,Kudoa septempunctata,Kudoa septempunctata,Kudoa septempunctata,Kudoa septempunctata,1.0,[2736]

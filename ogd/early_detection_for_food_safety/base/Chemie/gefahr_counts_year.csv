@@ -1,63 +1,59 @@
 id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne,meldung_ids
-126,28,Per- und polyfluorierte Alkylverbindungen (PFAS),Substances per- et polyfluoroalkylées (PFAS),Sostanze per- e polifluoroalchiliche (PFAS),Per- and polyfluoroalkyl substances (PFAS),1.14,"[2725, 2616, 2756, 2726, 2770, 2895, 2930, 2921, 2905, 2964, 2605, 2614, 2660, 2741, 3105, 2647, 2586, 2685, 2710, 2947, 2996, 2974, 3079, 2602, 2618, 2918, 2989, 3009]"
-125,23,Mikroplastik,microplastiques,microplastica,microplastics,1.17,"[2601, 2770, 2846, 2872, 2852, 2853, 2873, 3001, 3071, 2789, 3057, 2685, 2783, 2717, 2955, 2704, 2737, 2752, 2850, 2860, 2979, 3069, 2672]"
+126,28,Per- und polyfluorierte Alkylverbindungen (PFAS),Substances per- et polyfluoroalkylées (PFAS),Sostanze per- e polifluoroalchiliche (PFAS),Per- and polyfluoroalkyl substances (PFAS),1.14,"[2725, 2918, 2616, 2726, 2895, 2921, 2905, 2964, 2605, 2614, 2660, 3105, 2647, 2685, 2996, 3079, 3009, 2602, 2618, 2989, 2770, 2741, 2930, 2974, 2756, 2710, 2586, 2947]"
+125,23,Mikroplastik,microplastiques,microplastica,microplastics,1.17,"[2872, 2789, 2601, 2846, 2852, 2853, 2873, 2685, 2783, 2717, 2737, 3001, 2752, 2850, 2860, 2979, 3069, 3057, 2770, 2955, 2704, 3071, 2672]"
 111,18,Mykotoxine,Mycotoxine,Micotossine,Mycotoxin,1.22,"[2731, 2784, 2988, 2889, 3086, 3088, 3072, 2715, 2743, 2749, 3070, 2682, 2794, 2878, 2989, 2923, 2702, 2631]"
-187,10,Arsen,Arsenic,Arsenico,Arsenic,1.1,"[2639, 2673, 2718, 2648, 2659, 2944, 2757, 2970, 3049, 2663]"
-91,9,Pestizide,pesticides,pesticidi,pesticide,1.11,"[2838, 2645, 2872, 2660, 2662, 2701, 2600, 2753, 2826]"
+187,10,Arsen,Arsenic,Arsenico,Arsenic,1.1,"[2639, 2663, 2673, 2718, 2648, 2659, 2944, 2757, 2970, 3049]"
+91,9,Pestizide,pesticides,pesticidi,pesticide,1.11,"[2701, 2872, 2645, 2660, 2662, 2600, 2753, 2826, 2838]"
 102,9,Blei,Plomb,Piombo,Lead,1.22,"[2691, 2639, 2718, 2877, 2779, 2891, 2659, 2944, 3049]"
 165,8,Cadmium,Cadmium,Cadmio,Cadmium,1.12,"[2639, 2691, 2718, 2659, 2944, 2778, 2819, 3049]"
-503,7,Aflatoxin,Aflatoxine,Aflatossina,Aflatoxin,1.29,"[2985, 3012, 2891, 2749, 2593, 2794, 2702]"
+503,7,Aflatoxin,Aflatoxine,Aflatossina,Aflatoxin,1.29,"[3012, 2891, 2749, 2593, 2794, 2702, 2985]"
 167,6,Quecksilber,Mercure,Mercurio,Mercury,1.17,"[2691, 2718, 2659, 2944, 2695, 3049]"
-42,6,Trifluoracetat (TFA),Trifluoracétate (TFA),Trifluoracetato (TFA),Trifluoracetate (TFA),1.17,"[2874, 2899, 2947, 2996, 2598, 2681]"
-209,5,Anorganische Arsen,Arsenic inorganique,Arsenico inorganica,Inorganic arsenic,1.6,"[2639, 2891, 3088, 2970, 3018]"
+42,6,Trifluoracetat (TFA),Trifluoracétate (TFA),Trifluoracetato (TFA),Trifluoracetate (TFA),1.17,"[2874, 2899, 2996, 2598, 2681, 2947]"
 518,5,Nanoplastik,nanoplastique,nanoplastica,Nanoplastic,1.2,"[2872, 2873, 2942, 3001, 2679]"
+209,5,Anorganische Arsen,Arsenic inorganique,Arsenico inorganica,Inorganic arsenic,1.6,"[2639, 2891, 3088, 2970, 3018]"
+180,4,Phthalate,phtalates,ftalati,phthalates,1.25,"[2872, 3039, 2738, 2770]"
 56,4,Aluminium,Aluminium,Alluminio,Aluminium,1.25,"[2639, 2691, 2977, 3077]"
 577,4,chemische Elemente,Éléments chimiques,Elementi chimici,chemical elements,1.25,"[2691, 2718, 2703, 2704]"
-166,4,Bisphenol A (BPA),Bisphénol A (BPA),Bisfenolo A (BPA),Bisphenol A (BPA),1.25,"[2770, 3105, 2738, 2617]"
-180,4,Phthalate,phtalates,ftalati,phthalates,1.25,"[2770, 2872, 3039, 2738]"
-548,3,Bisphenole,Bisphénols,Bisfenoli,Bisphenols,1.67,"[2608, 2617, 3069]"
+166,4,Bisphenol A (BPA),Bisphénol A (BPA),Bisfenolo A (BPA),Bisphenol A (BPA),1.25,"[3105, 2738, 2617, 2770]"
+244,3,Antibiotikaresistenzen,Antibiorésistance,Antibiotico-resistenza,Antibiotic resistance,1.0,"[2701, 3057, 2606]"
+293,3,Bromierte Flammschutzmittel (BFR),Agent ignifuge bromé (BFR),Ritardante di fiamma bromurato (BFR),Brominated flame retardants (BFRs),1.67,"[2872, 3105, 2952]"
 127,3,Perfluoroctansulfonsäure (PFOS),acide perfluorooctanesulfonique (PFOS),acido perfluoroottansolfonico,Perfluorooctanesulfonic acid (PFOS),1.0,"[2735, 2921, 3001]"
 246,3,Acrylamid,Acrylamide,Acrilammide,Acrylamide,1.67,"[2691, 2690, 2967]"
 46,3,Ciguatera,Ciguatera,Ciguatera,Ciguatera,2.0,"[2699, 3055, 2887]"
-293,3,Bromierte Flammschutzmittel (BFR),Agent ignifuge bromé (BFR),Ritardante di fiamma bromurato (BFR),Brominated flame retardants (BFRs),1.67,"[2872, 3105, 2952]"
 55,3,6-PPD-Chinon,6-PPD-Chinon,6-PPD-Chinon,6-PPD-Chinon,1.33,"[2998, 2683, 2611]"
-244,3,Antibiotikaresistenzen,Antibiorésistance,Antibiotico-resistenza,Antibiotic resistance,1.0,"[3057, 2701, 2606]"
-576,2,Cereulide,Céreulide,Cereulide,Cereulide,1.0,"[2669, 2712]"
-106,2,Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),2.0,"[2669, 3101]"
+548,3,Bisphenole,Bisphénols,Bisfenoli,Bisphenols,1.67,"[2617, 3069, 2608]"
 344,2,Chrom,Chrome,Cromo,Chromium,1.0,"[2639, 2718]"
-93,2,Salmonella spp.,Salmonella spp.,Salmonella spp.,Salmonella spp.,2.0,"[2723, 3072]"
-376,2,Histamin,Histamine,Istamina,Histamine,2.5,"[2887, 2941]"
+576,2,Cereulide,Céreulide,Cereulide,Cereulide,1.0,"[2712, 2669]"
 230,2,Nitrate,Nitrate,Nitrato,Nitrate,1.5,"[2888, 2907]"
+376,2,Histamin,Histamine,Istamina,Histamine,2.5,"[2887, 2941]"
 98,2,Organophosphatester,esters d'organophosphate,esteri di organofosfati,organophosphate ester,1.0,"[2942, 3042]"
-150,2,Glyphosat,Glyphosate,Glifosato,Glyphosate,1.5,"[2628, 2908]"
-45,2,Aspartam,Aspartam,Aspartam,Aspartam,1.0,"[2578, 2615]"
+93,2,Salmonella spp.,Salmonella spp.,Salmonella spp.,Salmonella spp.,2.0,"[3072, 2723]"
 241,2,Alternariol,alternariol,alternariolo,alternariol,1.5,"[3086, 3000]"
 143,2,Menschliche Arzneimittelrückstände,Résidus de produits pharmacieutiques humains,Residui di farmaci umani,Human drug residues,1.0,"[3093, 2750]"
 130,2,Bisphenol S,Bisphénol S,Bisfenolo S,Bisphenol S,1.5,"[2637, 2617]"
+106,2,Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),2.0,"[3101, 2669]"
 516,2,Methylquecksilber,Méthylmercure,Metilmercurio,Methylmercury,1.0,"[2659, 2695]"
-292,2,Glycerin,Glycérol,Glicerolo,Glycerol,2.0,"[2861, 2997]"
 379,2,Polycyclische aromatische Kohlenwasserstoffe (PAK),Hydrocarbure aromatique polycyclique (HAP),"Idrocarburi policiclici aromatici (IPA, PAHs)",polycyclic aromatic hydrocarbons (PAHs),1.0,"[3041, 2989]"
+292,2,Glycerin,Glycérol,Glicerolo,Glycerol,2.0,"[2997, 2861]"
 363,2,Lebensmittelzusatzstoff,additif alimentaire,additivo alimentare,food additive,1.5,"[2620, 2625]"
+150,2,Glyphosat,Glyphosate,Glifosato,Glyphosate,1.5,"[2908, 2628]"
+234,1,Sucralose,Sucralose,Sucralosio,Sucralose,2.0,[2782]
+248,1,Persistente organische Schadstoffe (POP),polluants organiques persistants (POP),inquinanti organici persistenti (POP),persistent organic pollutants (POPs),2.0,[2872]
 109,1,Nanopartikeln,Nanoparticules,Nanoparticole,Nanoparticles,1.0,[2627]
+297,1,Gluten,gluten,glutine,gluten,2.0,[2872]
 284,1,MOSH,MOSH,MOSH,MOSH,1.0,[2730]
 285,1,MOAH,MOAH,MOAH,MOAH,1.0,[2730]
 115,1,Antimon,Antimoine,Antimonio,Antimony,1.0,[2657]
 249,1,Nickel,Nickel,Nichel,Nickel,1.0,[2639]
 288,1,T-2,T-2,T-2,T-2,1.0,[2731]
 289,1,HT-2,HT-2,HT-2,HT-2,1.0,[2731]
-483,1,Perfluoroctanoat (PFOA),perfluorooctanoate (PFOA),perfluorottanoato (PFOA),perfluorooctanoate (PFOA),1.0,[2756]
-248,1,Persistente organische Schadstoffe (POP),polluants organiques persistants (POP),inquinanti organici persistenti (POP),persistent organic pollutants (POPs),2.0,[2872]
-297,1,Gluten,gluten,glutine,gluten,2.0,[2872]
-48,1,marine Biotoxine,biotoxines marines,biotossine marine,marine biotoxines,2.0,[2887]
 197,1,Nitrite,Nitrite,Nitrito,Nitrite,1.0,[2888]
 599,1,Nitrosamine,Nitrosamine,Nitrosamine,Nitrosamine,1.0,[2888]
+48,1,marine Biotoxine,biotoxines marines,biotossine marine,marine biotoxines,2.0,[2887]
 604,1,Biozidprodukte,produits biocides,prodotti biocidi,biocidal products,1.0,[2932]
 465,1,Dioxin,Dioxine,Diossina,Dioxin,1.0,[2900]
 466,1,Polychlorierte Biphenyle (PCB),Polychlorobiphényle (PCB),Policlorobifenili (PCB),Polychlorinated biphenyl (PCB),1.0,[2900]
 606,1,Capsaicin,Capsaïcine,Capsaicina,Capsaicin,1.0,[2948]
-525,1,Cyclopiazonsäure,Acide cyclopiazonique,Acido ciclopiazònico,cyclopiazonic acid,1.0,[2985]
-172,1,Sterigmatocystin,stérigmatocystine,Sterigmatocistina,Sterigmatocystin,1.0,[2985]
-58,1,Melatonin,Mélatonine,Melatonina,Melatonin,1.0,[2985]
 61,1,Atropin,atropine,atropina,atropine,1.0,[3011]
 352,1,Scopolamin,scopolamine,scopolamina,scopolamine,1.0,[3011]
 574,1,Coffein,Caféine,Caffeina,Caffeine,1.0,[2644]
@@ -68,19 +64,18 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 104,1,Enteroaggregative Escherichia coli (EAEC),Escherichia coli entéro-agrégatif,Escherichia coli enteroaggregativo,Enteroaggregative Escherichia coli (EAEC),2.0,[2891]
 120,1,Rotavirus,Rotavirus,Rotavirus,Rotavirus,2.0,[2891]
 402,1,Thallium,Thallium,Tallio,Thallium,2.0,[3068]
-307,1,Natriumphosphat,Phosphate de sodium,Fosfato di sodio,Trisodium phosphate,2.0,[3082]
 608,1,Bacillus spp,Bacillus spp,Bacillus spp,Bacillus spp,1.0,[3088]
 203,1,Ochratoxin A (OTA),Ochratoxine A (OTA),Ocratossina A (OTA),Ochratoxin A (OTA),1.0,[3093]
-9,1,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,3.0,[3101]
 620,1,Semicarbazid,Semicarbazide,Semicarbazide,Semicarbazide,3.0,[3094]
-1,1,Escherichia coli,Escherichia coli,Escherichia coli,Escherichia coli,3.0,[3101]
-603,1,Staphylococcus Enterotoxine,entérotoxines de staphylocoques,Staphylococcal enterotoxins,Staphylococcal enterotoxins,3.0,[3101]
-131,1,Mikrobielle Toxine,Toxines microbiennes,Tossine microbiche,Bacterial toxins,3.0,[3101]
 294,1,Benzo(a)pyren,Benzopyrène,Benzo[a]pirene,Benzo[a]pyrene,2.0,[3105]
 63,1,Antibiotika,antibiotiques,antibiotici,antibiotics,1.0,[2685]
 216,1,Bis(2-ethylhexyl) phthalate (DEHP),Phtalate de bis(2-éthylhexyle) (DEHP),Di-2-etilesilftalato (DEHP),Bis(2-ethylhexyl) phthalate (DEHP),1.0,[2738]
 214,1,Dibutylphthalate (DBP),Phtalate de dibutyle (DBP),Dibutilftalato (DBP),Dibutyl phthalate (DBP),1.0,[2738]
 610,1,Perfluorbutansäure (PFBA),Acide perfluorobutanoïque (PFBA),Acido perfluorobutanoico (PFBA),Perfluorobutanoic acid (PFBA),1.0,[2996]
+9,1,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,3.0,[3101]
+1,1,Escherichia coli,Escherichia coli,Escherichia coli,Escherichia coli,3.0,[3101]
+603,1,Staphylococcus Enterotoxine,entérotoxines de staphylocoques,Staphylococcal enterotoxins,Staphylococcal enterotoxins,3.0,[3101]
+131,1,Mikrobielle Toxine,Toxines microbiennes,Tossine microbiche,Bacterial toxins,3.0,[3101]
 581,1,Ustiloxin A,Ustiloxin A,Ustiloxin A,Ustiloxin A,1.0,[2743]
 117,1,Alkaloide,alcaloides,Alcaloidi,alkaloids,1.0,[2960]
 600,1,Ethanol,éthanol,Etanolo,Ethanol,2.0,[2903]
@@ -93,27 +88,32 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 448,1,psychoaktive Droge,drogue psychoactive,farmaco psicoattivo,psychoactive drug,1.0,[2802]
 49,1,künstlicher Süßstoff,édulcorant artificiel,dolcificante artificiale,artificial sweetener,1.0,[2840]
 298,1,Deoxynivalenol (DON),Déoxynivalénol (DON),Deossinivalenolo (DON),Deoxynivalenol (DON),2.0,[2878]
-601,1,Blausäure,acide cyanhydrique,acido cianidrico,hydrocyanic acid,1.0,[2909]
-490,1,Acrolein,Acroléine,Acroleina,acrolein,1.0,[2893]
 559,1,bongrekic acid,acide bongrekique,bongrekic acid,bongrekic acid,3.0,[2941]
 273,1,Koffein,Caféine,Caffeina,caffein,1.0,[2958]
-607,1,Toluol,Toluène,Toluene,Toluene,1.0,[2968]
 310,1,Polyethylenterephthalat (PET),Polytéréphtalate d'éthylène (PET),Polietilene tereftalato (PET),Polyethylene terephthalate (PET),1.0,[2979]
 417,1,polypropylen (PP),polypropylène (PP),polipropilene (pp),polypropylene (PP),1.0,[2979]
 557,1,Polyethylen,Polyethylen,Polietilene,Polyethylene,1.0,[2979]
 224,1,Perchlorat,Perchlorate,Perclorato,perchlorate,1.0,[3022]
-614,1,Fettsäurechlorhydrine,Chlorohydrines d'acides gras,Cloroidrine degli acidi grassi,Fatty acid chlorohydrins,2.0,[3035]
-613,1,"1,2-Cyclohexandicarbonsäurediisononylester","Cyclohexane-1,2-dicarboxylate de diisononyle","cicloesano-1,2-dicarbossilato di diisononile","Di(isononyl) cyclohexane-1,2-dicarboxylate",2.0,[3029]
 565,1,Tetrodotoxine,Tétrodotoxines,Tetrodotossine,Tetrodotoxins,2.0,[2962]
+490,1,Acrolein,Acroléine,Acroleina,acrolein,1.0,[2893]
 308,1,Fumonisine,Fumonisines,Fumonisine,Fumonisins,1.0,[2702]
+307,1,Natriumphosphat,Phosphate de sodium,Fosfato di sodio,Trisodium phosphate,2.0,[3082]
+614,1,Fettsäurechlorhydrine,Chlorohydrines d'acides gras,Cloroidrine degli acidi grassi,Fatty acid chlorohydrins,2.0,[3035]
+269,1,Polybromierte Diphenylether (PBDE),Polybromodiphényléthers (PBDE),Eteri di difenile polibromurati (PBDE),Polybrominated diphenyl ethers (PBDEs),1.0,[2633]
 611,1,Brackenfarn-Toxine,Toxines de la fougère aigle,Tossine della felce aquilina,Bracken fern toxins,2.0,[3020]
 142,1,Isoflavone,Isoflavone,Isoflavone,Isoflavones,1.0,[3095]
+525,1,Cyclopiazonsäure,Acide cyclopiazonique,Acido ciclopiazònico,cyclopiazonic acid,1.0,[2985]
+172,1,Sterigmatocystin,stérigmatocystine,Sterigmatocistina,Sterigmatocystin,1.0,[2985]
+58,1,Melatonin,Mélatonine,Melatonina,Melatonin,1.0,[2985]
+483,1,Perfluoroctanoat (PFOA),perfluorooctanoate (PFOA),perfluorottanoato (PFOA),perfluorooctanoate (PFOA),1.0,[2756]
+607,1,Toluol,Toluène,Toluene,Toluene,1.0,[2968]
+613,1,"1,2-Cyclohexandicarbonsäurediisononylester","Cyclohexane-1,2-dicarboxylate de diisononyle","cicloesano-1,2-dicarbossilato di diisononile","Di(isononyl) cyclohexane-1,2-dicarboxylate",2.0,[3029]
 74,1,3-Nitrooxypropanol (3-NOP),3-Nitrooxypropanol (3-NOP),3-Nitroossipropanolo (3-NOP),3-Nitrooxypropanol (3-NOP),1.0,[2646]
+601,1,Blausäure,acide cyanhydrique,acido cianidrico,hydrocyanic acid,1.0,[2909]
+45,1,Aspartam,Aspartam,Aspartam,Aspartam,1.0,[2615]
 90,1,Clostridium botulinum,Clostridium botulinum,Clostridium botulinum,Clostridium botulinum,2.0,[2655]
 276,1,Phytohämagglutinin,Phytohémagglutinine,Fitoemoagglutinina,Phytohaemagglutinin,1.0,[2665]
 583,1,Crataegus mexicana,Crataegus mexicana,Crataegus mexicana,Crataegus mexicana,1.0,[2747]
-269,1,Polybromierte Diphenylether (PBDE),Polybromodiphényléthers (PBDE),Eteri di difenile polibromurati (PBDE),Polybrominated diphenyl ethers (PBDEs),1.0,[2633]
 584,1,Chloropikrin,Chloropicrine,Cloropicrina,Chloropicrin,1.0,[2755]
-234,1,Sucralose,Sucralose,Sucralosio,Sucralose,2.0,[2782]
 474,1,Enniatin,Ennitatine,Ennitatina,Enniatin,1.0,[2821]
 473,1,Beauvericin,Beauvéricine,Beauvericina,Beauvericin,1.0,[2821]
