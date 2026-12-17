@@ -1,5 +1,5 @@
 id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne,meldung_ids
-1,6,Nicht spezifiziert,Non spécifié,Non specificato,Unclassified,1.83,"[3079, 3094, 3098, 3104, 3099, 3083]"
+1,5,Nicht spezifiziert,Non spécifié,Non specificato,Unclassified,2.0,"[3094, 3098, 3104, 3099, 3083]"
 6,2,"Milch, Milchprodukte und Milchersatzprodukte","Laits, produits laitiers et substituts de lait","Latte, latticini e succedanei del latte",Dairy Products And Substitutes,2.0,"[3088, 3094]"
 34,2,Früchte,Fruits,Frutta,Fruits,1.5,"[3107, 3102]"
 60,2,Fische,Poissons,Pesce,Fish,2.0,"[3097, 3081]"
@@ -13,3 +13,4 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 3,1,Gemüse,Légumes,Ortaggi,Vegetables,1.0,[3092]
 54,1,Geflügel,Volailles,Pollame,Poultry,2.0,[3084]
 22,1,Nicht spezifizierte sowie gemischte Gemüse und Salate,Légumes et salades non spécifiés ou mélangés,Insalate e ortaggi misti non specificati,"Unclassified, Mixed Salad/Vegetables",1.0,[3089]
+9,1,"Fische, Meeresfrüchte, Amphibien und Reptilien","Poissons, fruits de mer, amphibiens et reptiles","Pesce, crostacei, frutti di mare e anfibi","Fish, Shellfish And Amphibians",1.0,[3108]

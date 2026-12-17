@@ -1,4 +1,4 @@
-gefahr_id,Klimawandel,Technologische Innovationen und wissenschaftliche Fortschritte,Mikrobiome und Lebensmittelsicherheit,Neue Lebensmittel und Verpackungen und deren Produktionssysteme,Konsumentenverhalten und Konsumtrends,"Mikrobielle Evolution, Virulenz und Antibiotikaresistenz","Gesellschaft, demografischer Wandel und Urbanisierung",Umwelt- und Verarbeitungskontamination und menschliche Gesundheit,Wirtschaft und Kreislauf Wirtschaft,Geopolitische Veränderungen und politische Rahmenbedingungen
+gefahr_id,Klimawandel,Technologische Innovationen und wissenschaftliche Fortschritte,Mikrobiome und Lebensmittelsicherheit,Neue Lebensmittel und Verpackungen und deren Produktionssysteme,Konsumentenverhalten und Konsumtrends,"Mikrobielle Evolution, Virulenz und Antibiotikaresistenz","Gesellschaft, demografischer Wandel und Urbanisierung",Aufkommende Kontaminanten und sich wandelnde Kontaminationstrends,Wirtschaft und Kreislauf Wirtschaft,Geopolitische Veränderungen und politische Rahmenbedingungen
 1,0,0,0,0,0,1,0,0,0,0
 9,0,0,0,0,0,1,0,0,0,0
 42,0,0,0,0,0,0,1,4,0,1
@@ -57,11 +57,12 @@ gefahr_id,Klimawandel,Technologische Innovationen und wissenschaftliche Fortschr
 294,0,0,0,0,0,0,0,1,0,0
 297,0,0,0,0,0,0,0,1,1,0
 298,1,0,0,0,0,0,0,0,0,0
-307,0,1,0,0,0,0,0,0,0,0
+307,0,0,0,1,0,0,0,0,0,0
 308,1,0,0,0,0,0,0,1,0,0
 310,0,0,0,0,0,0,0,1,0,0
 344,0,0,0,0,1,0,1,1,0,0
 352,0,0,0,0,1,0,0,0,0,0
+353,0,0,0,0,0,0,0,1,0,0
 363,0,0,0,0,2,0,0,0,0,0
 379,0,0,0,0,1,0,0,0,0,0
 402,0,0,0,0,0,0,0,1,0,0
