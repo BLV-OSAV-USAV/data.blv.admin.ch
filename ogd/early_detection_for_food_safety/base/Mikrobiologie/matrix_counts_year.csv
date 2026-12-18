@@ -4,14 +4,14 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 54,15,Geflügel,Volailles,Pollame,Poultry,1.4,"[2604, 2650, 2629, 2760, 2829, 2808, 2951, 3002, 3005, 3034, 3084, 3059, 3056, 3050, 3044]"
 3,13,Gemüse,Légumes,Ortaggi,Vegetables,1.38,"[2740, 2936, 2914, 2959, 2937, 2945, 2987, 3092, 3074, 3051, 2734, 3033, 2722]"
 120,11,Schwein,Porc,Maiale,Pork,1.36,"[3017, 3025, 3008, 3043, 2971, 3078, 3059, 3056, 3053, 3044, 3040]"
-34,9,Früchte,Fruits,Frutta,Fruits,1.22,"[2686, 2931, 2959, 3023, 3107, 3102, 3058, 3051, 2734]"
+34,10,Früchte,Fruits,Frutta,Fruits,1.2,"[2686, 2931, 2959, 3023, 3107, 3102, 3058, 3051, 2734, 3110]"
 60,8,Fische,Poissons,Pesce,Fish,1.75,"[2653, 2766, 2811, 2816, 2916, 3097, 3081, 2736]"
 9,8,"Fische, Meeresfrüchte, Amphibien und Reptilien","Poissons, fruits de mer, amphibiens et reptiles","Pesce, crostacei, frutti di mare e anfibi","Fish, Shellfish And Amphibians",1.25,"[2654, 2684, 2797, 3013, 2862, 2929, 2597, 3108]"
 23,7,"Blattgemüse (ohne Kohlgemüse), Blattsalate und Algen","Légumes-feuilles (excl. chou), mescluns et algues","Verdure a foglie (esclusi cavoli), insalate a foglie e alghe",Leafy Vegetables (Except Cabbages),1.71,"[2763, 2829, 2858, 2824, 2884, 2931, 2863]"
 1,7,Nicht spezifiziert,Non spécifié,Non specificato,Unclassified,1.29,"[2897, 3099, 3037, 3083, 3038, 3016, 3032]"
 6,5,"Milch, Milchprodukte und Milchersatzprodukte","Laits, produits laitiers et substituts de lait","Latte, latticini e succedanei del latte",Dairy Products And Substitutes,1.0,"[2678, 2827, 2896, 3088, 2649]"
-42,4,Käse,Fromages,Formaggi,Cheeses (Including Spread Cheeses),2.25,"[2582, 2762, 2812, 3067]"
 58,3,Fleischersatz,Substituts de viande,Sostituti della carne,Meat Substitutes,1.33,"[2632, 2795, 2969]"
+42,3,Käse,Fromages,Formaggi,Cheeses (Including Spread Cheeses),2.33,"[2762, 2812, 3067]"
 38,3,"Milch, Milchgetränke und fermentierte Milchgetränke","Laits, boissons à base de lait ou de lait fermenté","Latte, bevande a base di latte e di latte fermentato","Milk, Milk Beverages And Fermented Milk Beverages",1.33,"[2769, 3103, 2956]"
 48,3,"Teigwaren, Reis, andere Getreide und Körner","Pâtes alimentaires, riz, autres céréales et graines","Pasta, riso, altri cereali e grani","Pasta, Rice, Other Grain",1.33,"[2768, 2743, 2901]"
 5,3,"Früchte, Nüsse und Samen","Fruits, fruits oléagineux et graines","Frutta, frutta oleaginosa e semi","Fruits, Nuts And Seeds",1.67,"[2829, 3006, 3063]"
@@ -23,6 +23,7 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 16,2,"Würzmittel, Gewürze, Hefen, Kräuter und Saucen","Assaisonnement, épices, levures, herbes et sauces","Condimenti, spezie, lieviti, erbe e salse","Condiments, Spices, Yeast, Herbs And Sauces",1.5,"[2938, 2981]"
 47,2,"Flocken, Griess, Keime, Mehl, Schrot und Stärke (inkl. Pulver für Desserts)","Farine, fécule, gruau, germes, flocons, semoule utilisée comme farine (incl. poudre pour desserts)","Farina, fiocchi, germi, faricello, semola e amidi (incluse polveri per dessert)","Flours, Starches, Flakes, Semolina Used A",1.5,"[3015, 3087]"
 27,2,Pilze,Champignons,Funghi,Mushrooms,1.0,"[2886, 2879]"
+61,2,Schalen- und Weichtiere,Crustacés et mollusques,Crostacei e molluschi,"Crustaceans, Molluscs",1.5,"[3048, 3109]"
 35,1,Nüsse und Samen (inkl. Aufstriche und Pasten),Fruits oléagineux et graines (incl. beurre),Frutta oleaginosa e semi (inclusi prodotti da spalmare e paste),Nuts And Seeds (+ Nut Spread),2.0,[2610]
 99,1,Vegetarische Produkte und Gerichte,Produits et plats végétariens,Prodotti/piatti vegetariani,Vegetarian Products/Dishes,1.0,[2643]
 14,1,Alkoholfreie Getränke,Boissons sans alcool,Bevande analcoliche,Non Alcoholic Beverages,1.0,[2638]
@@ -39,6 +40,5 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 126,1,Huhn und Hähnchen,"Poule, poulet","Pollo, gallina","Chicken, Hen",1.0,[3080]
 56,1,Fleisch- und Wurstwaren (verarbeitetes Fleisch),Charcuterie,Prodotti di carne e insaccati (carne trasformata),Processed Meat,1.0,[3045]
 98,1,Nicht spezifizierte sowie gemischte diverse Lebensmittel,Aliments divers non spécifiés ou mélangés,Vari alimenti non classificati o misti,Unclassified Or Combined Miscellaneous Foods,2.0,[2973]
-61,1,Schalen- und Weichtiere,Crustacés et mollusques,Crostacei e molluschi,"Crustaceans, Molluscs",2.0,[3048]
 24,1,Blüten- und Fruchtgemüse,Légumes-fruits,"Ortaggi da fiore, verdura a frutti",Fruiting Vegetables,2.0,[3026]
 93,1,"Gewürze, Kräuter und Aromastoffe","Epices, herbes et aromates","Spezie, erbe e aromi","Spices, Herbs And Flavourings",1.0,[2734]

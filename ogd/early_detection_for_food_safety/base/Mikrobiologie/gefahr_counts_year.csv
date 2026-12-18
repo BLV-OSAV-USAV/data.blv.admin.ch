@@ -1,8 +1,8 @@
 id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne,meldung_ids
-26,36,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,1.56,"[2971, 2879, 2652, 2719, 2634, 2722, 2777, 2810, 2769, 2811, 2906, 2981, 2969, 2886, 2762, 2880, 3024, 3003, 3027, 2711, 3083, 2867, 2732, 2854, 2957, 2973, 3097, 3081, 3103, 3107, 3058, 3051, 3016, 2836, 2661, 2688]"
-244,27,Antibiotikaresistenzen,Antibiorésistance,Antibiotico-resistenza,Antibiotic resistance,1.19,"[2701, 2604, 2882, 2911, 2987, 3043, 2592, 2654, 3087, 3040, 2760, 2705, 3099, 2629, 2671, 2684, 3015, 3081, 3076, 3057, 3044, 3052, 3034, 3092, 3091, 2748, 2740]"
+26,37,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,1.54,"[2971, 2879, 2652, 2719, 2634, 2722, 2777, 2810, 2769, 2811, 2906, 2981, 2969, 2886, 2762, 2880, 3024, 3003, 3027, 2711, 3083, 2867, 2732, 2854, 2957, 2973, 3097, 3081, 3103, 3107, 3058, 3051, 3016, 2836, 2661, 2688, 3110]"
+244,28,Antibiotikaresistenzen,Antibiorésistance,Antibiotico-resistenza,Antibiotic resistance,1.18,"[2701, 2604, 2882, 2911, 2987, 3043, 2592, 2654, 3087, 3040, 2760, 3109, 2705, 3099, 2629, 2671, 2684, 3015, 3081, 3076, 3057, 3044, 3052, 3034, 3092, 3091, 2748, 2740]"
 93,20,Salmonella spp.,Salmonella spp.,Salmonella spp.,Salmonella spp.,1.45,"[2882, 2693, 2634, 2769, 2777, 2969, 3043, 2664, 3072, 3003, 3023, 3102, 2808, 2803, 3103, 2723, 3059, 2661, 3036, 2650]"
-19,15,STEC/VTEC,STEC/VTEC,STEC/VTEC,STEC/VTEC,1.4,"[2839, 2584, 2769, 2897, 2610, 2727, 3102, 2800, 2824, 2812, 2994, 3015, 3074, 2661, 2686]"
+19,14,STEC/VTEC,STEC/VTEC,STEC/VTEC,STEC/VTEC,1.43,"[2839, 2769, 2897, 2610, 2727, 3102, 2800, 2824, 2812, 2994, 3015, 3074, 2661, 2686]"
 1,14,Escherichia coli,Escherichia coli,Escherichia coli,Escherichia coli,1.43,"[2693, 3047, 2634, 2777, 2680, 2711, 3101, 3040, 2766, 2938, 3037, 2661, 3053, 2740]"
 9,12,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,1.5,"[2719, 2667, 2634, 2769, 3067, 2711, 3101, 2824, 2813, 3008, 3034, 2956]"
 86,12,Campylobacter spp.,Campylobacter spp.,Campylobacter spp.,Campylobacter spp.,1.33,"[2693, 2777, 2786, 2769, 3003, 2758, 2621, 2931, 3016, 2986, 3080, 2857]"
@@ -14,13 +14,13 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 348,5,Salmonella enterica,Salmonella enterica,Salmonella enterica,Salmonella enterica,1.0,"[2776, 3087, 3006, 2975, 2976]"
 87,5,Campylobacter jejuni,Campylobacter jejuni,Campylobacter jejuni,Campylobacter jejuni,1.6,"[3002, 3084, 2951, 3044, 2857]"
 2,5,Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),1.2,"[2871, 3025, 3017, 3078, 2734]"
+238,4,Vibrio parahaemolyticus,Vibrio parahaemolyticus,Vibrio parahaemolyticus,Vibrio parahaemolyticus,1.0,"[2634, 3109, 3013, 2798]"
 176,4,Yersinia enterocolitica,Yersinia enterocolitica,Yersinia enterocolitica,Yersinia enterocolitica,1.25,"[2769, 2936, 3064, 2661]"
 256,4,Parasiten,Parasites,Parassiti,Parasites,1.0,"[2990, 2991, 2884, 2927]"
 90,4,Clostridium botulinum,Clostridium botulinum,Clostridium botulinum,Clostridium botulinum,1.75,"[3063, 2919, 2661, 2655]"
 333,3,Bacillus spp.,Bacillus spp.,Bacillus spp.,Bacillus spp.,1.67,"[2719, 2643, 2711]"
 120,3,Rotavirus,Rotavirus,Rotavirus,Rotavirus,1.67,"[2841, 2891, 3025]"
 31,3,Acinetobacter spp.,Acinetobacter spp.,Acinetobacter spp.,Acinetobacter spp.,1.33,"[2719, 2844, 2771]"
-238,3,Vibrio parahaemolyticus,Vibrio parahaemolyticus,Vibrio parahaemolyticus,Vibrio parahaemolyticus,1.0,"[2634, 3013, 2798]"
 121,3,Hepatitis A virus,Virus de l'hépatite A,Virus dell'epatite A,Hepatitis A virus,1.33,"[2775, 3003, 3025]"
 576,3,Cereulide,Céreulide,Cereulide,Cereulide,1.0,"[2712, 2961, 2669]"
 107,3,Clostridium perfringens,Clostridium perfringens,Clostridium perfringens,Clostridium perfringens,1.0,"[2992, 3037, 2820]"
@@ -34,6 +34,7 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 118,2,Aspergillus,Aspergillus,Aspergillus,Aspergillus,1.0,"[2894, 2931]"
 10,2,Toxoplasma gondii,Toxoplasma gondii,Toxoplasma gondii,Toxoplasma gondii,2.0,"[2916, 2926]"
 23,2,Anisakis spp.,Anisakis spp.,Anisakis spp.,Anisakis spp.,1.0,"[2990, 2597]"
+99,2,Vibrio spp.,Vibrio spp.,Vibrio spp.,Vibrio spp.,1.5,"[2609, 3109]"
 126,2,Per- und polyfluorierte Alkylverbindungen (PFAS),Substances per- et polyfluoroalkylées (PFAS),Sostanze per- e polifluoroalchiliche (PFAS),Per- and polyfluoroalkyl substances (PFAS),1.0,"[2660, 2770]"
 209,2,Anorganische Arsen,Arsenic inorganique,Arsenico inorganica,Inorganic arsenic,1.5,"[2891, 3088]"
 189,2,Helicobacter pylori,Helicobacter pylori,Helicobacter pylori,Helicobacter pylori,2.0,"[2945, 2781]"
@@ -47,7 +48,6 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 289,1,HT-2,HT-2,HT-2,HT-2,1.0,[2731]
 18,1,Escherichia albertii,Escherichia albertii,Escherichia albertii,Escherichia albertii,1.0,[2591]
 20,1,EHEC,EHEC,EHEC,EHEC,1.0,[2599]
-99,1,Vibrio spp.,Vibrio spp.,Vibrio spp.,Vibrio spp.,2.0,[2609]
 185,1,Mineralöl,Huile minérale,Olio minerale,Mineral oil,1.0,[2660]
 144,1,Salmonella Newport,Salmonella Newport,Salmonella Newport,Salmonella Newport,1.0,[2664]
 533,1,Mikroalgen,Microalgue,microalghe,Microalgae,1.0,[2675]
@@ -92,9 +92,6 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 343,1,Campylobacter concisus,Campylobacter concisus,Campylobacter concisus,Campylobacter concisus,1.0,[2857]
 353,1,Paralytic shellfish poisoning (PSP),Intoxication paralysante par les mollusques,Intossicazione da molluschi paralizzanti,Paralytic shellfish poisoning (PSP),1.0,[3108]
 592,1,Salmonella Stanley,Salmonella Stanley,Salmonella Stanley,Salmonella Stanley,1.0,[2866]
-504,1,Dientamoeba fragilis,Dientamoeba fragilis,Dientamoeba fragilis,Dientamoeba fragilis,2.0,[2582]
-34,1,Enterocytozoon bieneusi,Enterocytozoon bieneusi,Enterocytozoon bieneusi,Enterocytozoon bieneusi,2.0,[2582]
-40,1,Coxiella burnetti,Coxiella burnetti,Coxiella burnetti,Coxiella burnetti,2.0,[2582]
 544,1,Salmonella Mbandaka,Salmonella Mbandaka,Salmonella Mbandaka,Salmonella Mbandaka,1.0,[2650]
 63,1,Antibiotika,antibiotiques,antibiotici,antibiotics,1.0,[2748]
 580,1,Kudoa septempunctata,Kudoa septempunctata,Kudoa septempunctata,Kudoa septempunctata,1.0,[2736]
