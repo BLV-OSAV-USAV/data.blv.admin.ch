@@ -1,9 +1,9 @@
 id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne,meldung_ids
-26,37,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,1.54,"[2971, 2879, 2652, 2719, 2634, 2722, 2777, 2810, 2769, 2811, 2906, 2981, 2969, 2886, 2762, 2880, 3024, 3003, 3027, 2711, 3083, 2867, 2732, 2854, 2957, 2973, 3097, 3081, 3103, 3107, 3058, 3051, 3016, 2836, 2661, 2688, 3110]"
+26,37,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,1.54,"[2971, 2879, 2652, 2719, 2634, 2722, 2777, 2810, 2769, 2811, 2906, 2981, 2969, 3083, 2886, 2762, 2880, 3024, 3003, 3027, 2711, 2867, 2732, 2854, 2957, 2973, 3097, 3081, 3103, 3107, 3058, 3051, 3016, 2836, 2661, 2688, 3110]"
 244,29,Antibiotikaresistenzen,Antibiorésistance,Antibiotico-resistenza,Antibiotic resistance,1.17,"[2701, 2604, 2882, 2911, 2987, 3043, 2592, 2654, 3087, 3040, 2760, 3109, 2705, 3099, 2629, 2671, 2684, 3015, 3081, 3076, 3057, 3044, 3052, 3034, 3092, 3091, 2606, 2748, 2740]"
 126,27,Per- und polyfluorierte Alkylverbindungen (PFAS),Substances per- et polyfluoroalkylées (PFAS),Sostanze per- e polifluoroalchiliche (PFAS),Per- and polyfluoroalkyl substances (PFAS),1.15,"[2725, 2918, 2616, 2726, 2895, 2921, 2905, 2964, 2605, 2614, 2660, 3105, 2647, 2685, 2996, 3079, 3009, 2602, 2618, 2989, 2770, 2741, 2930, 2974, 2756, 2710, 2947]"
 125,24,Mikroplastik,microplastiques,microplastica,microplastics,1.17,"[2872, 2789, 2601, 2698, 2846, 2852, 2853, 2873, 2685, 2783, 2717, 2737, 3001, 2752, 2850, 2860, 2979, 3069, 3057, 2770, 2955, 2704, 3071, 2672]"
-93,20,Salmonella spp.,Salmonella spp.,Salmonella spp.,Salmonella spp.,1.45,"[2882, 2693, 2634, 2769, 2777, 2969, 3043, 2664, 3072, 3003, 3023, 3102, 2808, 2803, 3103, 2723, 3059, 2661, 3036, 2650]"
+93,21,Salmonella spp.,Salmonella spp.,Salmonella spp.,Salmonella spp.,1.43,"[2882, 2693, 2634, 2769, 2777, 2969, 3043, 2664, 3072, 3003, 3023, 3102, 2808, 2803, 3103, 2723, 3059, 3111, 2661, 3036, 2650]"
 111,18,Mykotoxine,Mycotoxine,Micotossine,Mycotoxin,1.22,"[2731, 2784, 2988, 2889, 3086, 3088, 3072, 2715, 2743, 2749, 3070, 2682, 2794, 2878, 2989, 2923, 2702, 2631]"
 19,14,STEC/VTEC,STEC/VTEC,STEC/VTEC,STEC/VTEC,1.43,"[2839, 2769, 2897, 2610, 2727, 3102, 2800, 2824, 2812, 2994, 3015, 3074, 2661, 2686]"
 1,14,Escherichia coli,Escherichia coli,Escherichia coli,Escherichia coli,1.43,"[2693, 3047, 2634, 2777, 2680, 2711, 3101, 3040, 2766, 2938, 3037, 2661, 3053, 2740]"
@@ -18,12 +18,12 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 503,7,Aflatoxin,Aflatoxine,Aflatossina,Aflatoxin,1.29,"[3012, 2891, 2749, 2593, 2794, 2702, 2985]"
 119,6,Norovirus,Norovirus,Norovirus,Norovirus,1.5,"[3089, 2763, 2863, 3025, 2734, 3016]"
 167,6,Quecksilber,Mercure,Mercurio,Mercury,1.17,"[2691, 2718, 2659, 2944, 2695, 3049]"
-145,6,Mangelernährung,Malnutrition,Malnutrizione,Malnutrition,1.17,"[2677, 3073, 2607, 2588, 2984, 2622]"
 42,6,Trifluoracetat (TFA),Trifluoracétate (TFA),Trifluoracetato (TFA),Trifluoracetate (TFA),1.17,"[2874, 2899, 2996, 2598, 2681, 2947]"
 94,6,Salmonella Typhimurium,Salmonella Typhimurium,Salmonella Typhimurium,Salmonella Typhimurium,1.17,"[2914, 3043, 2664, 2824, 3036, 2650]"
 518,5,Nanoplastik,nanoplastique,nanoplastica,Nanoplastic,1.2,"[2872, 2873, 2942, 3001, 2679]"
 209,5,Anorganische Arsen,Arsenic inorganique,Arsenico inorganica,Inorganic arsenic,1.6,"[2639, 2891, 3088, 2970, 3018]"
 348,5,Salmonella enterica,Salmonella enterica,Salmonella enterica,Salmonella enterica,1.0,"[2776, 3087, 3006, 2975, 2976]"
+145,5,Mangelernährung,Malnutrition,Malnutrizione,Malnutrition,1.2,"[2677, 3073, 2607, 2984, 2622]"
 605,5,Allergen,Allergène,Allergene,Allergen,1.8,"[2940, 2993, 2999, 3106, 2982]"
 87,5,Campylobacter jejuni,Campylobacter jejuni,Campylobacter jejuni,Campylobacter jejuni,1.6,"[3002, 3084, 2951, 3044, 2857]"
 2,5,Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),1.2,"[2871, 3025, 3017, 3078, 2734]"
@@ -50,6 +50,7 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 7,3,Cyclospora spp.,Cyclospora spp.,Cyclospora spp.,Cyclospora spp.,1.67,"[2891, 2959, 2937]"
 114,3,Klebsiella,Klebsiella,Klebsiella,Klebsiella,2.0,"[3031, 2629, 3030]"
 241,3,Alternariol,alternariol,alternariolo,alternariol,1.67,"[3086, 3000, 2928]"
+143,3,Menschliche Arzneimittelrückstände,Résidus de produits pharmacieutiques humains,Residui di farmaci umani,Human drug residues,1.0,"[3093, 2750, 3111]"
 363,3,Lebensmittelzusatzstoff,additif alimentaire,additivo alimentare,food additive,1.67,"[2876, 2620, 2625]"
 123,3,Salmonella Infantis,Salmonella Infantis,Salmonella Infantis,Salmonella Infantis,1.0,"[2640, 2808, 2650]"
 548,3,Bisphenole,Bisphénols,Bisfenoli,Bisphenols,1.67,"[2617, 3069, 2608]"
@@ -68,7 +69,6 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 99,2,Vibrio spp.,Vibrio spp.,Vibrio spp.,Vibrio spp.,1.5,"[2609, 3109]"
 51,2,Vitamin D,Vitamine D,Vitamina D,Vitamine D,1.5,"[2603, 2966]"
 574,2,Coffein,Caféine,Caffeina,Caffeine,1.0,"[2644, 2814]"
-143,2,Menschliche Arzneimittelrückstände,Résidus de produits pharmacieutiques humains,Residui di farmaci umani,Human drug residues,1.0,"[3093, 2750]"
 63,2,Antibiotika,antibiotiques,antibiotici,antibiotics,1.0,"[2685, 2748]"
 130,2,Bisphenol S,Bisphénol S,Bisfenolo S,Bisphenol S,1.5,"[2637, 2617]"
 516,2,Methylquecksilber,Méthylmercure,Metilmercurio,Methylmercury,1.0,"[2659, 2695]"
@@ -77,6 +77,7 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 540,2,Astroviruses (HAstV),Astroviruses (HAstV),Astroviruses (HAstV),Astroviruses (HAstV),1.5,"[3025, 2734]"
 292,2,Glycerin,Glycérol,Glicerolo,Glycerol,2.0,"[2997, 2861]"
 45,2,Aspartam,Aspartam,Aspartam,Aspartam,1.0,"[2594, 2615]"
+448,2,psychoaktive Droge,drogue psychoactive,farmaco psicoattivo,psychoactive drug,1.0,"[2802, 3111]"
 361,2,Extended-Spectrum-Betalaktamasen (ESBL),Bactéries productrices de béta-lactamases à spectre élargi (ESBL),Le beta-lattamasi a spettro esteso (ESBL),Extended Spectrum β-Lactamase (ESBL),1.0,"[2827, 3053]"
 29,2,Streptococcus agalactiae,Streptococcus agalactiae,Streptococcus agalactiae,Streptococcus agalactiae,2.0,"[2816, 2653]"
 150,2,Glyphosat,Glyphosate,Glifosato,Glyphosate,1.5,"[2908, 2628]"
@@ -154,7 +155,6 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 572,1,Benzothiazol (BTH),Benzothiazole (BTH),Benzotiazolo (BTH),Benzothiazole (BTH),2.0,[2611]
 468,1,Organophosphor Flammschutzmittel (OPFM),retardateurs de flamme organophosphorés (OPFRs),ritardanti di fiamma organofosfati (OPFR),organophosphate flame retardants (OPFRs),1.0,[2679]
 586,1,Aspergillus quadrilineatus,Aspergillus quadrilineatus,Aspergillus quadrilineatus,Aspergillus quadrilineatus,1.0,[2794]
-448,1,psychoaktive Droge,drogue psychoactive,farmaco psicoattivo,psychoactive drug,1.0,[2802]
 52,1,Kochsalz (NaCl),Sel de table (NaCl),Sale da tavola (NaCl),Table salt  (NaCl),1.0,[2809]
 80,1,Salz,sel,sale,salt,1.0,[2809]
 49,1,künstlicher Süßstoff,édulcorant artificiel,dolcificante artificiale,artificial sweetener,1.0,[2840]
