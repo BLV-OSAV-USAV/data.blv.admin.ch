@@ -6,9 +6,9 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 91,9,Pestizide,pesticides,pesticidi,pesticide,1.11,"[2701, 2872, 2645, 2660, 2662, 2600, 2753, 2826, 2838]"
 102,9,Blei,Plomb,Piombo,Lead,1.22,"[2691, 2639, 2718, 2877, 2779, 2891, 2659, 2944, 3049]"
 165,8,Cadmium,Cadmium,Cadmio,Cadmium,1.12,"[2639, 2691, 2718, 2659, 2944, 2778, 2819, 3049]"
-503,7,Aflatoxin,Aflatoxine,Aflatossina,Aflatoxin,1.29,"[3012, 2891, 2749, 2593, 2794, 2702, 2985]"
 167,6,Quecksilber,Mercure,Mercurio,Mercury,1.17,"[2691, 2718, 2659, 2944, 2695, 3049]"
 42,6,Trifluoracetat (TFA),Trifluoracétate (TFA),Trifluoracetato (TFA),Trifluoracetate (TFA),1.17,"[2874, 2899, 2996, 2598, 2681, 2947]"
+503,6,Aflatoxin,Aflatoxine,Aflatossina,Aflatoxin,1.33,"[3012, 2891, 2749, 2794, 2702, 2985]"
 518,5,Nanoplastik,nanoplastique,nanoplastica,Nanoplastic,1.2,"[2872, 2873, 2942, 3001, 2679]"
 209,5,Anorganische Arsen,Arsenic inorganique,Arsenico inorganica,Inorganic arsenic,1.6,"[2639, 2891, 3088, 2970, 3018]"
 180,4,Phthalate,phtalates,ftalati,phthalates,1.25,"[2872, 3039, 2738, 2770]"
@@ -80,7 +80,6 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 581,1,Ustiloxin A,Ustiloxin A,Ustiloxin A,Ustiloxin A,1.0,[2743]
 117,1,Alkaloide,alcaloides,Alcaloidi,alkaloids,1.0,[2960]
 600,1,Ethanol,éthanol,Etanolo,Ethanol,2.0,[2903]
-128,1,Schwermetalle,métaux lourds,metalli pesanti,heavy metals,1.0,[2589]
 307,1,Natriumphosphat,Phosphate de sodium,Fosfato di sodio,Trisodium phosphate,2.0,[3082]
 461,1,Ethanol,Éthanol,Etanolo,Ethanol,1.0,[2623]
 200,1,6-PPD,6-PPD,6-PPD,6-PPD,2.0,[2611]

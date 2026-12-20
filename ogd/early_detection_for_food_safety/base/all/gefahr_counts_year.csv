@@ -1,6 +1,6 @@
 id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne,meldung_ids
 26,37,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,1.54,"[2971, 2879, 2652, 2719, 2634, 2722, 2777, 2810, 2769, 2811, 2906, 2981, 2969, 3083, 2886, 2762, 2880, 3024, 3003, 3027, 2711, 2867, 2732, 2854, 2957, 2973, 3097, 3081, 3103, 3107, 3058, 3051, 3016, 2836, 2661, 2688, 3110]"
-244,29,Antibiotikaresistenzen,Antibiorésistance,Antibiotico-resistenza,Antibiotic resistance,1.17,"[2701, 2604, 2882, 2911, 2987, 3043, 2592, 2654, 3087, 3040, 2760, 3109, 2705, 3099, 2629, 2671, 2684, 3015, 3081, 3076, 3057, 3044, 3052, 3034, 3092, 3091, 2606, 2748, 2740]"
+244,28,Antibiotikaresistenzen,Antibiorésistance,Antibiotico-resistenza,Antibiotic resistance,1.18,"[2701, 2604, 2882, 2911, 2987, 3043, 2654, 3087, 3040, 2760, 3109, 2705, 3099, 2629, 2671, 2684, 3015, 3081, 3076, 3057, 3044, 3052, 3034, 3092, 3091, 2606, 2748, 2740]"
 126,27,Per- und polyfluorierte Alkylverbindungen (PFAS),Substances per- et polyfluoroalkylées (PFAS),Sostanze per- e polifluoroalchiliche (PFAS),Per- and polyfluoroalkyl substances (PFAS),1.15,"[2725, 2918, 2616, 2726, 2895, 2921, 2905, 2964, 2605, 2614, 2660, 3105, 2647, 2685, 2996, 3079, 3009, 2602, 2618, 2989, 2770, 2741, 2930, 2974, 2756, 2710, 2947]"
 125,24,Mikroplastik,microplastiques,microplastica,microplastics,1.17,"[2872, 2789, 2601, 2698, 2846, 2852, 2853, 2873, 2685, 2783, 2717, 2737, 3001, 2752, 2850, 2860, 2979, 3069, 3057, 2770, 2955, 2704, 3071, 2672]"
 93,21,Salmonella spp.,Salmonella spp.,Salmonella spp.,Salmonella spp.,1.43,"[2882, 2693, 2634, 2769, 2777, 2969, 3043, 2664, 3072, 3003, 3023, 3102, 2808, 2803, 3103, 2723, 3059, 3111, 2661, 3036, 2650]"
@@ -15,11 +15,11 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 91,9,Pestizide,pesticides,pesticidi,pesticide,1.11,"[2701, 2872, 2645, 2660, 2662, 2600, 2753, 2826, 2838]"
 102,9,Blei,Plomb,Piombo,Lead,1.22,"[2691, 2639, 2718, 2877, 2779, 2891, 2659, 2944, 3049]"
 165,8,Cadmium,Cadmium,Cadmio,Cadmium,1.12,"[2639, 2691, 2718, 2659, 2944, 2778, 2819, 3049]"
-503,7,Aflatoxin,Aflatoxine,Aflatossina,Aflatoxin,1.29,"[3012, 2891, 2749, 2593, 2794, 2702, 2985]"
 119,6,Norovirus,Norovirus,Norovirus,Norovirus,1.5,"[3089, 2763, 2863, 3025, 2734, 3016]"
 167,6,Quecksilber,Mercure,Mercurio,Mercury,1.17,"[2691, 2718, 2659, 2944, 2695, 3049]"
 42,6,Trifluoracetat (TFA),Trifluoracétate (TFA),Trifluoracetato (TFA),Trifluoracetate (TFA),1.17,"[2874, 2899, 2996, 2598, 2681, 2947]"
 94,6,Salmonella Typhimurium,Salmonella Typhimurium,Salmonella Typhimurium,Salmonella Typhimurium,1.17,"[2914, 3043, 2664, 2824, 3036, 2650]"
+503,6,Aflatoxin,Aflatoxine,Aflatossina,Aflatoxin,1.33,"[3012, 2891, 2749, 2794, 2702, 2985]"
 518,5,Nanoplastik,nanoplastique,nanoplastica,Nanoplastic,1.2,"[2872, 2873, 2942, 3001, 2679]"
 209,5,Anorganische Arsen,Arsenic inorganique,Arsenico inorganica,Inorganic arsenic,1.6,"[2639, 2891, 3088, 2970, 3018]"
 348,5,Salmonella enterica,Salmonella enterica,Salmonella enterica,Salmonella enterica,1.0,"[2776, 3087, 3006, 2975, 2976]"
@@ -107,7 +107,6 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 69,1,Tetrahydrocannabinol (THC),Tétrahydrocannabinol (THC),Tetraidrocannabinolo (THC),Tetrahydrocannabinol (THC),1.0,[3066]
 61,1,Atropin,atropine,atropina,atropine,1.0,[3011]
 352,1,Scopolamin,scopolamine,scopolamina,scopolamine,1.0,[3011]
-18,1,Escherichia albertii,Escherichia albertii,Escherichia albertii,Escherichia albertii,1.0,[2591]
 20,1,EHEC,EHEC,EHEC,EHEC,1.0,[2599]
 185,1,Mineralöl,Huile minérale,Olio minerale,Mineral oil,1.0,[2660]
 144,1,Salmonella Newport,Salmonella Newport,Salmonella Newport,Salmonella Newport,1.0,[2664]
@@ -148,7 +147,6 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 89,1,Cronobacter sakazakii,Cronobacter sakazakii,Cronobacter sakazakii,Cronobacter sakazakii,1.0,[2896]
 3,1,Yersinia pseudotuberculosis,Yersinia pseudotuberculosis,Yersinia pseudotuberculosis,Yersinia pseudotuberculosis,1.0,[2936]
 600,1,Ethanol,éthanol,Etanolo,Ethanol,2.0,[2903]
-128,1,Schwermetalle,métaux lourds,metalli pesanti,heavy metals,1.0,[2589]
 307,1,Natriumphosphat,Phosphate de sodium,Fosfato di sodio,Trisodium phosphate,2.0,[3082]
 461,1,Ethanol,Éthanol,Etanolo,Ethanol,1.0,[2623]
 200,1,6-PPD,6-PPD,6-PPD,6-PPD,2.0,[2611]
