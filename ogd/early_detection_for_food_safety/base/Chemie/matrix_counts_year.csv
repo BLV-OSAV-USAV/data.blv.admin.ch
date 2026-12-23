@@ -1,9 +1,9 @@
 id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne,meldung_ids
-18,27,Diverse Lebensmittel,Aliments divers,Diverse derrate alimentari,Miscellaneous,1.3,"[2615, 2627, 2596, 2618, 2614, 2685, 2681, 2655, 2631, 2691, 2712, 2783, 2747, 2779, 2819, 2988, 2782, 2826, 2770, 2723, 2704, 2701, 2861, 2756, 2721, 2633, 2885]"
+18,26,Diverse Lebensmittel,Aliments divers,Diverse derrate alimentari,Miscellaneous,1.31,"[2615, 2627, 2618, 2614, 2685, 2681, 2655, 2631, 2691, 2712, 2783, 2747, 2779, 2819, 2988, 2782, 2826, 2770, 2723, 2704, 2701, 2861, 2756, 2721, 2633, 2885]"
 1,16,Nicht spezifiziert,Non spécifié,Non specificato,Unclassified,1.38,"[2617, 2730, 2737, 2952, 2989, 3000, 3039, 3079, 3049, 3094, 3104, 3009, 3001, 2872, 2657, 3029]"
 7,10,"Getreide, Getreideprodukte und Körner",Céréales et produits céréaliers,Cereali e prodotti cereali,Cereals And Cereal Products,1.1,"[2679, 2682, 2731, 2778, 2749, 2821, 2878, 2942, 2944, 2702]"
+34,9,Früchte,Fruits,Frutta,Fruits,1.11,"[2600, 2662, 2874, 2741, 2985, 2838, 2947, 3111, 3115]"
 3,9,Gemüse,Légumes,Ortaggi,Vegetables,1.11,"[2665, 2690, 2718, 2874, 3042, 2741, 2838, 2947, 3111]"
-34,8,Früchte,Fruits,Frutta,Fruits,1.12,"[2600, 2662, 2874, 2741, 2985, 2838, 2947, 3111]"
 82,7,Wasser,Eau,Acqua,Waters,1.29,"[2605, 2602, 2757, 2873, 2877, 3057, 2947]"
 6,6,"Milch, Milchprodukte und Milchersatzprodukte","Laits, produits laitiers et substituts de lait","Latte, latticini e succedanei del latte",Dairy Products And Substitutes,1.5,"[2639, 2998, 3022, 3018, 3088, 3094]"
 60,5,Fische,Poissons,Pesce,Fish,1.4,"[2616, 2647, 2699, 2846, 3055]"
@@ -11,7 +11,6 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 5,4,"Früchte, Nüsse und Samen","Fruits, fruits oléagineux et graines","Frutta, frutta oleaginosa e semi","Fruits, Nuts And Seeds",1.25,"[2794, 2893, 3035, 2909]"
 58,3,Fleischersatz,Substituts de viande,Sostituti della carne,Meat Substitutes,1.33,"[2632, 2715, 2795]"
 133,3,Honig,Miel,Miele,Honey,1.33,"[2735, 3105, 2830]"
-50,2,Frühstückscerealien,Céréales du petit-déjeuner,Cereali per la colazione,Breakfast Cereals,1.0,"[2598, 2731]"
 67,2,Pflanzliche Öle,Huiles végétales,Oli vegetali,Vegetable Oils,1.0,"[2642, 2979]"
 98,2,Nicht spezifizierte sowie gemischte diverse Lebensmittel,Aliments divers non spécifiés ou mélangés,Vari alimenti non classificati o misti,Unclassified Or Combined Miscellaneous Foods,1.0,"[2625, 2774]"
 38,2,"Milch, Milchgetränke und fermentierte Milchgetränke","Laits, boissons à base de lait ou de lait fermenté","Latte, bevande a base di latte e di latte fermentato","Milk, Milk Beverages And Fermented Milk Beverages",1.0,"[2725, 2921]"
@@ -25,6 +24,7 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 157,1,Mahlzeitenersatz und Sportlernahrung,Substituts de repas et aliments pour sportifs,Prodotti sostitutivi dei pasti e alimenti per sportivi,Meal Substitutes,1.0,[2644]
 36,1,Oliven,Olives,Olive,Olives,1.0,[2645]
 8,1,"Fleisch, Fleischprodukte und Fleischersatz","Viandes, produits à base de viande et substituts de viande","Carne, prodotti di carne e sostituti della carne","Meat, Meat Products And Substitutes",1.0,[2639]
+50,1,Frühstückscerealien,Céréales du petit-déjeuner,Cereali per la colazione,Breakfast Cereals,1.0,[2731]
 39,1,Milchersatz und Milchersatzprodukte,Substituts de lait et produits à base de substitut de lait,Succedanei del latte e prodotti a base di succedanei del latte,Milk Substitutes And Milk Substitute Products,2.0,[2715]
 138,1,Schokoladentafeln,Tablettes de chocolat,Tavoletta di cioccolato,Chocolate Tablet,1.0,[2790]
 139,1,Schokoriegel,Barres de chocolat,Barrette di cioccolato,Chocolate Candy Bars,1.0,[2802]

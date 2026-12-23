@@ -11,13 +11,12 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 9,12,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,Staphylococcus aureus,1.5,"[2719, 2667, 2634, 2769, 3067, 2711, 3101, 2824, 2813, 3008, 3034, 2956]"
 106,11,Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),1.45,"[2969, 2768, 2880, 2643, 2983, 3101, 3075, 3038, 2824, 2931, 2669]"
 528,10,Hochverarbeitete Lebensmittel (Ultra-processed Food),Aliment ultratransformé (AUT),Cibi ultralavorati,Ultra-processed Food (UPF),1.0,"[2689, 2792, 2859, 2773, 2791, 3098, 2742, 2772, 2780, 2805]"
+102,10,Blei,Plomb,Piombo,Lead,1.2,"[2691, 2639, 2718, 2877, 2779, 2891, 2659, 2944, 3049, 3115]"
 187,10,Arsen,Arsenic,Arsenico,Arsenic,1.1,"[2639, 2663, 2673, 2718, 2648, 2659, 2944, 2757, 2970, 3049]"
 91,9,Pestizide,pesticides,pesticidi,pesticide,1.11,"[2701, 2872, 2645, 2660, 2662, 2600, 2753, 2826, 2838]"
-102,9,Blei,Plomb,Piombo,Lead,1.22,"[2691, 2639, 2718, 2877, 2779, 2891, 2659, 2944, 3049]"
 165,8,Cadmium,Cadmium,Cadmio,Cadmium,1.12,"[2639, 2691, 2718, 2659, 2944, 2778, 2819, 3049]"
 119,6,Norovirus,Norovirus,Norovirus,Norovirus,1.5,"[3089, 2763, 2863, 3025, 2734, 3016]"
 167,6,Quecksilber,Mercure,Mercurio,Mercury,1.17,"[2691, 2718, 2659, 2944, 2695, 3049]"
-42,6,Trifluoracetat (TFA),Trifluoracétate (TFA),Trifluoracetato (TFA),Trifluoracetate (TFA),1.17,"[2874, 2899, 2996, 2598, 2681, 2947]"
 94,6,Salmonella Typhimurium,Salmonella Typhimurium,Salmonella Typhimurium,Salmonella Typhimurium,1.17,"[2914, 3043, 2664, 2824, 3036, 2650]"
 605,6,Allergen,Allergène,Allergene,Allergen,1.83,"[2940, 2993, 2999, 3113, 3106, 2982]"
 503,6,Aflatoxin,Aflatoxine,Aflatossina,Aflatoxin,1.33,"[3012, 2891, 2749, 2794, 2702, 2985]"
@@ -25,6 +24,7 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 209,5,Anorganische Arsen,Arsenic inorganique,Arsenico inorganica,Inorganic arsenic,1.6,"[2639, 2891, 3088, 2970, 3018]"
 348,5,Salmonella enterica,Salmonella enterica,Salmonella enterica,Salmonella enterica,1.0,"[2776, 3087, 3006, 2975, 2976]"
 145,5,Mangelernährung,Malnutrition,Malnutrizione,Malnutrition,1.2,"[2677, 3073, 2607, 2984, 2622]"
+42,5,Trifluoracetat (TFA),Trifluoracétate (TFA),Trifluoracetato (TFA),Trifluoracetate (TFA),1.2,"[2874, 2899, 2996, 2681, 2947]"
 87,5,Campylobacter jejuni,Campylobacter jejuni,Campylobacter jejuni,Campylobacter jejuni,1.6,"[3002, 3084, 2951, 3044, 2857]"
 2,5,Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),Hepatitis E Virus (HEV),1.2,"[2871, 3025, 3017, 3078, 2734]"
 180,4,Phthalate,phtalates,ftalati,phthalates,1.25,"[2872, 3039, 2738, 2770]"
@@ -66,7 +66,6 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 118,2,Aspergillus,Aspergillus,Aspergillus,Aspergillus,1.0,"[2894, 2931]"
 10,2,Toxoplasma gondii,Toxoplasma gondii,Toxoplasma gondii,Toxoplasma gondii,2.0,"[2916, 2926]"
 98,2,Organophosphatester,esters d'organophosphate,esteri di organofosfati,organophosphate ester,1.0,"[2942, 3042]"
-23,2,Anisakis spp.,Anisakis spp.,Anisakis spp.,Anisakis spp.,1.0,"[2990, 2597]"
 99,2,Vibrio spp.,Vibrio spp.,Vibrio spp.,Vibrio spp.,1.5,"[2609, 3109]"
 51,2,Vitamin D,Vitamine D,Vitamina D,Vitamine D,1.5,"[2603, 2966]"
 574,2,Coffein,Caféine,Caffeina,Caffeine,1.0,"[2644, 2814]"
@@ -76,7 +75,6 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 379,2,Polycyclische aromatische Kohlenwasserstoffe (PAK),Hydrocarbure aromatique polycyclique (HAP),"Idrocarburi policiclici aromatici (IPA, PAHs)",polycyclic aromatic hydrocarbons (PAHs),1.0,"[3041, 2989]"
 540,2,Astroviruses (HAstV),Astroviruses (HAstV),Astroviruses (HAstV),Astroviruses (HAstV),1.5,"[3025, 2734]"
 292,2,Glycerin,Glycérol,Glicerolo,Glycerol,2.0,"[2997, 2861]"
-45,2,Aspartam,Aspartam,Aspartam,Aspartam,1.0,"[2594, 2615]"
 448,2,psychoaktive Droge,drogue psychoactive,farmaco psicoattivo,psychoactive drug,1.0,"[2802, 3111]"
 361,2,Extended-Spectrum-Betalaktamasen (ESBL),Bactéries productrices de béta-lactamases à spectre élargi (ESBL),Le beta-lattamasi a spettro esteso (ESBL),Extended Spectrum β-Lactamase (ESBL),1.0,"[2827, 3053]"
 29,2,Streptococcus agalactiae,Streptococcus agalactiae,Streptococcus agalactiae,Streptococcus agalactiae,2.0,"[2816, 2653]"
@@ -104,10 +102,10 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 465,1,Dioxin,Dioxine,Diossina,Dioxin,1.0,[2900]
 466,1,Polychlorierte Biphenyle (PCB),Polychlorobiphényle (PCB),Policlorobifenili (PCB),Polychlorinated biphenyl (PCB),1.0,[2900]
 606,1,Capsaicin,Capsaïcine,Capsaicina,Capsaicin,1.0,[2948]
+23,1,Anisakis spp.,Anisakis spp.,Anisakis spp.,Anisakis spp.,1.0,[2990]
 69,1,Tetrahydrocannabinol (THC),Tétrahydrocannabinol (THC),Tetraidrocannabinolo (THC),Tetrahydrocannabinol (THC),1.0,[3066]
 61,1,Atropin,atropine,atropina,atropine,1.0,[3011]
 352,1,Scopolamin,scopolamine,scopolamina,scopolamine,1.0,[3011]
-20,1,EHEC,EHEC,EHEC,EHEC,1.0,[2599]
 185,1,Mineralöl,Huile minérale,Olio minerale,Mineral oil,1.0,[2660]
 144,1,Salmonella Newport,Salmonella Newport,Salmonella Newport,Salmonella Newport,1.0,[2664]
 533,1,Mikroalgen,Microalgue,microalghe,Microalgae,1.0,[2675]
@@ -189,6 +187,7 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 601,1,Blausäure,acide cyanhydrique,acido cianidrico,hydrocyanic acid,1.0,[2909]
 353,1,Paralytic shellfish poisoning (PSP),Intoxication paralysante par les mollusques,Intossicazione da molluschi paralizzanti,Paralytic shellfish poisoning (PSP),1.0,[3108]
 592,1,Salmonella Stanley,Salmonella Stanley,Salmonella Stanley,Salmonella Stanley,1.0,[2866]
+45,1,Aspartam,Aspartam,Aspartam,Aspartam,1.0,[2615]
 276,1,Phytohämagglutinin,Phytohémagglutinine,Fitoemoagglutinina,Phytohaemagglutinin,1.0,[2665]
 79,1,Zucker,sucre,zucchero,sugar,1.0,[2716]
 583,1,Crataegus mexicana,Crataegus mexicana,Crataegus mexicana,Crataegus mexicana,1.0,[2747]

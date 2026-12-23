@@ -1,12 +1,12 @@
 id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne,meldung_ids
-18,65,Diverse Lebensmittel,Aliments divers,Diverse derrate alimentari,Miscellaneous,1.25,"[2613, 2615, 2619, 2624, 2627, 2596, 2618, 2614, 2670, 2634, 2667, 2685, 2680, 2681, 2655, 2631, 2716, 2698, 2705, 2707, 2691, 2712, 2748, 2771, 2781, 2783, 2747, 2779, 2810, 2803, 2809, 2831, 2844, 2848, 2798, 2800, 2813, 2819, 2823, 2849, 2871, 2882, 2880, 2869, 2937, 2988, 2981, 2805, 2782, 2732, 2826, 2820, 2770, 2739, 2723, 2704, 2701, 2855, 2861, 2756, 2721, 2633, 2919, 2687, 2885]"
+18,64,Diverse Lebensmittel,Aliments divers,Diverse derrate alimentari,Miscellaneous,1.25,"[2613, 2615, 2619, 2624, 2627, 2618, 2614, 2670, 2634, 2667, 2685, 2680, 2681, 2655, 2631, 2716, 2698, 2705, 2707, 2691, 2712, 2748, 2771, 2781, 2783, 2747, 2779, 2810, 2803, 2809, 2831, 2844, 2848, 2798, 2800, 2813, 2819, 2823, 2849, 2871, 2882, 2880, 2869, 2937, 2988, 2981, 2805, 2782, 2732, 2826, 2820, 2770, 2739, 2723, 2704, 2701, 2855, 2861, 2756, 2721, 2633, 2919, 2687, 2885]"
 1,30,Nicht spezifiziert,Non spécifié,Non specificato,Unclassified,1.33,"[2617, 2630, 2603, 2689, 2730, 2737, 2897, 2925, 2952, 2989, 2980, 3000, 3039, 3079, 3049, 3094, 3098, 3104, 3099, 3037, 3009, 3001, 2872, 3038, 3016, 3032, 2657, 3029, 3083, 3114]"
 3,23,Gemüse,Légumes,Ortaggi,Vegetables,1.26,"[2665, 2690, 2718, 2740, 2874, 2936, 2914, 2959, 2937, 2945, 3042, 2987, 2741, 3092, 3074, 3051, 2734, 3033, 2838, 2722, 2947, 3111, 3112]"
 8,22,"Fleisch, Fleischprodukte und Fleischersatz","Viandes, produits à base de viande et substituts de viande","Carne, prodotti di carne e sostituti della carne","Meat, Meat Products And Substitutes",1.32,"[2706, 2639, 2733, 2839, 2796, 2827, 2815, 2911, 2963, 2711, 2961, 2992, 2994, 3019, 3047, 3024, 3031, 3054, 3036, 3030, 2857, 2661]"
-34,18,Früchte,Fruits,Frutta,Fruits,1.17,"[2600, 2662, 2686, 2874, 2931, 2959, 3023, 3107, 2741, 3102, 3058, 3051, 2734, 2985, 2838, 2947, 3110, 3111]"
+34,19,Früchte,Fruits,Frutta,Fruits,1.16,"[2600, 2662, 2686, 2874, 2931, 2959, 3023, 3107, 2741, 3102, 3058, 3051, 2734, 2985, 2838, 2947, 3110, 3111, 3115]"
 54,16,Geflügel,Volailles,Pollame,Poultry,1.38,"[2604, 2650, 2629, 2760, 2829, 2808, 2951, 3002, 3005, 3041, 3034, 3084, 3059, 3056, 3050, 3044]"
 60,14,Fische,Poissons,Pesce,Fish,1.57,"[2616, 2653, 2647, 2699, 2766, 2811, 2816, 2846, 2815, 2916, 3055, 3097, 3081, 2736]"
-9,13,"Fische, Meeresfrüchte, Amphibien und Reptilien","Poissons, fruits de mer, amphibiens et reptiles","Pesce, crostacei, frutti di mare e anfibi","Fish, Shellfish And Amphibians",1.23,"[2654, 2684, 2673, 2828, 2852, 2853, 2797, 3013, 3060, 2862, 2929, 2597, 3108]"
+9,12,"Fische, Meeresfrüchte, Amphibien und Reptilien","Poissons, fruits de mer, amphibiens et reptiles","Pesce, crostacei, frutti di mare e anfibi","Fish, Shellfish And Amphibians",1.25,"[2654, 2684, 2673, 2828, 2852, 2853, 2797, 3013, 3060, 2862, 2929, 3108]"
 120,12,Schwein,Porc,Maiale,Pork,1.33,"[3017, 3025, 3008, 3043, 3086, 2971, 3078, 3059, 3056, 3053, 3044, 3040]"
 7,11,"Getreide, Getreideprodukte und Körner",Céréales et produits céréaliers,Cereali e prodotti cereali,Cereals And Cereal Products,1.09,"[2679, 2682, 2731, 2778, 2749, 2821, 2878, 2931, 2942, 2944, 2702]"
 6,11,"Milch, Milchprodukte und Milchersatzprodukte","Laits, produits laitiers et substituts de lait","Latte, latticini e succedanei del latte",Dairy Products And Substitutes,1.36,"[2678, 2639, 2827, 2896, 2998, 3022, 3018, 3073, 3088, 3094, 2649]"
@@ -20,15 +20,14 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 42,4,Käse,Fromages,Formaggi,Cheeses (Including Spread Cheeses),2.25,"[2762, 2812, 3067, 3020]"
 48,4,"Teigwaren, Reis, andere Getreide und Körner","Pâtes alimentaires, riz, autres céréales et graines","Pasta, riso, altri cereali e grani","Pasta, Rice, Other Grain",1.5,"[2768, 2743, 2901, 3018]"
 93,4,"Gewürze, Kräuter und Aromastoffe","Epices, herbes et aromates","Spezie, erbe e aromi","Spices, Herbs And Flavourings",1.0,"[2842, 3007, 2734, 2968]"
-80,3,"Softdrinks, Sprudelgetränke, Energydrinks und isotonische Getränke","Boissons sucrées, gazeuses, énergétiques et isotoniques","Bevande zuccherate, gasate, energy drink e bevande isotoniche","Carbonated/Soft/Isotonic Drinks, Diluted",1.33,"[2594, 2814, 2876]"
 14,3,Alkoholfreie Getränke,Boissons sans alcool,Bevande analcoliche,Non Alcoholic Beverages,1.0,"[2644, 2635, 2638]"
 67,3,Pflanzliche Öle,Huiles végétales,Oli vegetali,Vegetable Oils,1.0,"[2642, 2943, 2979]"
 98,3,Nicht spezifizierte sowie gemischte diverse Lebensmittel,Aliments divers non spécifiés ou mélangés,Vari alimenti non classificati o misti,Unclassified Or Combined Miscellaneous Foods,1.33,"[2625, 2774, 2973]"
 61,3,Schalen- und Weichtiere,Crustacés et mollusques,Crostacei e molluschi,"Crustaceans, Molluscs",1.67,"[2962, 3048, 3109]"
 118,3,Rind,Boeuf,Manzo,Beef,1.33,"[3059, 3056, 2785]"
-50,2,Frühstückscerealien,Céréales du petit-déjeuner,Cereali per la colazione,Breakfast Cereals,1.0,"[2598, 2731]"
 126,2,Huhn und Hähnchen,"Poule, poulet","Pollo, gallina","Chicken, Hen",1.0,"[2658, 3080]"
 100,2,Diätprodukte und Sportlernahrung,Produits diététiques et aliments pour sportifs,Prodotti dietetici e alimenti per sportivi,Dietetic Products,1.0,"[2664, 3010]"
+80,2,"Softdrinks, Sprudelgetränke, Energydrinks und isotonische Getränke","Boissons sucrées, gazeuses, énergétiques et isotoniques","Bevande zuccherate, gasate, energy drink e bevande isotoniche","Carbonated/Soft/Isotonic Drinks, Diluted",1.5,"[2814, 2876]"
 22,2,Nicht spezifizierte sowie gemischte Gemüse und Salate,Légumes et salades non spécifiés ou mélangés,Insalate e ortaggi misti non specificati,"Unclassified, Mixed Salad/Vegetables",1.5,"[2915, 3089]"
 16,2,"Würzmittel, Gewürze, Hefen, Kräuter und Saucen","Assaisonnement, épices, levures, herbes et sauces","Condimenti, spezie, lieviti, erbe e salse","Condiments, Spices, Yeast, Herbs And Sauces",1.5,"[2938, 2981]"
 21,2,Kartoffeln,Pommes de terre,Patate,Potatoes,1.5,"[2960, 2967]"
@@ -44,6 +43,7 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 157,1,Mahlzeitenersatz und Sportlernahrung,Substituts de repas et aliments pour sportifs,Prodotti sostitutivi dei pasti e alimenti per sportivi,Meal Substitutes,1.0,[2644]
 99,1,Vegetarische Produkte und Gerichte,Produits et plats végétariens,Prodotti/piatti vegetariani,Vegetarian Products/Dishes,1.0,[2643]
 36,1,Oliven,Olives,Olive,Olives,1.0,[2645]
+50,1,Frühstückscerealien,Céréales du petit-déjeuner,Cereali per la colazione,Breakfast Cereals,1.0,[2731]
 51,1,"Teige (z.B. Blätter-, Brot-, Mürbe-, Pizzateig)","Pâtes feuilletée, brisée, à pain, à pizza","Paste (per il pane, sfoglia, frolla, per pizza)","Dough And Pastry (Plain Puff, Short-Crust",1.0,[2727]
 37,1,"Nicht spezifizierte sowie gemischte Milch, Milchprodukte und Milchersatzprodukte","Laits, produits laitiers et substituts de lait non spécifiés ou mélangés","Latte, latticini e succedanei del latte non specificati e misti",Unclassified And Mixed Dairy Products,1.0,[2733]
 107,1,"Nicht spezifizierter sowie gemischter Rahm, Rahmersatz und Kaffeerahm","Crèmes, substituts de crème et crème à café non spécifiés ou mélangés","Panna, succedanei della panna e panna da caffè non specificati e misti",Unclassified Creams,1.0,[2767]
