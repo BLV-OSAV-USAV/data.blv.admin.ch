@@ -1,9 +1,10 @@
 id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne,meldung_ids
-244,7,Antibiotikaresistenzen,Antibiorésistance,Antibiotico-resistenza,Antibiotic resistance,1.29,"[3087, 3109, 3112, 3099, 3081, 3092, 3091]"
-26,6,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,1.5,"[3083, 3097, 3081, 3103, 3107, 3110]"
+244,6,Antibiotikaresistenzen,Antibiorésistance,Antibiotico-resistenza,Antibiotic resistance,1.17,"[3087, 3109, 3112, 3099, 3092, 3091]"
+26,5,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,1.4,"[3083, 3097, 3103, 3107, 3110]"
 93,4,Salmonella spp.,Salmonella spp.,Salmonella spp.,Salmonella spp.,1.5,"[3102, 3114, 3103, 3111]"
 111,2,Mykotoxine,Mycotoxine,Micotossine,Mycotoxin,1.0,"[3086, 3088]"
 143,2,Menschliche Arzneimittelrückstände,Résidus de produits pharmacieutiques humains,Residui di farmaci umani,Human drug residues,1.0,"[3093, 3111]"
+102,2,Blei,Plomb,Piombo,Lead,1.0,"[3116, 3115]"
 605,2,Allergen,Allergène,Allergene,Allergen,2.0,"[3113, 3106]"
 119,1,Norovirus,Norovirus,Norovirus,Norovirus,1.0,[3089]
 241,1,Alternariol,alternariol,alternariolo,alternariol,1.0,[3086]
@@ -26,6 +27,10 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 603,1,Staphylococcus Enterotoxine,entérotoxines de staphylocoques,Staphylococcal enterotoxins,Staphylococcal enterotoxins,3.0,[3101]
 131,1,Mikrobielle Toxine,Toxines microbiennes,Tossine microbiche,Bacterial toxins,3.0,[3101]
 87,1,Campylobacter jejuni,Campylobacter jejuni,Campylobacter jejuni,Campylobacter jejuni,2.0,[3084]
+165,1,Cadmium,Cadmium,Cadmio,Cadmium,1.0,[3116]
+249,1,Nickel,Nickel,Nichel,Nickel,1.0,[3116]
+344,1,Chrom,Chrome,Cromo,Chromium,1.0,[3116]
+187,1,Arsen,Arsenic,Arsenico,Arsenic,1.0,[3116]
 99,1,Vibrio spp.,Vibrio spp.,Vibrio spp.,Vibrio spp.,1.0,[3109]
 238,1,Vibrio parahaemolyticus,Vibrio parahaemolyticus,Vibrio parahaemolyticus,Vibrio parahaemolyticus,1.0,[3109]
 189,1,Helicobacter pylori,Helicobacter pylori,Helicobacter pylori,Helicobacter pylori,1.0,[3112]
@@ -33,5 +38,4 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 307,1,Natriumphosphat,Phosphate de sodium,Fosfato di sodio,Trisodium phosphate,2.0,[3082]
 142,1,Isoflavone,Isoflavone,Isoflavone,Isoflavones,1.0,[3095]
 448,1,psychoaktive Droge,drogue psychoactive,farmaco psicoattivo,psychoactive drug,1.0,[3111]
-102,1,Blei,Plomb,Piombo,Lead,1.0,[3115]
 353,1,Paralytic shellfish poisoning (PSP),Intoxication paralysante par les mollusques,Intossicazione da molluschi paralizzanti,Paralytic shellfish poisoning (PSP),1.0,[3108]

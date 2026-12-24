@@ -1,6 +1,11 @@
 id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne,meldung_ids
+102,2,Blei,Plomb,Piombo,Lead,1.0,"[3116, 3115]"
 244,2,Antibiotikaresistenzen,Antibiorésistance,Antibiotico-resistenza,Antibiotic resistance,1.0,"[3109, 3112]"
 93,2,Salmonella spp.,Salmonella spp.,Salmonella spp.,Salmonella spp.,1.5,"[3114, 3111]"
+165,1,Cadmium,Cadmium,Cadmio,Cadmium,1.0,[3116]
+249,1,Nickel,Nickel,Nichel,Nickel,1.0,[3116]
+344,1,Chrom,Chrome,Cromo,Chromium,1.0,[3116]
+187,1,Arsen,Arsenic,Arsenico,Arsenic,1.0,[3116]
 99,1,Vibrio spp.,Vibrio spp.,Vibrio spp.,Vibrio spp.,1.0,[3109]
 238,1,Vibrio parahaemolyticus,Vibrio parahaemolyticus,Vibrio parahaemolyticus,Vibrio parahaemolyticus,1.0,[3109]
 605,1,Allergen,Allergène,Allergene,Allergen,2.0,[3113]
@@ -9,5 +14,3 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 143,1,Menschliche Arzneimittelrückstände,Résidus de produits pharmacieutiques humains,Residui di farmaci umani,Human drug residues,1.0,[3111]
 448,1,psychoaktive Droge,drogue psychoactive,farmaco psicoattivo,psychoactive drug,1.0,[3111]
 26,1,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,1.0,[3110]
-102,1,Blei,Plomb,Piombo,Lead,1.0,[3115]
-353,1,Paralytic shellfish poisoning (PSP),Intoxication paralysante par les mollusques,Intossicazione da molluschi paralizzanti,Paralytic shellfish poisoning (PSP),1.0,[3108]
