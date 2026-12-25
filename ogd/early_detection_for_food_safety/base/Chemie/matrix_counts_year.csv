@@ -2,8 +2,8 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 18,26,Diverse Lebensmittel,Aliments divers,Diverse derrate alimentari,Miscellaneous,1.31,"[2615, 2627, 2618, 2614, 2685, 2681, 2655, 2631, 2691, 2712, 2783, 2747, 2779, 2819, 2988, 2782, 2826, 2770, 2723, 2704, 2701, 2861, 2756, 2721, 2633, 2885]"
 1,16,Nicht spezifiziert,Non spécifié,Non specificato,Unclassified,1.38,"[2617, 2730, 2737, 2952, 2989, 3000, 3039, 3079, 3049, 3094, 3104, 3009, 3001, 2872, 2657, 3029]"
 7,10,"Getreide, Getreideprodukte und Körner",Céréales et produits céréaliers,Cereali e prodotti cereali,Cereals And Cereal Products,1.1,"[2679, 2682, 2731, 2778, 2749, 2821, 2878, 2942, 2944, 2702]"
-34,9,Früchte,Fruits,Frutta,Fruits,1.11,"[2600, 2662, 2874, 2741, 2985, 2838, 2947, 3111, 3115]"
 3,9,Gemüse,Légumes,Ortaggi,Vegetables,1.11,"[2665, 2690, 2718, 2874, 3042, 2741, 2838, 2947, 3111]"
+34,8,Früchte,Fruits,Frutta,Fruits,1.12,"[2662, 2874, 2741, 2985, 2838, 2947, 3111, 3115]"
 82,7,Wasser,Eau,Acqua,Waters,1.29,"[2605, 2602, 2757, 2873, 2877, 3057, 2947]"
 6,6,"Milch, Milchprodukte und Milchersatzprodukte","Laits, produits laitiers et substituts de lait","Latte, latticini e succedanei del latte",Dairy Products And Substitutes,1.5,"[2639, 2998, 3022, 3018, 3088, 3094]"
 60,5,Fische,Poissons,Pesce,Fish,1.4,"[2616, 2647, 2699, 2846, 3055]"
@@ -19,7 +19,6 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 81,2,"Kaffee, Tee, Frucht- und Kräutertee","Café, thé, tisane aux fruits et aux herbes","Caffè, tè, tè di frutti e di erbe","Coffee, Tea And Herbal Teas",1.0,"[2996, 3077]"
 143,2,Kaffee und Kaffeezubereitungen (inkl. Pulver),Café et préparations à base de café (poudre incluse),Caffè e preparazioni a base di caffè (inclusa polvere),Coffee And Coffe-Based Preparations (Inlc Powdered),1.0,"[2958, 3093]"
 15,1,Alkoholische Getränke,Boissons avec alcool,Bevande alcoliche,Alcoholic Beverages,1.0,[2623]
-23,1,"Blattgemüse (ohne Kohlgemüse), Blattsalate und Algen","Légumes-feuilles (excl. chou), mescluns et algues","Verdure a foglie (esclusi cavoli), insalate a foglie e alghe",Leafy Vegetables (Except Cabbages),1.0,[2600]
 14,1,Alkoholfreie Getränke,Boissons sans alcool,Bevande analcoliche,Non Alcoholic Beverages,1.0,[2644]
 157,1,Mahlzeitenersatz und Sportlernahrung,Substituts de repas et aliments pour sportifs,Prodotti sostitutivi dei pasti e alimenti per sportivi,Meal Substitutes,1.0,[2644]
 36,1,Oliven,Olives,Olive,Olives,1.0,[2645]
