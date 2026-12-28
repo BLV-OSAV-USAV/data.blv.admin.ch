@@ -1,7 +1,7 @@
 id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne,meldung_ids
 244,6,Antibiotikaresistenzen,Antibiorésistance,Antibiotico-resistenza,Antibiotic resistance,1.17,"[3087, 3109, 3112, 3099, 3092, 3091]"
-26,5,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,1.4,"[3083, 3097, 3103, 3107, 3110]"
 93,4,Salmonella spp.,Salmonella spp.,Salmonella spp.,Salmonella spp.,1.5,"[3102, 3114, 3103, 3111]"
+26,4,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,Listeria monocytogenes,1.25,"[3097, 3103, 3107, 3110]"
 111,2,Mykotoxine,Mycotoxine,Micotossine,Mycotoxin,1.0,"[3086, 3088]"
 143,2,Menschliche Arzneimittelrückstände,Résidus de produits pharmacieutiques humains,Residui di farmaci umani,Human drug residues,1.0,"[3093, 3111]"
 102,2,Blei,Plomb,Piombo,Lead,1.0,"[3116, 3115]"
@@ -26,7 +26,6 @@ id,count,bezeichnung_de,bezeichnung_fr,bezeichnung_it,bezeichnung_en,mean_sterne
 106,1,Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),Bacillus cereus (sensu lato),3.0,[3101]
 603,1,Staphylococcus Enterotoxine,entérotoxines de staphylocoques,Staphylococcal enterotoxins,Staphylococcal enterotoxins,3.0,[3101]
 131,1,Mikrobielle Toxine,Toxines microbiennes,Tossine microbiche,Bacterial toxins,3.0,[3101]
-87,1,Campylobacter jejuni,Campylobacter jejuni,Campylobacter jejuni,Campylobacter jejuni,2.0,[3084]
 165,1,Cadmium,Cadmium,Cadmio,Cadmium,1.0,[3116]
 249,1,Nickel,Nickel,Nichel,Nickel,1.0,[3116]
 344,1,Chrom,Chrome,Cromo,Chromium,1.0,[3116]
